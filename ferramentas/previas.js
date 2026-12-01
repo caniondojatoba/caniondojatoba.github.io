@@ -36,7 +36,7 @@ const PAGINAS = [
   { arquivo: 'rio-guapore.html', preco: 'R$ 250 por pessoa · barco incluso',
     titulo: 'Rio Guaporé | Passeio de barco no pôr do sol em Vila Bela-MT',
     descricao: 'Fim de tarde de barco com pôr do sol e chance de ver boto, araras e macacos. R$ 250, sem taxas. Criança de 5 a 10 anos paga meia.' },
-  { arquivo: 'cachoeira-do-capivari.html', preco: 'R$ 150 por pessoa + R$ 20 de entrada', extra: 'Com a Trilha do Cipó: R$ 250',
+  { arquivo: 'cachoeira-do-capivari.html', preco: 'R$ 150 por pessoa + R$ 20 de entrada', extra: 'Com a Trilha do Cipó: R$ 250', cena: 'translateY(60px) scale(1.03)',
     titulo: 'Cachoeira do Capivari | Para todas as idades, Vila Bela-MT',
     descricao: 'O carro para de frente para a cachoeira: vai criança e idoso. R$ 150 + R$ 20 de entrada. Com a Trilha do Cipó, R$ 250. Reserve pelo WhatsApp.' },
   { arquivo: 'cachoeira-da-poaia.html', preco: 'R$ 200 por pessoa · sem taxa de entrada',
@@ -45,7 +45,7 @@ const PAGINAS = [
   { arquivo: 'funil-e-samambaia.html', preco: 'R$ 200 por pessoa + R$ 20 de entrada',
     titulo: 'Funil e Samambaia | Duas cachoeiras com guia em Vila Bela-MT',
     descricao: 'Trilha moderada de 8 km até as Cachoeiras do Funil e da Samambaia. R$ 200 + R$ 20 de entrada. Reserve pelo WhatsApp.' },
-  { arquivo: 'teresa-de-benguela.html', preco: 'R$ 230 por pessoa · sem taxa de entrada',
+  { arquivo: 'teresa-de-benguela.html', preco: 'R$ 230 por pessoa · sem taxa de entrada', cena: 'translateY(45px) scale(1.03)',
     titulo: 'Teresa de Benguela | Trilha com guia em Vila Bela-MT',
     descricao: '4 km de trilha, 2 de subida, até a Cachoeira Teresa de Benguela, a Cachoeira do Encanto e o Poço do Amor. R$ 230, sem taxa de entrada.' },
 ];
@@ -54,7 +54,7 @@ const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').repla
 const ler = f => fs.readFileSync(path.join(RAIZ, f), 'utf8');
 
 function pedacos(html, arquivo) {
-  const css = (html.match(/<style>([\s\S]*?)<\/style>/) || [])[1];
+  const css = ((html.match(/<style>([\s\S]*?)<\/style>/) || [])[1] || '').replace(/@font-face\{[^}]*\}/g, '');
   const i = html.indexOf('<div class="hero">'), j = html.indexOf('<section class="abre', i);
   const h1 = (html.match(/<h1 class="titulo">([\s\S]*?)<\/h1>/) || [])[1];
   const logo = (html.match(/<a class="marca"[^>]*><img src="(data:image\/png;base64,[^"]+)"/) || [])[1];
@@ -72,13 +72,13 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#a9dfe6}
 .hero .cena{transform:${p.cena || 'scale(1.03)'}}
 .hero .ondas{height:70px}
 .hero .adesivo{top:auto!important;bottom:118px;right:42px!important;scale:1.08;transform:rotate(7deg);opacity:1}
-.cartao{position:absolute;z-index:5;left:50%;top:34px;transform:translateX(-50%);width:max-content;max-width:1080px;box-sizing:border-box;
-  background:var(--creme);border:6px solid var(--tinta);border-radius:28px;box-shadow:9px 9px 0 var(--tinta);padding:20px 40px 22px;text-align:center}
+.cartao{position:absolute;z-index:5;left:50%;top:22px;transform:translateX(-50%);width:max-content;max-width:1080px;box-sizing:border-box;
+  background:var(--creme);border:6px solid var(--tinta);border-radius:28px;box-shadow:9px 9px 0 var(--tinta);padding:14px 34px 16px;text-align:center}
 .cartao .chapeu{font-size:17px;padding:10px 18px 9px}
-.cartao .titulo{font-size:86px;line-height:1.08;margin:12px 0 4px;white-space:nowrap}
-.cartao .preco{display:inline-block;margin-top:8px;font:700 30px/1.2 Poppins,sans-serif;color:var(--creme);background:var(--petroleo);
+.cartao .titulo{font-size:86px;line-height:1.08;margin:8px 0 2px;white-space:nowrap}
+.cartao .preco{display:inline-block;margin-top:8px;font:700 27px/1.2 Poppins,sans-serif;color:var(--creme);background:var(--petroleo);
   border:4px solid var(--tinta);border-radius:999px;padding:9px 24px 10px}
-.cartao .extra{display:block;margin-top:10px;font:600 23px/1.2 Poppins,sans-serif;color:var(--texto)}
+.cartao .extra{display:block;margin-top:6px;font:600 20px/1.2 Poppins,sans-serif;color:var(--texto)}
 .selo-site{position:absolute;z-index:5;left:34px;bottom:30px;display:flex;align-items:center;gap:12px;background:var(--creme);
   border:5px solid var(--tinta);border-radius:999px;box-shadow:6px 6px 0 var(--tinta);padding:7px 22px 7px 8px;font:700 24px/1 Poppins,sans-serif;color:var(--tinta)}
 .selo-site img{width:54px;height:54px;border-radius:50%}
@@ -86,7 +86,6 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#a9dfe6}
 ${partes.heroi}
 <div class="cartao"><span class="chapeu">${CHAPEU}</span><h1 class="titulo">${partes.h1}</h1>
 <span class="preco">${p.preco}</span>${p.extra ? `<span class="extra">${p.extra}</span>` : ''}</div>
-<div class="selo-site"><img src="${partes.logo}" alt="">caniondojatoba.com.br</div>
 </body></html>`;
 }
 
@@ -139,12 +138,19 @@ function atualizaHead(html, p) {
       p.alt = `Ilustração do passeio ${nome}, em Vila Bela-MT: ${p.preco}`;
       await aba.setContent(paginaDaPrevia(p, pedacos(html, p.arquivo)), { waitUntil: 'networkidle' });
       await aba.evaluate(() => document.fonts.ready);
+      const texto = await aba.$eval('.cartao .titulo', h => {
+        const medir = () => { const r = document.createRange(); r.selectNodeContents(h); return r.getBoundingClientRect().width; };
+        let px = 86;
+        while (medir() > 615 && px > 56) { px -= 2; h.style.fontSize = px + 'px'; }
+        return { px, largura: Math.round(medir()) };
+      });
+      if (texto.largura > 615) throw new Error(`nome largo demais em ${p.arquivo}: ${texto.largura}px`);
       const largura = await aba.$eval('.cartao', e => e.getBoundingClientRect().width);
-      if (largura > 1120) throw new Error(`título largo demais em ${p.arquivo}: ${largura}px`);
+      if (largura > 1120) throw new Error(`quadro largo demais em ${p.arquivo}: ${largura}px`);
       let q = 86, buf;
       do { buf = await aba.screenshot({ type: 'jpeg', quality: q }); q -= 6; } while (buf.length > 280 * 1024 && q > 40);
       fs.writeFileSync(path.join(RAIZ, p.imagem), buf);
-      console.log(`${p.imagem}: ${Math.round(buf.length / 1024)} KB`);
+      console.log(`${p.imagem}: ${Math.round(buf.length / 1024)} KB, nome em ${texto.px}px (${texto.largura}px de largura)`);
     }
     fs.writeFileSync(path.join(RAIZ, p.arquivo), atualizaHead(html, p));
     console.log(`${p.arquivo}: título ${p.titulo.length} car., descrição ${p.descricao.length} car., imagem ${p.imagem}`);
