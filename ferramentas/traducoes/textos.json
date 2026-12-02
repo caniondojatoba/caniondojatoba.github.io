@@ -223,6 +223,25 @@
   ]
  },
  {
+  "texto": "Início",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "404.html"
+  ]
+ },
+ {
   "texto": "JATOBÁ",
   "tipos": [
    "texto"
@@ -798,6 +817,26 @@
   ]
  },
  {
+  "texto": "Antes de ir (perguntas)",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "404.html"
+  ]
+ },
+ {
   "texto": "Arroz, feijão, macarrão e salada de maionese",
   "tipos": [
    "texto"
@@ -1032,6 +1071,26 @@
   ]
  },
  {
+  "texto": "Como funciona a reserva",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "404.html"
+  ]
+ },
+ {
   "texto": "Consultar datas",
   "tipos": [
    "texto"
@@ -1248,6 +1307,26 @@
   ]
  },
  {
+  "texto": "Escolha seu passeio",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "404.html"
+  ]
+ },
+ {
   "texto": "Facebook",
   "tipos": [
    "texto"
@@ -1274,7 +1353,16 @@
   ],
   "paginas": [
    "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
    "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -1315,6 +1403,27 @@
    "funil-e-samambaia.html",
    "teresa-de-benguela.html"
   ]
+ },
+ {
+  "texto": "Fechar o menu",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "404.html"
+  ],
+  "onde": "button[aria-label]"
  },
  {
   "texto": "Fim de tarde de barco, com o pôr do sol visto da água.",
@@ -1440,6 +1549,26 @@
   ]
  },
  {
+  "texto": "MENU",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "404.html"
+  ]
+ },
+ {
   "texto": "Manhã",
   "tipos": [
    "texto"
@@ -1451,6 +1580,27 @@
    "cachoeira-do-capivari.html",
    "teresa-de-benguela.html"
   ]
+ },
+ {
+  "texto": "Menu",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "404.html"
+  ],
+  "onde": "button[aria-label]"
  },
  {
   "texto": "Moderada",
@@ -1501,6 +1651,26 @@
   "paginas": [
    "index.html",
    "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Natureza viva",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "404.html"
   ]
  },
  {
@@ -1705,7 +1875,10 @@
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "404.html"
   ]
  },
  {
@@ -1747,6 +1920,26 @@
   "paginas": [
    "index.html",
    "pousada.html"
+  ]
+ },
+ {
+  "texto": "Quem é o Victor",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "404.html"
   ]
  },
  {
