@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-448 -335 725 727" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Arara-vermelha-grande (Ara chloropterus) · voando · adesivo para caniondojatoba.com.br -->
+  <defs>
+    <path id="ave-avg-v-asaT" d="M114 -28 C130 -84 128 -142 106 -190 C86 -232 44 -278 -16 -318 C-30 -326 -46 -332 -62 -334 C-73.4 -330.4 -61.4 -292.4 -50 -296 C-60.8 -293 -50.8 -257 -40 -260 C-50.8 -257.6 -42.8 -221.6 -32 -224 C-42.8 -222.2 -36.8 -186.2 -26 -188 C-34 -140 -36 -92 -26 -52 C-22 -40 -14 -30 -4 -24 Z"/>
+    <path id="ave-avg-v-asaF" d="M122 30 C140 84 140 142 122 194 C102 248 58 306 -4 348 C-18 356 -34 362 -50 364 C-61.4 361 -51.4 323 -40 326 C-50.8 323.6 -42.8 287.6 -32 290 C-42.8 288.2 -36.8 252.2 -26 254 C-36.8 252.8 -32.8 216.8 -22 218 C-32 168 -38 120 -30 74 C-26 56 -16 40 -2 30 Z"/>
+    <path id="ave-avg-v-caudaL" d="M-46 -30 C-120 -44 -220 -42 -312 -18 C-326 -10 -326 10 -312 18 C-220 42 -120 44 -46 30 Z"/>
+    <path id="ave-avg-v-caudaC" d="M-52 -19 C-150 -25 -300 -19 -422 -10 C-440 -7 -440 9 -422 12 C-300 21 -150 25 -52 19 Z"/>
+    <path id="ave-avg-v-corpo" d="M158 -46 C186 -46 206 -26 206 -2 C206 20 190 36 168 40 C146 44 126 46 104 46 C60 48 14 42 -26 30 C-44 24 -60 14 -74 2 C-60 -12 -44 -22 -24 -30 C14 -42 60 -46 104 -42 C122 -44 140 -46 158 -46 Z"/>
+    <path id="ave-avg-v-maxila" d="M192 -36 C224 -42 254 -16 252 20 C251 38 242 52 232 60 C229 46 222 34 212 26 C200 22 190 20 180 18 Z"/>
+    <path id="ave-avg-v-mand" d="M180 18 C196 20 212 26 222 38 C224 52 214 62 200 62 C186 61 174 50 172 34 Z"/>
+    <clipPath id="ave-avg-v-casaT">
+      <use href="#ave-avg-v-asaT"/>
+    </clipPath>
+    <clipPath id="ave-avg-v-casaF">
+      <use href="#ave-avg-v-asaF"/>
+    </clipPath>
+    <clipPath id="ave-avg-v-ccaudaC">
+      <use href="#ave-avg-v-caudaC"/>
+    </clipPath>
+    <clipPath id="ave-avg-v-cmaxila">
+      <use href="#ave-avg-v-maxila"/>
+    </clipPath>
+  </defs>
+  <g transform="rotate(-14)">
+    <g fill="#fff" stroke="#fff" stroke-width="44">
+      <use href="#ave-avg-v-asaT"/>
+      <use href="#ave-avg-v-caudaL"/>
+      <use href="#ave-avg-v-caudaC"/>
+      <use href="#ave-avg-v-corpo"/>
+      <use href="#ave-avg-v-asaF"/>
+      <use href="#ave-avg-v-mand"/>
+      <use href="#ave-avg-v-maxila"/>
+    </g>
+    <use href="#ave-avg-v-asaT" fill="#1f3f9f"/>
+    <g clip-path="url(#ave-avg-v-casaT)" stroke="#3b2c12" stroke-width="4.5">
+      <path d="M92 -204 C52 -236 10 -272 -44 -318" fill="none" stroke="#16306f"/>
+      <path d="M170 10 L170 -240 L92 -196 L30 -192 C15.4 -190.9 19.4 -138.9 34 -140 C19.4 -138.9 23.4 -86.9 38 -88 C22.9 -86.3 28.9 -32.3 44 -34 L44 10 Z" fill="#2e8b3a"/>
+      <path d="M170 10 L170 -240 L100 -190 C88 -140 80 -90 76 -30 L76 10 Z" fill="#b01e2d"/>
+    </g>
+    <use href="#ave-avg-v-asaT" fill="none" stroke="#3b2c12" stroke-width="7"/>
+    <use href="#ave-avg-v-caudaL" fill="#1f3f9f" stroke="#3b2c12" stroke-width="7"/>
+    <use href="#ave-avg-v-caudaC" fill="#b01e2d"/>
+    <path clip-path="url(#ave-avg-v-ccaudaC)" d="M-356 -40 C-364 -14 -364 14 -356 40 L-460 40 L-460 -40 Z" fill="#1f3f9f" stroke="#3b2c12" stroke-width="4.5"/>
+    <use href="#ave-avg-v-caudaC" fill="none" stroke="#3b2c12" stroke-width="7"/>
+    <use href="#ave-avg-v-corpo" fill="#b01e2d" stroke="#3b2c12" stroke-width="7"/>
+    <path d="M8 -27 C-28 -34 -76 -26 -112 -8 C-118 -3 -118 5 -112 9 C-76 26 -28 32 6 24 C-4 10 -4 -12 8 -27 Z" fill="#67b7e6" stroke="#3b2c12" stroke-width="7"/>
+    <use href="#ave-avg-v-asaF" fill="#1f3f9f"/>
+    <g clip-path="url(#ave-avg-v-casaF)" stroke="#3b2c12" stroke-width="4.5">
+      <path d="M110 218 C72 262 28 306 -32 350" fill="none" stroke="#16306f"/>
+      <path d="M170 -10 L170 260 L106 214 L32 236 C15.2 234.3 21.2 174.3 38 176 C21.2 174.9 25.2 114.9 42 116 C23.5 114.3 29.5 48.3 48 50 L48 -10 Z" fill="#2e8b3a"/>
+      <path d="M170 -10 L170 260 L112 210 C96 160 86 104 80 34 L80 -10 Z" fill="#b01e2d"/>
+    </g>
+    <use href="#ave-avg-v-asaF" fill="none" stroke="#3b2c12" stroke-width="7"/>
+    <path d="M198 -28 C178 -38 148 -34 134 -18 C124 0 132 22 152 32 C174 42 196 34 202 20 Z" fill="#fff" stroke="#3b2c12" stroke-width="4.5"/>
+    <g fill="none" stroke="#b01e2d" stroke-width="3.6">
+      <path d="M144 4 C158 9 174 9 190 2"/>
+      <path d="M142 13 C158 19 176 19 194 11"/>
+      <path d="M148 23 C162 28 178 28 196 20"/>
+      <path d="M138 -6 C142 -1 146 2 150 3"/>
+    </g>
+    <circle cx="166" cy="-12" r="8" fill="#f2e7a0" stroke="#3b2c12" stroke-width="3"/>
+    <circle cx="167.5" cy="-12" r="3.8" fill="#231d18"/>
+    <circle cx="165" cy="-14.5" r="1.7" fill="#fff"/>
+    <use href="#ave-avg-v-mand" fill="#231d18" stroke="#3b2c12" stroke-width="7"/>
+    <use href="#ave-avg-v-maxila" fill="#efe5cc"/>
+    <ellipse clip-path="url(#ave-avg-v-cmaxila)" cx="190" cy="12" rx="16" ry="14" fill="#231d18"/>
+    <use href="#ave-avg-v-maxila" fill="none" stroke="#3b2c12" stroke-width="7"/>
+  </g>
+</svg>

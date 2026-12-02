@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 9 351 530" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Periquito-de-encontro-amarelo (Brotogeris chiriri) · pousada no galho · adesivo para caniondojatoba.com.br -->
+  <defs>
+    <path id="ave-pea-p-cauda" d="M-24 0 C-30 84 -18 170 2 250 C20 170 32 84 24 0 Z"/>
+    <path id="ave-pea-p-corpo" d="M160 34 C188 34 206 54 206 82 L202 104 C200 112 198 120 196 128 C216 152 222 190 212 226 C202 260 180 282 148 288 C122 292 100 282 94 262 C86 230 90 180 102 136 C108 110 116 86 128 66 C136 48 146 34 160 34 Z"/>
+    <path id="ave-pea-p-asa" d="M148 112 C176 122 186 158 178 194 C170 230 154 262 134 292 C122 312 110 332 98 352 C90 324 86 296 88 266 C88 214 98 166 114 136 C122 122 134 114 148 112 Z"/>
+    <path id="ave-pea-p-galho" d="M-30 352 C30 336 100 318 170 300 C200 292 230 282 256 270 C264 276 268 290 262 298 C236 310 206 320 176 328 C110 346 40 364 -24 380 C-34 374 -38 360 -30 352 Z"/>
+    <path id="ave-pea-p-bico" d="M196 62 C216 58 232 74 232 96 C232 108 228 118 222 124 C220 114 215 106 208 102 C202 100 196 100 190 100 Z"/>
+    <path id="ave-pea-p-mand" d="M190 100 C200 100 210 104 216 110 C218 120 212 128 202 128 C194 128 188 122 186 112 Z"/>
+    <clipPath id="ave-pea-p-casa">
+      <use href="#ave-pea-p-asa"/>
+    </clipPath>
+    <clipPath id="ave-pea-p-ccorpo">
+      <use href="#ave-pea-p-corpo"/>
+    </clipPath>
+  </defs>
+  <g fill="#fff" stroke="#fff" stroke-width="44">
+    <use href="#ave-pea-p-galho"/>
+    <use href="#ave-pea-p-corpo"/>
+    <use href="#ave-pea-p-asa"/>
+    <use href="#ave-pea-p-mand"/>
+    <use href="#ave-pea-p-bico"/>
+    <g transform="translate(112 272) rotate(16)">
+      <use href="#ave-pea-p-cauda"/>
+    </g>
+    <path d="M200 300 C216 280 226 262 232 238 M60 340 C44 318 36 300 34 276" stroke-width="56"/>
+  </g>
+  <g transform="translate(112 272) rotate(16)">
+    <use href="#ave-pea-p-cauda" fill="#7cc242" stroke="#3b2c12" stroke-width="7"/>
+    <path d="M0 10 L2 236" fill="none" stroke="#3b2c12" stroke-width="3"/>
+  </g>
+  <path d="M200 300 C216 280 226 262 232 238 M60 340 C44 318 36 300 34 276" fill="none" stroke="#3b2c12" stroke-width="19"/>
+  <path d="M200 300 C216 280 226 262 232 238 M60 340 C44 318 36 300 34 276" fill="none" stroke="#8a5a2e" stroke-width="12"/>
+  <use href="#ave-pea-p-galho" fill="#8a5a2e" stroke="#3b2c12" stroke-width="7"/>
+  <use href="#ave-pea-p-corpo" fill="#7cc242"/>
+  <path clip-path="url(#ave-pea-p-ccorpo)" d="M220 150 C196 190 180 240 150 300 L260 300 Z" fill="#a6d66a" stroke="#3b2c12" stroke-width="4.5"/>
+  <use href="#ave-pea-p-corpo" fill="none" stroke="#3b2c12" stroke-width="7"/>
+  <use href="#ave-pea-p-asa" fill="#66ad38"/>
+  <g clip-path="url(#ave-pea-p-casa)" fill="none" stroke="#3b2c12" stroke-width="4.5">
+    <path d="M60 316 C90 300 120 294 150 296 L150 400 L60 400 Z" fill="#2e6f68"/>
+    <path d="M200 140 L60 236 L60 290 L82 284 C76.6 276.8 100.6 258.8 106 266 C100.6 258.8 124.6 240.8 130 248 C124.6 240.8 148.6 222.8 154 230 C148.6 222.8 172.6 204.8 178 212 C173.2 205.4 195.2 189.4 200 196 Z" fill="#f4cf00"/>
+    <path d="M140 262 L108 334 M118 276 L98 338"/>
+  </g>
+  <use href="#ave-pea-p-asa" fill="none" stroke="#3b2c12" stroke-width="7"/>
+  <path d="M150 269.8 L150 288 M150 288 C160.4 280.2 173.4 282.8 176 298.4 M150 288 C157.8 288 165.6 293.2 165.6 306.2 M150 288 C139.6 280.2 127.9 282.8 125.3 298.4 M150 288 C142.2 288 135.7 293.2 135.7 306.2" fill="none" stroke="#3b2c12" stroke-width="19.5"/>
+  <path d="M150 269.8 L150 288 M150 288 C160.4 280.2 173.4 282.8 176 298.4 M150 288 C157.8 288 165.6 293.2 165.6 306.2 M150 288 C139.6 280.2 127.9 282.8 125.3 298.4 M150 288 C142.2 288 135.7 293.2 135.7 306.2" fill="none" stroke="#c9a9a6" stroke-width="9.1"/>
+  <path d="M182 261.8 L182 280 M182 280 C192.4 272.2 205.4 274.8 208 290.4 M182 280 C189.8 280 197.6 285.2 197.6 298.2 M182 280 C171.6 272.2 159.9 274.8 157.3 290.4 M182 280 C174.2 280 167.7 285.2 167.7 298.2" fill="none" stroke="#3b2c12" stroke-width="19.5"/>
+  <path d="M182 261.8 L182 280 M182 280 C192.4 272.2 205.4 274.8 208 290.4 M182 280 C189.8 280 197.6 285.2 197.6 298.2 M182 280 C171.6 272.2 159.9 274.8 157.3 290.4 M182 280 C174.2 280 167.7 285.2 167.7 298.2" fill="none" stroke="#c9a9a6" stroke-width="9.1"/>
+  <circle cx="170" cy="78" r="11" fill="#eef0e4" stroke="#3b2c12" stroke-width="3"/>
+  <circle cx="171.2" cy="78" r="6.6" fill="#4a2a14"/>
+  <circle cx="168.8" cy="75.4" r="2" fill="#fff"/>
+  <use href="#ave-pea-p-mand" fill="#f1dccb" stroke="#3b2c12" stroke-width="4.5"/>
+  <use href="#ave-pea-p-bico" fill="#f1dccb" stroke="#3b2c12" stroke-width="4.5"/>
+</svg>

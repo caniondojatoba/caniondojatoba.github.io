@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-57 15 403 417" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Papagaio-campeiro (Amazona ochrocephala) · pousada no galho · adesivo para caniondojatoba.com.br -->
+  <defs>
+    <path id="ave-pc-p-cauda" d="M-36 0 L-40 100 C-20 106 20 106 40 100 L36 0 Z"/>
+    <path id="ave-pc-p-corpo" d="M162 40 C198 40 222 64 222 98 L218 122 C216 132 214 140 212 148 C242 174 252 220 242 262 C232 298 202 318 158 322 C118 326 86 312 78 286 C68 252 72 196 88 152 C96 124 108 98 124 76 C136 56 148 40 162 40 Z"/>
+    <path id="ave-pc-p-asa" d="M148 126 C186 136 202 178 194 222 C186 260 168 292 144 318 C132 332 118 344 102 356 C88 330 82 302 82 276 C82 224 96 174 114 146 C124 132 134 124 148 126 Z"/>
+    <path id="ave-pc-p-galho" d="M-24 318 C40 314 120 312 196 308 C224 307 248 305 266 304 C276 312 276 332 266 340 C200 342 120 344 40 348 L-24 350 C-34 342 -34 326 -24 318 Z"/>
+    <path id="ave-pc-p-folha" d="M248 270 C264 244 292 232 320 234 C308 260 282 274 248 270 Z"/>
+    <path id="ave-pc-p-maxila" d="M204 66 C230 62 250 84 250 112 C250 128 244 140 236 148 C233 136 227 126 218 120 C210 117 202 117 194 117 Z"/>
+    <path id="ave-pc-p-mand" d="M194 117 C206 117 218 122 226 130 C228 144 220 154 208 154 C198 154 190 146 188 134 Z"/>
+    <clipPath id="ave-pc-p-casa">
+      <use href="#ave-pc-p-asa"/>
+    </clipPath>
+    <clipPath id="ave-pc-p-ccauda">
+      <use href="#ave-pc-p-cauda"/>
+    </clipPath>
+    <clipPath id="ave-pc-p-ccorpo">
+      <use href="#ave-pc-p-corpo"/>
+    </clipPath>
+    <clipPath id="ave-pc-p-cmaxila">
+      <use href="#ave-pc-p-maxila"/>
+    </clipPath>
+  </defs>
+  <g fill="#fff" stroke="#fff" stroke-width="44">
+    <use href="#ave-pc-p-galho"/>
+    <use href="#ave-pc-p-folha"/>
+    <use href="#ave-pc-p-corpo"/>
+    <use href="#ave-pc-p-asa"/>
+    <use href="#ave-pc-p-mand"/>
+    <use href="#ave-pc-p-maxila"/>
+    <g transform="translate(114 300) rotate(10)">
+      <use href="#ave-pc-p-cauda"/>
+    </g>
+    <path d="M212 310 C228 292 240 280 254 270" stroke-width="56"/>
+  </g>
+  <g transform="translate(114 300) rotate(10)">
+    <use href="#ave-pc-p-cauda" fill="#3fa33a"/>
+    <path clip-path="url(#ave-pc-p-ccauda)" d="M-50 80 C-20 86 20 86 50 80 L50 130 L-50 130 Z" fill="#b9d84a" stroke="#3b2c12" stroke-width="4.5"/>
+    <use href="#ave-pc-p-cauda" fill="none" stroke="#3b2c12" stroke-width="7"/>
+  </g>
+  <path d="M212 310 C228 292 240 280 254 270" fill="none" stroke="#3b2c12" stroke-width="19"/>
+  <path d="M212 310 C228 292 240 280 254 270" fill="none" stroke="#8a5a2e" stroke-width="12"/>
+  <use href="#ave-pc-p-galho" fill="#8a5a2e" stroke="#3b2c12" stroke-width="7"/>
+  <use href="#ave-pc-p-folha" fill="#a8b24c" stroke="#3b2c12" stroke-width="7"/>
+  <path d="M254 268 C272 256 292 246 312 238" fill="none" stroke="#6f8a3a" stroke-width="3.5"/>
+  <use href="#ave-pc-p-corpo" fill="#3fa33a"/>
+  <g clip-path="url(#ave-pc-p-ccorpo)">
+    <path d="M226 132 C252 170 256 230 236 276 C222 304 196 318 164 322 L150 300 C188 282 206 236 206 186 C206 164 210 146 218 132 Z" fill="#5cb84a"/>
+    <ellipse cx="198" cy="50" rx="54" ry="28" transform="rotate(30 198 50)" fill="#f2d21b" stroke="#3b2c12" stroke-width="4.5"/>
+  </g>
+  <use href="#ave-pc-p-corpo" fill="none" stroke="#3b2c12" stroke-width="7"/>
+  <use href="#ave-pc-p-asa" fill="#33902f"/>
+  <g clip-path="url(#ave-pc-p-casa)" stroke="#3b2c12" stroke-width="4.5">
+    <path d="M150 250 C166 252 180 254 190 256 L180 280 C166 276 152 272 140 268 Z" fill="#d42a26"/>
+    <path d="M60 318 C90 310 120 308 150 312 L150 400 L60 400 Z" fill="#3b3f9a"/>
+    <path d="M144 262 L112 334 M122 262 L98 338" fill="none"/>
+    <path d="M60 100 L230 100 L230 214 L196 222 C191.8 214.8 167.8 228.8 172 236 C169 228.8 145 238.8 148 246 C146.2 238.8 122.2 244.8 124 252 C122.8 244.8 98.8 248.8 100 256 L60 256 Z" fill="#33902f"/>
+    <path d="M154 120 C188 132 202 166 198 200" fill="none" stroke="#d42a26" stroke-width="30"/>
+  </g>
+  <use href="#ave-pc-p-asa" fill="none" stroke="#3b2c12" stroke-width="7"/>
+  <path d="M142 289 L142 310 M142 310 C154 301 169 304 172 322 M142 310 C151 310 160 316 160 331 M142 310 C130 301 116.5 304 113.5 322 M142 310 C133 310 125.5 316 125.5 331" fill="none" stroke="#3b2c12" stroke-width="22.5"/>
+  <path d="M142 289 L142 310 M142 310 C154 301 169 304 172 322 M142 310 C151 310 160 316 160 331 M142 310 C130 301 116.5 304 113.5 322 M142 310 C133 310 125.5 316 125.5 331" fill="none" stroke="#c3c7ca" stroke-width="10.5"/>
+  <path d="M182 287 L182 308 M182 308 C194 299 209 302 212 320 M182 308 C191 308 200 314 200 329 M182 308 C170 299 156.5 302 153.5 320 M182 308 C173 308 165.5 314 165.5 329" fill="none" stroke="#3b2c12" stroke-width="22.5"/>
+  <path d="M182 287 L182 308 M182 308 C194 299 209 302 212 320 M182 308 C191 308 200 314 200 329 M182 308 C170 299 156.5 302 153.5 320 M182 308 C173 308 165.5 314 165.5 329" fill="none" stroke="#c3c7ca" stroke-width="10.5"/>
+  <circle cx="176" cy="90" r="15" fill="#fff" stroke="#3b2c12" stroke-width="4.5"/>
+  <circle cx="177" cy="90" r="8.5" fill="#f08a1c"/>
+  <circle cx="178.2" cy="90" r="4.2" fill="#231d18"/>
+  <circle cx="175.2" cy="87.2" r="1.9" fill="#fff"/>
+  <use href="#ave-pc-p-mand" fill="#4a4d50" stroke="#3b2c12" stroke-width="7"/>
+  <use href="#ave-pc-p-maxila" fill="#4a4d50"/>
+  <ellipse clip-path="url(#ave-pc-p-cmaxila)" cx="206" cy="92" rx="12" ry="11" fill="#e0643a"/>
+  <use href="#ave-pc-p-maxila" fill="none" stroke="#3b2c12" stroke-width="7"/>
+</svg>

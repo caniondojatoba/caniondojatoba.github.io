@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /ferramentas/
 
 Sitemap: https://caniondojatoba.com.br/sitemap.xml

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="7 9 358 605" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<path id="vt-c-pedra-forma" d="M86 582C82 564 94 548 118 545C148 540 190 542 206 554C218 564 218 576 210 582Z"/>
+<path id="vt-c-cajado" d="M46 40C48 66 52 92 49 120C46 146 45 172 48 200C51 228 54 258 53 286C52 326 53 366 55 406C57 446 59 500 60 582"/>
+<path id="vt-c-galho" d="M47.6 134L35 117"/>
+<path id="vt-c-mochila" d="M236 198C256 180 296 184 304 212L308 330C308 346 296 354 278 352L246 348Z"/>
+<path id="vt-c-perna-tras" d="M216 366L240 546"/>
+<path id="vt-c-perna-frente" d="M166 368L122 452L132 522"/>
+<path id="vt-c-quadril" d="M132 344C170 336 216 336 248 344L246 388C212 396 166 396 136 388Z"/>
+<path id="vt-c-tronco" d="M120 202C140 188 164 182 186 182C212 182 244 188 262 206C270 240 270 300 260 356C224 366 160 368 120 356C100 332 96 290 106 256C110 230 112 212 120 202Z"/>
+<path id="vt-c-braco-onda" d="M248 218L296 206L308 144"/>
+<path id="vt-c-braco-cajado" d="M126 218L100 296L70 268"/>
+<path id="vt-c-mao-onda" d="M304 142C297 137 295 128 295 121L286 110C281 104 288 97 294 102L299 107L296 88C295 81 304 80 305 87L307 99L307 80C307 73 316 73 316 80L316 99L320 83C322 76 331 77 329 84L325 101L332 93C336 87 343 91 339 98L330 118C327 131 320 141 310 142Z"/>
+<path id="vt-c-mao-cajado" d="M41 252C41 245 48 243 57 244L67 246C74 248 75 255 73 261L71 276C70 282 64 285 56 284L46 282C40 281 38 275 39 269Z"/>
+<path id="vt-c-tenis-tras" d="M222 548C236 542 256 544 262 558L266 572C268 580 262 583 254 583L210 583C198 583 194 574 200 566C206 558 212 552 222 548Z"/>
+<path id="vt-c-tenis-frente" d="M116 522C130 516 148 518 154 530L156 538C157 544 152 547 146 547L102 547C92 547 90 538 96 533C102 528 108 525 116 522Z"/>
+<path id="vt-c-pescoco" d="M158 150L158 192C170 202 198 202 210 192L208 150Z"/>
+<path id="vt-c-nuca" d="M168 98C188 98 202 114 202 134C202 154 194 168 178 174L162 174Z"/>
+<path id="vt-c-cabeca" d="M58 100C51 124 53 150 62 172C72 196 98 209 122 209C148 209 170 195 178 173C186 149 186 122 178 100C164 82 74 82 58 100Z"/>
+<path id="vt-c-orelha" d="M176 124C184 112 202 114 202 132C202 150 194 162 180 160Z"/>
+<path id="vt-c-copa" d="M54 102C50 68 84 44 124 44C166 44 196 68 190 106C152 90 92 92 54 102Z"/>
+<path id="vt-c-aba" d="M72 98C55 94.5 36 96.5 23 104C15.5 110 19.5 118 31 117.5C54 115.5 85 109.5 112 101Z"/>
+<g id="vt-c-ros" fill="#5d554e"><ellipse cx="-0.58" cy="-6.57" rx="3.7" ry="2.0" transform="rotate(-5 -0.58 -6.57)"/><ellipse cx="5.8" cy="-2.7" rx="3.0" ry="1.9" transform="rotate(65 5.8 -2.7)"/><ellipse cx="4.81" cy="4.81" rx="3.5" ry="2.1" transform="rotate(135 4.81 4.81)"/><ellipse cx="-3.39" cy="5.43" rx="3.2" ry="1.8" transform="rotate(212 -3.39 5.43)"/><ellipse cx="-6.46" cy="-1.37" rx="3.0" ry="2.0" transform="rotate(282 -6.46 -1.37)"/></g>
+</defs>
+<g fill="#fff" stroke="#fff">
+<use href="#vt-c-cajado" fill="none" stroke-width="55"/><use href="#vt-c-galho" fill="none" stroke-width="49"/><use href="#vt-c-perna-tras" fill="none" stroke-width="90"/><use href="#vt-c-perna-frente" fill="none" stroke-width="90"/><use href="#vt-c-braco-onda" fill="none" stroke-width="80"/><use href="#vt-c-braco-cajado" fill="none" stroke-width="78"/><use href="#vt-c-mochila" stroke-width="41.5"/><use href="#vt-c-quadril" stroke-width="46"/><use href="#vt-c-tronco" stroke-width="41.5"/><use href="#vt-c-mao-onda" stroke-width="41.5"/><use href="#vt-c-mao-cajado" stroke-width="41.5"/><use href="#vt-c-tenis-tras" stroke-width="41.5"/><use href="#vt-c-tenis-frente" stroke-width="41.5"/><use href="#vt-c-pescoco" stroke-width="41.5"/>
+<g transform="translate(83 8) scale(0.78)" stroke-width="53.24"><use href="#vt-c-nuca"/><use href="#vt-c-cabeca"/><use href="#vt-c-orelha"/><use href="#vt-c-copa"/><use href="#vt-c-aba"/></g>
+</g>
+<g id="vt-c-pedra">
+<use href="#vt-c-pedra-forma" fill="#fff" stroke="#fff" stroke-width="41.5"/>
+<use href="#vt-c-pedra-forma" fill="#3b2c12" stroke="#3b2c12" stroke-width="9.5"/>
+<use href="#vt-c-pedra-forma" fill="#c9995a" stroke="#3b2c12" stroke-width="4.5"/>
+<path d="M96 570C130 576 178 576 212 568" fill="none" stroke="#a8774a" stroke-width="8"/>
+<path d="M150 552l8 8M184 556l-6 9" fill="none" stroke="#3b2c12" stroke-width="3"/>
+</g>
+<g fill="#3b2c12" stroke="#3b2c12">
+<use href="#vt-c-cajado" fill="none" stroke-width="23"/><use href="#vt-c-galho" fill="none" stroke-width="17"/><use href="#vt-c-perna-tras" fill="none" stroke-width="58"/><use href="#vt-c-perna-frente" fill="none" stroke-width="58"/><use href="#vt-c-braco-onda" fill="none" stroke-width="48"/><use href="#vt-c-braco-cajado" fill="none" stroke-width="46"/><use href="#vt-c-mochila" stroke-width="9.5"/><use href="#vt-c-quadril" stroke-width="14"/><use href="#vt-c-tronco" stroke-width="9.5"/><use href="#vt-c-mao-onda" stroke-width="9.5"/><use href="#vt-c-mao-cajado" stroke-width="9.5"/><use href="#vt-c-tenis-tras" stroke-width="9.5"/><use href="#vt-c-tenis-frente" stroke-width="9.5"/><use href="#vt-c-pescoco" stroke-width="9.5"/>
+<g transform="translate(83 8) scale(0.78)" stroke-width="12.21"><use href="#vt-c-nuca"/><use href="#vt-c-cabeca"/><use href="#vt-c-orelha"/><use href="#vt-c-copa"/><use href="#vt-c-aba"/></g>
+</g>
+<use href="#vt-c-cajado" fill="none" stroke="#3b2c12" stroke-width="18"/>
+<use href="#vt-c-galho" fill="none" stroke="#3b2c12" stroke-width="12"/>
+<use href="#vt-c-cajado" fill="none" stroke="#a97a4a" stroke-width="9"/>
+<use href="#vt-c-galho" fill="none" stroke="#a97a4a" stroke-width="5"/>
+<path d="M49 172l-1 8M53 380l1 9M47 92l-2 6" fill="none" stroke="#7a5b33" stroke-width="3"/>
+<use href="#vt-c-mochila" fill="#6f7a3c" stroke="#3b2c12" stroke-width="4.5"/>
+<path d="M246 200C262 188 292 190 302 210L303 238C288 244 264 242 248 236Z" fill="#59632f" stroke="#3b2c12" stroke-width="4"/>
+<path d="M284 262L288 330" fill="none" stroke="#59632f" stroke-width="10"/>
+<g fill="#3b2c12" stroke="#3b2c12">
+<use href="#vt-c-perna-tras" fill="none" stroke-width="53"/>
+<use href="#vt-c-perna-frente" fill="none" stroke-width="53"/>
+<use href="#vt-c-quadril" stroke-width="9"/>
+</g>
+<g fill="#7b929a" stroke="#7b929a">
+<use href="#vt-c-perna-tras" fill="none" stroke-width="44"/>
+<use href="#vt-c-perna-frente" fill="none" stroke-width="44"/>
+<use href="#vt-c-quadril" stroke="none"/>
+</g>
+<path d="M142 452C132 440 110 446 102 458M216 472L254 468" fill="none" stroke="#3b2c12" stroke-width="3"/>
+<path d="M214 410L240 406L244 440L218 444ZM136.8 391.5L152.7 399.9L140.6 422.9L124.7 414.5Z" fill="#7b929a" stroke="#3b2c12" stroke-width="3"/>
+<path d="M214.8 416L240.7 412.2M134.4 395.9L150.4 404.3" fill="none" stroke="#3b2c12" stroke-width="3"/>
+<g stroke="#3b2c12" stroke-width="4.5">
+<use href="#vt-c-tenis-tras" fill="#2f2b29"/>
+<use href="#vt-c-tenis-frente" fill="#2f2b29"/>
+</g>
+<path d="M232 556l8 12M244 554l8 12M126 526l6 10M138 524l6 10" fill="none" stroke="#e9683f" stroke-width="4"/>
+<path d="M204 576L264 576M98 541L154 541" fill="none" stroke="#57524d" stroke-width="3"/>
+<use href="#vt-c-pescoco" fill="#93603f" stroke="#3b2c12" stroke-width="4.5"/>
+<use href="#vt-c-tronco" fill="#3f3934" stroke="#3b2c12" stroke-width="4.5"/>
+<path d="M244 198C260 228 264 300 256 356L236 360C244 300 242 240 228 194Z" fill="#302b27"/>
+<path d="M150 190C166 204 200 204 216 190" fill="none" stroke="#5d554e" stroke-width="6"/>
+<use href="#vt-c-ros" x="188" y="232"/><use href="#vt-c-ros" x="175" y="298"/><use href="#vt-c-ros" x="240" y="290"/><use href="#vt-c-ros" x="129" y="349"/>
+<path d="M146 196C140 236 136 280 136 326M236 196C222 230 212 276 212 330" fill="none" stroke="#3b2c12" stroke-width="18"/>
+<path d="M146 196C140 236 136 280 136 326M236 196C222 230 212 276 212 330" fill="none" stroke="#6f7a3c" stroke-width="10"/>
+<path d="M147.83 208.61L140.7 207.63M146.23 220.9L139.08 220.02M144.77 233.42L137.62 232.63M231.56 218.89L224.69 216.73M228.45 229.46L221.5 227.56M225.6 240.57L218.6 238.91" fill="none" stroke="#59632f" stroke-width="2.5"/>
+<path d="M138 260L218 256" fill="none" stroke="#3b2c12" stroke-width="10"/>
+<path d="M138 260L218 256" fill="none" stroke="#6f7a3c" stroke-width="4"/>
+<rect x="170" y="251" width="15" height="12" rx="3" fill="#2f2b29" stroke="#3b2c12" stroke-width="2.5"/>
+<path d="M104 326C150 340 214 342 262 330" fill="none" stroke="#3b2c12" stroke-width="16"/>
+<path d="M104 326C150 340 214 342 262 330" fill="none" stroke="#6f7a3c" stroke-width="8"/>
+<rect x="158" y="328" width="20" height="15" rx="4" fill="#2f2b29" stroke="#3b2c12" stroke-width="3"/>
+<use href="#vt-c-braco-onda" fill="none" stroke="#3b2c12" stroke-width="43"/>
+<use href="#vt-c-braco-onda" fill="none" stroke="#3f3934" stroke-width="34"/>
+<use href="#vt-c-ros" x="276" y="206"/><use href="#vt-c-ros" x="304" y="174"/>
+<use href="#vt-c-mao-onda" fill="#b27b54" stroke="#3b2c12" stroke-width="4.5"/>
+<path d="M306 126C310 130 317 130 321 126" fill="none" stroke="#93603f" stroke-width="2.5"/>
+<use href="#vt-c-braco-cajado" fill="none" stroke="#3b2c12" stroke-width="41"/>
+<use href="#vt-c-braco-cajado" fill="none" stroke="#3f3934" stroke-width="32"/>
+<use href="#vt-c-ros" x="106" y="270"/>
+<use href="#vt-c-mao-cajado" fill="#b27b54" stroke="#3b2c12" stroke-width="4.5"/>
+<path d="M41 259L53 261M40 267L52 269M41 275L51 276" fill="none" stroke="#3b2c12" stroke-width="2.5"/>
+<g transform="translate(83 8) scale(0.78)">
+<g stroke="#3b2c12" stroke-width="5.8">
+<use href="#vt-c-nuca" fill="#2a211c"/>
+<use href="#vt-c-cabeca" fill="#b27b54"/>
+</g>
+<path d="M178 100L172.5 100L173.5 150C173.5 163 168 172 151 174L141 166L118 170L95 168L88.5 173.5C77 173 64.5 167 57.11 157C58.39 162.15 60.02 167.17 62 172C72 196 98 209 122 209C148 209 170 195 178 173C186 149 186 122 178 100Z" fill="#45352c"/>
+<use href="#vt-c-cabeca" fill="none" stroke="#3b2c12" stroke-width="5.8"/>
+<use href="#vt-c-orelha" fill="#b27b54" stroke="#3b2c12" stroke-width="5.8"/>
+<path d="M184 128C192 126 195 136 190 146" fill="none" stroke="#3b2c12" stroke-width="4.06"/>
+<path d="M86.8 173C88 181 94.5 186.5 102 188.5C104.5 194.5 111 197.5 118 197.5C125 197.5 131.5 194.5 134 188.5C141.5 186.5 148.5 181 151.2 173L145.6 175.5C143.5 180.5 138 184 130.5 184.6C126 185 122 183.8 118 183.8C114 183.8 110 185 105.5 184.6C98 184 93.5 180.5 92 175.5Z" fill="#2a211c"/>
+<path d="M95 168C99 176 107 178 117 178C128 178 136 175 140 165C140 175 131 183 117 183C104 183 96 177 95 168Z" fill="#a5604b"/>
+<path d="M94 165C104 168 129 168 141 162C137 173 128 177 117 177C105 177 97 173 94 165Z" fill="#6b2a1f" stroke="#3b2c12" stroke-width="2.9"/>
+<path d="M95 165.5C105 168.5 129 168.5 140 162.5L138.6 167.2C129 173 106 173.5 96.2 170.2Z" fill="#fff"/>
+<path d="M93 166C92.5 169 92.5 173 92 176.5C89.5 177.5 87 176.5 86.5 174C85.5 167.5 89 161.5 97 159C103 156.5 110 156 116 158C122 156 130 156.5 137 158.5C146 161 151.5 167 151.5 174C150.5 176.5 147.5 177.5 145.5 176.5C145 172.5 143.5 167.5 141 163C129 168.5 105 169 94 165.5Z" fill="#2a211c"/>
+<path d="M133 149C138 151.5 141.5 155 143.5 159.5" fill="none" stroke="#93603f" stroke-width="2.55"/>
+<path d="M115 113C113 123 107 129 102 133C92 139 92 151 103 152C107 155 113 154 116 151C120 155 129 154 130 147C131 141 126 137 120 139" fill="#93603f" stroke="#3b2c12" stroke-width="3.48"/>
+<path d="M131 126.5C136 122.3 149 121.3 155 124.6C149 127.8 137 128.7 131 126.5ZM79 127.5C83 124 93 123 98 125.6C93 128.2 85 129.1 79 127.5Z" fill="#fff6e3"/>
+<circle cx="142.5" cy="124.6" r="4.3" fill="#2a211c"/>
+<circle cx="89" cy="125.6" r="3.8" fill="#2a211c"/>
+<circle cx="144.2" cy="123.8" r="1.3" fill="#fff"/>
+<circle cx="90.4" cy="124.7" r="1.1" fill="#fff"/>
+<path d="M128 126C134 120.3 150 119.3 157 124M76 127C81 122.2 94 121.2 100 125" fill="none" stroke="#2a211c" stroke-width="5.22"/>
+<path d="M134 132C140 134 148 133 152 130M82 132C86 133 92 133 96 131M160 125C163 127 164 130 162 133" fill="none" stroke="#93603f" stroke-width="2.55"/>
+<path d="M126 112C138 107 152 107 162 113M72 113C80 110 92 109 100 111" fill="none" stroke="#2a211c" stroke-width="10.44"/>
+<g stroke="#3b2c12" stroke-width="5.8">
+<use href="#vt-c-copa" fill="#cf4a2a"/>
+<use href="#vt-c-aba" fill="#cf4a2a"/>
+</g>
+<path d="M126 46C110 60 100 76 98 96M126 46C146 60 156 78 158 98" fill="none" stroke="#a83a20" stroke-width="3.48"/>
+<circle cx="125" cy="45" r="5" fill="#cf4a2a" stroke="#3b2c12" stroke-width="4.06"/>
+<path d="M28.5 114.8C51 114 82 108.5 110 102" fill="none" stroke="#3b2c12" stroke-width="5.8"/>
+</g>
+</svg>

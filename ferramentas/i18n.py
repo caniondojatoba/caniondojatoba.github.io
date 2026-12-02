@@ -13,6 +13,9 @@ Uso (na raiz do repositório):
   python3 ferramentas/i18n.py montar
 Depois rode: node ferramentas/previas.js   (títulos, descrições e prévias de cada idioma)
 
+O montar também troca, no texto visível das páginas em português, o espaço de "R$ 150", "5 km"
+e "km 17" por &nbsp; (espaço que não quebra a linha). Ao procurar um texto no HTML, lembre disso.
+
 Partes marcadas com translate="no", ou já escritas em outro idioma (lang="en", lang="es"),
 não são traduzidas (ex.: o seletor de idiomas e as linhas em inglês/espanhol da página 404).
 
@@ -32,7 +35,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PASTA = os.path.join(RAIZ, 'ferramentas', 'traducoes')
 PAGINAS = ['index.html', 'canion-do-jatoba.html', 'cachoeira-do-jatoba.html', 'cascata-dos-namorados.html',
            'rio-guapore.html', 'cachoeira-do-capivari.html', 'cachoeira-da-poaia.html', 'funil-e-samambaia.html',
-           'teresa-de-benguela.html']
+           'teresa-de-benguela.html', 'como-chegar.html', 'pousada.html']
 IDIOMAS = {'en': 'en', 'es': 'es'}
 SITE = 'https://caniondojatoba.com.br'
 ATRIBUTOS = ('alt', 'title', 'aria-label', 'placeholder', 'data-texto', 'data-nome')
@@ -45,6 +48,35 @@ INTOCAVEL = re.compile(r'\s(translate="no"|lang="(?!pt)[^"]*")')  # não traduzi
 
 def chave(t):
     return re.sub(r'\s+', ' ', t).strip()
+
+
+def nb(t):
+    """Espaço que não quebra (&nbsp;) entre R$ e o valor, entre número e unidade ("5 km", "500 m",
+    "8 am") e em "km 17", para a linha não quebrar no meio. t = texto já em HTML. Pode repetir."""
+    t = re.sub(r'R\$[ \u00a0](?=\d)', 'R$&nbsp;', t)
+    t = re.sub(r'(?<=\d)[ \u00a0](?=(?:km|m|am|pm)\b)', '&nbsp;', t)
+    t = re.sub(r'(?i)(?<=\bkm)[ \u00a0](?=\d)', '&nbsp;', t)
+    return t.replace('\u00a0', '&nbsp;')
+
+
+def tipografia():
+    """Aplica nb() ao texto visível das páginas em português (a fonte). O montar chama isto antes
+    de gerar /en e /es; rodar de novo não muda nada."""
+    mudou = 0
+    for pg in PAGINAS + ['404.html']:
+        cam = os.path.join(RAIZ, pg)
+        doc = open(cam, encoding='utf-8').read()
+        i = doc.index('<body')
+        partes = []
+        for bloco in PROTEGIDO.split(doc[i:]):
+            if bloco and not PROTEGIDO.fullmatch(bloco):
+                bloco = ''.join(tok if tok.startswith('<') else nb(tok) for tok in TAG.split(bloco))
+            partes.append(bloco or '')
+        novo = doc[:i] + ''.join(partes)
+        if novo != doc:
+            open(cam, 'w', encoding='utf-8').write(novo)
+            mudou += 1
+    print(f'tipografia: {mudou} páginas em português ajustadas')
 
 
 def percorrer(doc, ao_texto, ao_atributo, ao_wa):
@@ -116,11 +148,12 @@ def ld_textos(doc):
         if d.get('@type') == 'TouristTrip':
             out.append(d['name'])
             d = d['provider']
-        elif d.get('@type') != 'LocalBusiness':
+        elif d.get('@type') not in ('LocalBusiness', 'LodgingBusiness'):
             continue
         out.append(d['description'])
-        if d.get('priceRange'):
-            out.append(d['priceRange'])
+        for campo in ('priceRange', 'paymentAccepted', 'areaServed'):
+            if d.get(campo):
+                out.append(d[campo])
     return out
 
 
@@ -151,12 +184,16 @@ def extrair():
 
 
 def montar():
+    tipografia()
+    extrair()  # parte sempre das páginas atuais: esquecer o "extrair" não deixa en/ pela metade
     textos = {e['texto'] for e in json.load(open(os.path.join(PASTA, 'textos.json'), encoding='utf-8'))}
-    for lang in IDIOMAS:
-        dic = json.load(open(os.path.join(PASTA, f'{lang}.json'), encoding='utf-8'))
+    dics = {lang: json.load(open(os.path.join(PASTA, f'{lang}.json'), encoding='utf-8')) for lang in IDIOMAS}
+    for lang, dic in dics.items():  # confere todos os idiomas antes de gravar qualquer página
         faltam = sorted(t for t in textos if t not in dic or not str(dic[t]).strip())
         if faltam:
             sys.exit(f'[{lang}] faltam {len(faltam)} traduções, ex.: {faltam[:5]}')
+    for lang in IDIOMAS:
+        dic = dics[lang]
         os.makedirs(os.path.join(RAIZ, lang), exist_ok=True)
         usadas = set()
 
@@ -178,10 +215,12 @@ def montar():
                 return dic[k]
 
             novo = percorrer(doc,
-                             lambda t: H.escape(tr_pg(t), quote=False),
+                             lambda t: nb(H.escape(tr_pg(t), quote=False)),
                              lambda v, n, tag: H.escape(tr_pg(v), quote=True),
                              lambda t: quote(tr_pg(t), safe=''))
             novo = novo.replace('<html lang="pt-BR">', f'<html lang="{lang}">', 1)
+            # telefone com o código do país para quem lê de fora do Brasil
+            novo = novo.replace('>(65) 99811-5314<', '>+55 65 99811-5314<')
             # endereços próprios desta versão (canonical/og:url/JSON-LD); previas.js completa o resto do <head>
             url_pt = SITE + '/' + ('' if pg == 'index.html' else pg)
             url_lang = f'{SITE}/{lang}/' + ('' if pg == 'index.html' else pg)
@@ -194,15 +233,16 @@ def montar():
                     d['name'] = tr(d['name'])
                     d['url'] = url_lang
                     d['offers']['url'] = url_lang
-                    d['inLanguage'] = lang
                     empresa = d['provider']
-                elif d.get('@type') == 'LocalBusiness':
+                    empresa['url'] = f'{SITE}/{lang}/'
+                elif d.get('@type') in ('LocalBusiness', 'LodgingBusiness'):
                     d['url'] = url_lang
                     empresa = d
                 if empresa:
                     empresa['description'] = tr(empresa['description'])
-                    if empresa.get('priceRange'):
-                        empresa['priceRange'] = tr(empresa['priceRange'])
+                    for campo in ('priceRange', 'paymentAccepted', 'areaServed'):
+                        if empresa.get(campo):
+                            empresa[campo] = tr(empresa[campo])
                 return m.group(1) + json.dumps(d, ensure_ascii=False) + m.group(3)
             novo = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', ld, novo, flags=re.S)
             # seletor de idiomas: marca o idioma atual
@@ -218,7 +258,7 @@ def montar():
 
 
 def sitemap():
-    """sitemap.xml com as 27 páginas e as versões de cada uma nos outros idiomas."""
+    """sitemap.xml com as 33 páginas e as versões de cada uma nos outros idiomas."""
     versoes = [('pt-BR', ''), ('en', 'en/'), ('es', 'es/')]
     url = lambda pasta, pg: f'{SITE}/{pasta}' + ('' if pg == 'index.html' else pg)
     linhas = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -236,4 +276,4 @@ def sitemap():
 
 
 if __name__ == '__main__':
-    {'extrair': extrair, 'montar': montar}[sys.argv[1]]()
+    {'extrair': extrair, 'montar': montar, 'tipografia': tipografia}[sys.argv[1]]()

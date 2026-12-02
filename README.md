@@ -3,9 +3,10 @@ Site oficial do Cânion do Jatobá: passeios com o guia Victor em Vila Bela da S
 
 ## Como o site está organizado
 
-- Os arquivos `.html` na raiz são o site publicado (GitHub Pages, domínio em `CNAME`).
-- `previas/`: imagens de prévia (1200x630) que aparecem quando o link de cada passeio é compartilhado no WhatsApp, Instagram ou Facebook. A página inicial usa `capa.jpg`.
-- `ferramentas/previas.js`: gera as imagens de `previas/` e atualiza título, descrição e tags de compartilhamento (Open Graph) das 27 páginas (9 em cada idioma). Para mudar um preço, título ou descrição de prévia, edite a tabela `PAGINAS` no começo do arquivo e rode, na raiz do repositório (precisa de Node e Playwright com Chromium):
+- Os arquivos `.html` na raiz são o site publicado (GitHub Pages, domínio em `CNAME`): a página inicial, os 8 passeios, `como-chegar.html` (a página para mandar no WhatsApp no lugar do link do Google Maps) e `pousada.html`.
+- `ilustracoes/`: os desenhos que várias páginas usam, em SVG: o Victor (`victor-corpo.svg` e `victor-rosto.svg`) e as aves da região. As páginas apontam para eles com `/ilustracoes/nome.svg`.
+- `previas/`: imagens de prévia (1200x630) que aparecem quando o link de cada passeio é compartilhado no WhatsApp, Instagram ou Facebook. A da página inicial é `previas/inicio.jpg`; a `capa.jpg` é a capa antiga, que continua no ar para os links já compartilhados.
+- `ferramentas/previas.js`: gera as imagens de `previas/` e atualiza título, descrição e tags de compartilhamento (Open Graph) das 33 páginas (11 em cada idioma). Para mudar um preço, título ou descrição de prévia, edite a tabela `PAGINAS` no começo do arquivo e rode, na raiz do repositório (precisa de Node e Playwright com Chromium):
 
 ```
 node ferramentas/previas.js
@@ -25,5 +26,16 @@ node ferramentas/previas.js
 ```
 
 O `extrair` atualiza a lista de textos; o `montar` para com erro se faltar a tradução de algum texto novo (acrescente nos dois arquivos `.json`) e depois gera `en/`, `es/` e o `sitemap.xml`; o `previas.js` ajusta títulos, descrições e prévias dos três idiomas.
+
+Outros arquivos: `404.html` é uma página só, com as três línguas (o `montar` não gera cópias dela); `fontes/` tem as letras do site (Anton e Poppins); `favicon.ico`, `favicon-96.png` e `apple-touch-icon.png` são os ícones.
+
+Página nova: além de criar o `.html` na raiz, acrescente o nome dela na lista `PAGINAS` do `ferramentas/i18n.py`, na tabela `PAGINAS` do `ferramentas/previas.js` e em `ferramentas/traducoes/previas.json` (título, descrição e textos da prévia em inglês e espanhol).
+
+Detalhes que as ferramentas cuidam sozinhas (bom saber antes de procurar um texto no HTML):
+
+- **Espaço que não quebra.** O `montar` troca, no texto visível das páginas em português e das traduções, o espaço de `R$ 150`, `5 km`, `500 m` e `km 17` por `&nbsp;`, para o valor não se separar do `R$` no fim da linha. No arquivo fica `R$&nbsp;150`. As chaves dos dicionários continuam com espaço comum.
+- **Telefone.** Em português aparece `(65) 99811-5314`; em inglês e espanhol o `montar` escreve `+55 65 99811-5314`, com o código do país.
+- **Prévias.** O `previas.js` usa as fontes da pasta `fontes/` (não depende de internet) e põe o rosto do Victor na etiqueta das prévias dos passeios. Na tabela `PAGINAS`, `cenaDe` faz uma prévia usar o desenho de outra página (a da pousada usa a casa do `como-chegar.html`) e `seloMinX` encolhe o selo para ele não cobrir o desenho principal.
+- **Telas baixas.** Em celulares com menos de 620 px de altura útil (iPhone SE, por exemplo) a faixa do desenho no topo fica mais baixa; o CSS diminui o selo e põe o Victor ao lado do logo para nada ficar cortado.
 
 Atenção: este repositório é a versão oficial do site. Se o site for gerado de novo a partir de um script antigo (como um `gerar.py` usado antes da publicação), as correções feitas depois da publicação se perdem. Aplique qualquer mudança nova sobre os arquivos daqui.

@@ -1,121 +1,175 @@
 {
  "chapeu": {
-  "en": "GUIDED TOUR · VILA BELA, BRAZIL",
-  "es": "PASEO GUIADO · VILA BELA, BRASIL"
+  "en": "GUIDED TOUR WITH VICTOR · VILA BELA, BRAZIL",
+  "es": "PASEO CON EL GUÍA VICTOR · VILA BELA, BRASIL"
  },
  "inicio_frase": {
-  "en": "Waterfall hikes & the Guaporé River with a local guide",
-  "es": "Senderos, cascadas y el río Guaporé con guía local"
+  "en": "Hikes, waterfalls & the Guaporé River with Victor",
+  "es": "Senderos, cascadas y el río Guaporé con el guía Victor"
  },
  "paginas": {
   "index.html": {
    "en": {
-    "titulo": "Cânion do Jatobá | Guided tours with Victor in Vila Bela",
-    "descricao": "Waterfalls, trails and the Guaporé River with a local guide. Guesthouse and home-cooked lunch. Build your trip and book on WhatsApp.",
-    "alt": "Illustration of Cânion do Jatobá: trails, waterfalls and the Guaporé River with guide Victor, plus the guesthouse and home-cooked lunch"
+    "titulo": "Waterfall tours in Vila Bela, Mato Grosso | Cânion do Jatobá",
+    "descricao": "Waterfall hikes, a canyon swim and a Guaporé River sunset boat trip with Victor, a local guide in Vila Bela, Mato Grosso, Brazil. Book on WhatsApp.",
+    "alt": "Illustration of Cânion do Jatobá with guide Victor: trails, waterfalls and the Guaporé River in Vila Bela, Brazil",
+    "chapeu": "GUIDED TOURS · VILA BELA, BRAZIL"
    },
    "es": {
-    "titulo": "Cânion do Jatobá | Paseos con el guía Victor en Vila Bela",
-    "descricao": "Cascadas, senderos y el río Guaporé con guía local. Posada y almuerzo casero. Arma tu viaje y reserva por WhatsApp.",
-    "alt": "Ilustración del Cânion do Jatobá: senderos, cascadas y el río Guaporé con el guía Victor, posada y almuerzo casero"
+    "titulo": "Cascadas y paseos en Vila Bela, Brasil | Cânion do Jatobá",
+    "descricao": "Cascadas, cañón y paseo en barco por el río Guaporé con Victor, guía local en Vila Bela, Mato Grosso (Brasil). Posada y almuerzo. Reserva por WhatsApp.",
+    "alt": "Ilustración del Cânion do Jatobá con el guía Victor: senderos, cascadas y el río Guaporé en Vila Bela, Brasil",
+    "chapeu": "PASEOS GUIADOS · VILA BELA, BRASIL"
    }
   },
   "canion-do-jatoba.html": {
    "en": {
-    "titulo": "Jatobá Canyon | Easy guided hike in Vila Bela, Brazil",
-    "descricao": "Easy 5 km trail with swims in the canyon, Poço Azul and Poço das Noivas. Kid-friendly. R$ 150 + R$ 20 entry fee. Book on WhatsApp.",
-    "preco": "R$ 150 per person + R$ 20 entry fee"
+    "titulo": "Jatobá Canyon (Cânion do Jatobá) hike, Vila Bela, Brazil",
+    "descricao": "Easy 5 km round-trip trail to Jatobá Canyon in Vila Bela, Mato Grosso, with a swim inside the canyon. Kid-friendly. R$ 150 + R$ 20 entry fee. Book now.",
+    "preco": "R$ 150 per person + R$ 20 entry fee",
+    "nome": "Jatobá Canyon"
    },
    "es": {
-    "titulo": "Cânion do Jatobá | Caminata fácil con guía en Vila Bela",
-    "descricao": "Sendero fácil de 5 km con baño en el cañón, el Poço Azul y el Poço das Noivas. Apto para niños. R$ 150 + R$ 20 de entrada. Reserva por WhatsApp.",
-    "preco": "R$ 150 por persona + R$ 20 de entrada"
+    "titulo": "Cânion do Jatobá: caminata fácil al cañón, Vila Bela",
+    "descricao": "Sendero fácil de 5 km (ida y vuelta): baño en el cañón del Jatobá y regreso por el Poço Azul y el Poço das Noivas. Apto para niños. R$ 150 + R$ 20 de entrada.",
+    "preco": "R$ 150 por persona + R$ 20 de entrada",
+    "nome": "Cânion do Jatobá"
    }
   },
   "cachoeira-do-jatoba.html": {
    "en": {
-    "titulo": "Jatobá Falls | Guided adventure in Vila Bela, Brazil",
-    "descricao": "The hardest trail in Vila Bela: 12 km, a rope-assisted climb and a swim at the top of the waterfall. Adults only. R$ 250 + R$ 20 entry fee.",
-    "preco": "R$ 250 per person + R$ 20 entry fee"
+    "titulo": "Jatobá Falls (Cachoeira do Jatobá) hike, Vila Bela, Brazil",
+    "descricao": "The hardest trail in Vila Bela, Mato Grosso: 12 km round trip, a rope-assisted climb and a swim at the top of Jatobá Falls. Adults only. R$ 250 + R$ 20.",
+    "preco": "R$ 250 per person + R$ 20 entry fee",
+    "nome": "Jatobá Falls"
    },
    "es": {
-    "titulo": "Cachoeira do Jatobá | Aventura con guía en Vila Bela, Brasil",
-    "descricao": "El sendero más difícil de Vila Bela: 12 km, subida con cuerda y baño en lo alto de la cascada. Solo adultos. R$ 250 + R$ 20 de entrada.",
-    "preco": "R$ 250 por persona + R$ 20 de entrada"
+    "titulo": "Cachoeira do Jatobá: cascada y aventura en Vila Bela",
+    "descricao": "El sendero más difícil de Vila Bela, Mato Grosso: 12 km ida y vuelta, subida con cuerda y baño en lo alto de la cascada. Solo adultos. R$ 250 + R$ 20.",
+    "preco": "R$ 250 por persona + R$ 20 de entrada",
+    "nome": "Cachoeira do Jatobá"
    }
   },
   "cascata-dos-namorados.html": {
    "en": {
-    "titulo": "Lovers Falls | Family tour in Vila Bela, Brazil",
-    "descricao": "Flat 3.6 km trail to Lovers Falls and Cascatinha. Kid-friendly. R$ 120, no entry fee. Book on WhatsApp.",
-    "preco": "R$ 120 per person · no entry fee"
+    "titulo": "Lovers Falls (Cascata dos Namorados) family hike, Vila Bela",
+    "descricao": "Flat 3.6 km round trip to Lovers Falls (Cascata dos Namorados) and Cascatinha in Vila Bela, Mato Grosso. Kid-friendly. R$ 120, no entry fee. Book now.",
+    "preco": "R$ 120 per person · no entry fee",
+    "nome": "Lovers Falls"
    },
    "es": {
-    "titulo": "Cascata dos Namorados | Paseo familiar en Vila Bela, Brasil",
-    "descricao": "Sendero plano de 3,6 km hasta la Cascata dos Namorados y la Cascatinha. Apto para niños. R$ 120, sin tarifa de entrada. Reserva por WhatsApp.",
-    "preco": "R$ 120 por persona · sin tarifa de entrada"
+    "titulo": "Cascata dos Namorados: cascada en familia, Vila Bela, Brasil",
+    "descricao": "Sendero plano de 3,6 km (ida y vuelta) hasta la Cascata dos Namorados y la Cascatinha, en Vila Bela, Mato Grosso. Apto para niños. R$ 120. Reserva ya.",
+    "preco": "R$ 120 por persona · sin tarifa de entrada",
+    "nome": "Cascata dos Namorados"
    }
   },
   "rio-guapore.html": {
    "en": {
-    "titulo": "Guaporé River | Sunset boat tour in Vila Bela, Brazil",
-    "descricao": "Late-afternoon boat trip at sunset, with a chance to see river dolphins, macaws and monkeys. R$ 250, no extra fees. Kids 5 to 10 pay half.",
-    "preco": "R$ 250 per person · boat included"
+    "titulo": "Guaporé River sunset boat tour, Vila Bela, Mato Grosso",
+    "descricao": "Sunset boat trip on the Guaporé River in Vila Bela, Mato Grosso, with a chance to see river dolphins, macaws and monkeys. R$ 250, boat included. Book now.",
+    "preco": "R$ 250 per person · boat included",
+    "nome": "Guaporé River"
    },
    "es": {
-    "titulo": "Río Guaporé | Paseo en barco al atardecer en Vila Bela",
-    "descricao": "Paseo en barco al atardecer, con posibilidad de ver delfines de río, guacamayos y monos. R$ 250, sin tarifas extra. Niños de 5 a 10 años pagan la mitad.",
-    "preco": "R$ 250 por persona · barco incluido"
+    "titulo": "Paseo en barco por el río Guaporé (Iténez), Vila Bela",
+    "descricao": "Al atardecer, en barco por el río Guaporé (Iténez en Bolivia), con posibilidad de ver delfines de río, guacamayos y monos. R$ 250 con barco. Reserva ya.",
+    "preco": "R$ 250 por persona · barco incluido",
+    "nome": "Río Guaporé"
    }
   },
   "cachoeira-do-capivari.html": {
    "en": {
-    "titulo": "Capivari Falls | All-ages tour in Vila Bela, Brazil",
-    "descricao": "You park facing the waterfall, so kids and seniors can come. R$ 150 + R$ 20 entry fee. With the Cipó Trail, R$ 250. Book on WhatsApp.",
+    "titulo": "Capivari Falls (Cachoeira do Capivari), Vila Bela, Brazil",
+    "descricao": "Nov–May: park right in front of Capivari Falls, 38 km from Vila Bela, Mato Grosso; fine for kids and seniors. R$ 150 + R$ 20. Dry season: Cipó Trail only.",
     "preco": "R$ 150 per person + R$ 20 entry fee",
-    "extra": "With the Cipó Trail: R$ 250"
+    "extra": "With the Cipó Trail: R$ 250 + R$ 20 entry fee",
+    "nome": "Capivari Falls"
    },
    "es": {
-    "titulo": "Cachoeira do Capivari | Para todas las edades, Vila Bela",
-    "descricao": "Estacionas frente a la cascada: pueden ir niños y adultos mayores. R$ 150 + R$ 20 de entrada. Con la Trilha do Cipó, R$ 250. Reserva por WhatsApp.",
+    "titulo": "Cachoeira do Capivari: cascada en Vila Bela, Mato Grosso",
+    "descricao": "Nov a may: estacionas frente a la cascada, a 38 km de Vila Bela; apta para niños y adultos mayores. R$ 150 + R$ 20. Jun a oct: solo con la Trilha do Cipó.",
     "preco": "R$ 150 por persona + R$ 20 de entrada",
-    "extra": "Con la Trilha do Cipó: R$ 250"
+    "extra": "Con la Trilha do Cipó: R$ 250 + R$ 20 de entrada",
+    "nome": "Cachoeira do Capivari"
    }
   },
   "cachoeira-da-poaia.html": {
    "en": {
-    "titulo": "Poaia Falls | Guided hike in Vila Bela, Brazil",
-    "descricao": "Hard 10 km trail with natural pools and the viewpoint over Lovers Falls. R$ 200, no entry fee. Book on WhatsApp.",
-    "preco": "R$ 200 per person · no entry fee"
+    "titulo": "Poaia Falls (Cachoeira da Poaia) hike, Vila Bela, Brazil",
+    "descricao": "Hard 10 km round trip with natural pools, waterfalls and a viewpoint over Lovers Falls, in Vila Bela, Mato Grosso. R$ 200, no entry fee. Book on WhatsApp.",
+    "preco": "R$ 200 per person · no entry fee",
+    "nome": "Poaia Falls"
    },
    "es": {
-    "titulo": "Cachoeira da Poaia | Caminata con guía en Vila Bela, Brasil",
-    "descricao": "Sendero difícil de 10 km con piscinas naturales y el mirador de la Cascata dos Namorados. R$ 200, sin tarifa de entrada. Reserva por WhatsApp.",
-    "preco": "R$ 200 por persona · sin tarifa de entrada"
+    "titulo": "Cachoeira da Poaia: piscinas naturales en Vila Bela, Brasil",
+    "descricao": "Caminata difícil de 10 km con piscinas naturales, cascadas y el mirador de la Cascata dos Namorados, en Vila Bela, Mato Grosso. R$ 200. No se paga entrada.",
+    "preco": "R$ 200 por persona · sin tarifa de entrada",
+    "nome": "Cachoeira da Poaia"
    }
   },
   "funil-e-samambaia.html": {
    "en": {
-    "titulo": "Funil and Samambaia Falls | Guided hike in Vila Bela",
-    "descricao": "Moderate 8 km trail to Funil Falls and Samambaia Falls. R$ 200 + R$ 20 entry fee. Book on WhatsApp.",
-    "preco": "R$ 200 per person + R$ 20 entry fee"
+    "titulo": "Funil and Samambaia Falls hike, Vila Bela, Mato Grosso",
+    "descricao": "Moderate 8 km round-trip hike (4 km each way) to Funil Falls and Samambaia Falls in Vila Bela, Mato Grosso. R$ 200 + R$ 20 entry fee. Book on WhatsApp.",
+    "preco": "R$ 200 per person + R$ 20 entry fee",
+    "nome": "Funil and Samambaia Falls"
    },
    "es": {
-    "titulo": "Funil e Samambaia | Dos cascadas con guía en Vila Bela",
-    "descricao": "Sendero moderado de 8 km hasta la Cachoeira do Funil y la Cachoeira da Samambaia. R$ 200 + R$ 20 de entrada. Reserva por WhatsApp.",
-    "preco": "R$ 200 por persona + R$ 20 de entrada"
+    "titulo": "Funil e Samambaia: dos cascadas en Vila Bela, Brasil",
+    "descricao": "Sendero moderado de 8 km (ida y vuelta) con dos cascadas, la Cachoeira do Funil y la de Samambaia, en Vila Bela, Mato Grosso. R$ 200 + R$ 20. Reserva ya.",
+    "preco": "R$ 200 por persona + R$ 20 de entrada",
+    "nome": "Funil e Samambaia"
    }
   },
   "teresa-de-benguela.html": {
    "en": {
-    "titulo": "Teresa de Benguela Falls | Guided hike in Vila Bela",
-    "descricao": "A 4 km hike (2 km uphill) to Teresa de Benguela Falls, Encanto Falls and Poço do Amor. R$ 230, no entry fee.",
-    "preco": "R$ 230 per person · no entry fee"
+    "titulo": "Teresa de Benguela Falls hike, Vila Bela, Mato Grosso",
+    "descricao": "4 km hike (2 km uphill) to Teresa de Benguela Falls, Encanto Falls and Poço do Amor in Vila Bela, Mato Grosso. R$ 230, no entry fee. Book on WhatsApp.",
+    "preco": "R$ 230 per person · no entry fee",
+    "nome": "Teresa de Benguela Falls"
    },
    "es": {
-    "titulo": "Teresa de Benguela | Caminata con guía en Vila Bela, Brasil",
-    "descricao": "4 km de sendero, 2 de subida, hasta la Cachoeira Teresa de Benguela, la Cachoeira do Encanto y el Poço do Amor. R$ 230, sin tarifa de entrada.",
-    "preco": "R$ 230 por persona · sin tarifa de entrada"
+    "titulo": "Cachoeira Teresa de Benguela: caminata en Vila Bela, Brasil",
+    "descricao": "4 km de sendero (2 de subida) a la Cachoeira Teresa de Benguela, la Cachoeira do Encanto y el Poço do Amor. Vila Bela, Mato Grosso. R$ 230. Reserva ya.",
+    "preco": "R$ 230 por persona · sin tarifa de entrada",
+    "nome": "Teresa de Benguela"
+   }
+  },
+  "como-chegar.html": {
+   "en": {
+    "titulo": "How to get to Pousada Cânion do Jatobá, Vila Bela",
+    "descricao": "Address, map and tips to reach Pousada Cânion do Jatobá at km 17 of highway MT-199 in Vila Bela da Santíssima Trindade, Mato Grosso. Open in Google Maps.",
+    "preco": "Highway MT-199, km 17 · Vila Bela, Brazil",
+    "chapeu": "ADDRESS & MAP",
+    "nome": "How to get here",
+    "alt": "Illustrated map: Pousada Cânion do Jatobá is at km 17 of highway MT-199 in Vila Bela da Santíssima Trindade, Brazil"
+   },
+   "es": {
+    "titulo": "Cómo llegar a la Pousada Cânion do Jatobá, Vila Bela",
+    "descricao": "Dirección, mapa y consejos para llegar a la Pousada Cânion do Jatobá, en el km 17 de la MT-199, en Vila Bela, Mato Grosso (Brasil). Ábrelo en Google Maps.",
+    "preco": "MT-199, km 17 · Vila Bela, Brasil",
+    "chapeu": "DIRECCIÓN Y MAPA",
+    "nome": "Cómo llegar",
+    "alt": "Mapa ilustrado: la Pousada Cânion do Jatobá está en el km 17 de la MT-199, en Vila Bela da Santíssima Trindade, Brasil"
+   }
+  },
+  "pousada.html": {
+   "en": {
+    "titulo": "Pousada Cânion do Jatobá guesthouse, Vila Bela, Brazil",
+    "descricao": "Double room with breakfast for R$ 250 in rural Vila Bela, Mato Grosso. Private bathroom, A/C and Wi-Fi; kids 12 and under stay free. Book on WhatsApp.",
+    "preco": "R$ 250 double room, breakfast included",
+    "chapeu": "GUESTHOUSE · VILA BELA, BRAZIL",
+    "nome": "Pousada Cânion do Jatobá",
+    "alt": "Illustration of Pousada Cânion do Jatobá in Vila Bela, Brazil: R$ 250 double room, breakfast included"
+   },
+   "es": {
+    "titulo": "Pousada Cânion do Jatobá en Vila Bela, Brasil, con desayuno",
+    "descricao": "Habitación doble con desayuno por R$ 250 en la zona rural de Vila Bela, Mato Grosso. Baño, aire y Wi-Fi; niños hasta 12 años no pagan. Reserva por WhatsApp.",
+    "preco": "R$ 250 habitación doble, con desayuno",
+    "chapeu": "POSADA · VILA BELA, BRASIL",
+    "nome": "Pousada Cânion do Jatobá",
+    "alt": "Ilustración de la Pousada Cânion do Jatobá en Vila Bela, Brasil: R$ 250 habitación doble, con desayuno"
    }
   }
  }

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-328 -240 636 357" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Tucanuçu (Ramphastos toco) · voando · adesivo para caniondojatoba.com.br -->
+  <defs>
+    <path id="ave-tt-v-asaT" d="M6 -54 C6 -92 -10 -126 -36 -152 C-58 -174 -90 -190 -130 -198 C-131.6 -208.4 -157.6 -204.4 -156 -194 C-161.6 -200.4 -177.6 -186.4 -172 -180 C-180 -183.2 -188 -163.2 -180 -160 C-189.6 -159.2 -187.6 -135.2 -178 -136 C-164 -100 -142 -68 -122 -50 Z"/>
+    <path id="ave-tt-v-asaF" d="M38 -50 C42 -92 28 -132 2 -162 C-20 -188 -50 -208 -88 -220 C-91.2 -232 -121.2 -224 -118 -212 C-126 -220 -146 -200 -138 -192 C-149.2 -195.2 -157.2 -167.2 -146 -164 C-158 -163.2 -156 -133.2 -144 -134 C-128 -96 -102 -60 -80 -42 Z"/>
+    <path id="ave-tt-v-cauda" d="M-112 -12 C-162 -20 -232 -24 -290 -18 C-308 -14 -312 32 -294 40 C-232 46 -162 42 -112 32 Z"/>
+    <path id="ave-tt-v-corpo" d="M58 -62 C84 -62 102 -46 104 -24 L102 34 C98 50 88 64 72 76 C40 94 -24 94 -74 78 C-104 68 -124 54 -140 36 C-124 8 -102 -10 -72 -26 C-32 -44 8 -58 30 -60 C40 -62 48 -62 58 -62 Z"/>
+    <path id="ave-tt-v-sup" d="M88 -54 C150 -76 230 -54 280 2 C284 10 280 18 272 17 C228 7 154 -2 94 -2 Z"/>
+    <path id="ave-tt-v-inf" d="M94 -2 C154 0 228 9 272 19 C238 34 166 44 92 38 Z"/>
+    <clipPath id="ave-tt-v-csup">
+      <use href="#ave-tt-v-sup"/>
+    </clipPath>
+    <clipPath id="ave-tt-v-ccorpo">
+      <use href="#ave-tt-v-corpo"/>
+    </clipPath>
+    <clipPath id="ave-tt-v-casaF">
+      <use href="#ave-tt-v-asaF"/>
+    </clipPath>
+    <clipPath id="ave-tt-v-cbico">
+      <use href="#ave-tt-v-sup"/>
+      <use href="#ave-tt-v-inf"/>
+    </clipPath>
+  </defs>
+  <g transform="rotate(-6)">
+    <g fill="#fff" stroke="#fff" stroke-width="44">
+      <use href="#ave-tt-v-asaT"/>
+      <use href="#ave-tt-v-cauda"/>
+      <use href="#ave-tt-v-corpo"/>
+      <use href="#ave-tt-v-asaF"/>
+      <use href="#ave-tt-v-inf"/>
+      <use href="#ave-tt-v-sup"/>
+    </g>
+    <use href="#ave-tt-v-asaT" fill="#1f1b18" stroke="#3b2c12" stroke-width="7"/>
+    <use href="#ave-tt-v-cauda" fill="#1f1b18" stroke="#3b2c12" stroke-width="7"/>
+    <path d="M-100 -22 C-122 -32 -156 -32 -184 -18 C-164 -2 -130 2 -102 -2 Z" fill="#fffaf0" stroke="#3b2c12" stroke-width="4.5"/>
+    <path d="M-98 50 C-118 68 -152 72 -182 58 C-162 42 -128 38 -102 38 Z" fill="#d7262c" stroke="#3b2c12" stroke-width="4.5"/>
+    <use href="#ave-tt-v-corpo" fill="#1f1b18"/>
+    <path clip-path="url(#ave-tt-v-ccorpo)" d="M100 -10 C72 -8 44 -6 28 6 C12 20 16 50 36 66 C58 82 86 74 100 52 Z" fill="#fffaf0" stroke="#3b2c12" stroke-width="4.5"/>
+    <use href="#ave-tt-v-corpo" fill="none" stroke="#3b2c12" stroke-width="7"/>
+    <path d="M100 -40 C84 -50 52 -48 40 -32 C32 -18 42 -4 60 -2 C80 0 96 -10 102 -22 Z" fill="#f6a530" stroke="#3b2c12" stroke-width="4.5"/>
+    <circle cx="64" cy="-24" r="11" fill="#3e7bd6" stroke="#3b2c12" stroke-width="3"/>
+    <circle cx="65.1" cy="-24" r="5.7" fill="#3a2414"/>
+    <circle cx="62.7" cy="-26.2" r="1.9" fill="#fff"/>
+    <use href="#ave-tt-v-asaF" fill="#3d3530"/>
+    <path clip-path="url(#ave-tt-v-casaF)" d="M-30.8 -69.6 C-21.2 -73.9 -35.6 -105.9 -45.2 -101.5 C-35.7 -106.5 -52.3 -138.3 -61.8 -133.4 C-52.4 -137.8 -67.1 -169.1 -76.5 -164.7 C-67.9 -167.7 -77.9 -196.5 -86.5 -193.5 C-80.7 -194.1 -82.6 -213.6 -88.4 -213" fill="none" stroke="#6e625a" stroke-width="4.5"/>
+    <use href="#ave-tt-v-asaF" fill="none" stroke="#3b2c12" stroke-width="7"/>
+    <use href="#ave-tt-v-inf" fill="#f28c1b"/>
+    <use href="#ave-tt-v-sup" fill="#f28c1b"/>
+    <g clip-path="url(#ave-tt-v-csup)">
+      <path d="M88 -54 C150 -76 230 -54 280 2" fill="none" stroke="#e2531d" stroke-width="20"/>
+      <ellipse cx="262" cy="-6" rx="38" ry="27" transform="rotate(32 262 -6)" fill="#1f1b18"/>
+    </g>
+    <path clip-path="url(#ave-tt-v-cbico)" d="M84 -60 L101 -60 L101 44 L84 44 Z" fill="#1f1b18"/>
+    <use href="#ave-tt-v-inf" fill="none" stroke="#3b2c12" stroke-width="7"/>
+    <use href="#ave-tt-v-sup" fill="none" stroke="#3b2c12" stroke-width="7"/>
+  </g>
+</svg>

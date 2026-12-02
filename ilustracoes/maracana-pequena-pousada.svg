@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-99 7 443 538" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Maracanã-pequena (Diopsittaca nobilis longipennis) · pousada no galho · adesivo para caniondojatoba.com.br -->
+  <defs>
+    <path id="ave-mp-p-cauda" d="M-30 0 C-38 80 -22 170 2 246 C24 170 38 80 30 0 Z"/>
+    <path id="ave-mp-p-corpo" d="M170 32 C200 32 220 52 220 80 L214 112 C210 122 206 130 204 138 C228 164 234 206 222 246 C210 278 184 298 148 304 C118 308 94 298 86 278 C76 244 80 186 96 138 C104 108 114 84 130 64 C140 46 152 32 170 32 Z"/>
+    <path id="ave-mp-p-asa" d="M152 118 C182 130 192 170 182 208 C172 246 154 282 130 314 C118 332 106 352 96 376 C86 346 80 314 80 280 C80 222 92 166 112 136 C124 122 138 116 152 118 Z"/>
+    <path id="ave-mp-p-galho" d="M-24 300 C40 296 120 294 196 290 C224 289 248 287 266 286 C276 294 276 314 266 322 C200 324 120 326 40 330 L-24 332 C-34 324 -34 308 -24 300 Z"/>
+    <path id="ave-mp-p-folha" d="M246 252 C262 226 290 214 318 216 C306 242 280 256 246 252 Z"/>
+    <path id="ave-mp-p-folha2" d="M-6 300 C-22 276 -48 266 -74 270 C-62 294 -36 306 -6 300 Z"/>
+    <path id="ave-mp-p-maxila" d="M206 56 C232 52 254 74 254 104 C254 120 248 132 240 140 C237 128 231 118 222 112 C214 109 206 109 198 109 Z"/>
+    <path id="ave-mp-p-mand" d="M198 109 C210 109 222 114 230 122 C232 136 224 146 212 146 C202 146 194 138 192 126 Z"/>
+    <clipPath id="ave-mp-p-casa">
+      <use href="#ave-mp-p-asa"/>
+    </clipPath>
+    <clipPath id="ave-mp-p-ccauda">
+      <use href="#ave-mp-p-cauda"/>
+    </clipPath>
+    <clipPath id="ave-mp-p-ccorpo">
+      <use href="#ave-mp-p-corpo"/>
+    </clipPath>
+  </defs>
+  <g fill="#fff" stroke="#fff" stroke-width="44">
+    <use href="#ave-mp-p-galho"/>
+    <use href="#ave-mp-p-folha"/>
+    <use href="#ave-mp-p-folha2"/>
+    <use href="#ave-mp-p-corpo"/>
+    <use href="#ave-mp-p-asa"/>
+    <use href="#ave-mp-p-mand"/>
+    <use href="#ave-mp-p-maxila"/>
+    <g transform="translate(112 282) rotate(16)">
+      <use href="#ave-mp-p-cauda"/>
+    </g>
+    <path d="M210 292 C226 274 238 262 252 252" stroke-width="56"/>
+  </g>
+  <g transform="translate(112 282) rotate(16)">
+    <use href="#ave-mp-p-cauda" fill="#3e9b3f"/>
+    <path clip-path="url(#ave-mp-p-ccauda)" d="M8 0 C14 80 10 170 2 250 L40 250 L40 0 Z" fill="#b7b94a" stroke="#3b2c12" stroke-width="4.5"/>
+    <use href="#ave-mp-p-cauda" fill="none" stroke="#3b2c12" stroke-width="7"/>
+  </g>
+  <path d="M210 292 C226 274 238 262 252 252" fill="none" stroke="#3b2c12" stroke-width="19"/>
+  <path d="M210 292 C226 274 238 262 252 252" fill="none" stroke="#8a5a2e" stroke-width="12"/>
+  <use href="#ave-mp-p-galho" fill="#8a5a2e" stroke="#3b2c12" stroke-width="7"/>
+  <use href="#ave-mp-p-folha" fill="#a8b24c" stroke="#3b2c12" stroke-width="7"/>
+  <path d="M252 250 C270 238 290 228 310 220" fill="none" stroke="#6f8a3a" stroke-width="3.5"/>
+  <use href="#ave-mp-p-folha2" fill="#a8b24c" stroke="#3b2c12" stroke-width="7"/>
+  <path d="M-10 298 C-30 286 -50 278 -68 272" fill="none" stroke="#6f8a3a" stroke-width="3.5"/>
+  <use href="#ave-mp-p-corpo" fill="#3e9b3f" stroke="#3b2c12" stroke-width="7"/>
+  <path clip-path="url(#ave-mp-p-ccorpo)" d="M185 68 C179 54 170 40 154 28 L150 0 L260 0 L260 90 Z" fill="#4f78b8" stroke="#3b2c12" stroke-width="4.5"/>
+  <use href="#ave-mp-p-corpo" fill="none" stroke="#3b2c12" stroke-width="7"/>
+  <use href="#ave-mp-p-asa" fill="#2f8436"/>
+  <g clip-path="url(#ave-mp-p-casa)" fill="none" stroke-width="4.5">
+    <path d="M150 112 C182 124 194 166 184 208" stroke="#d3262b" stroke-width="30"/>
+    <path d="M150 252 L108 350 M128 262 L100 352" stroke="#3b2c12"/>
+  </g>
+  <use href="#ave-mp-p-asa" fill="none" stroke="#3b2c12" stroke-width="7"/>
+  <path d="M142 271 L142 292 M142 292 C154 283 169 286 172 304 M142 292 C151 292 160 298 160 313 M142 292 C130 283 116.5 286 113.5 304 M142 292 C133 292 125.5 298 125.5 313" fill="none" stroke="#3b2c12" stroke-width="22.5"/>
+  <path d="M142 271 L142 292 M142 292 C154 283 169 286 172 304 M142 292 C151 292 160 298 160 313 M142 292 C130 283 116.5 286 113.5 304 M142 292 C133 292 125.5 298 125.5 313" fill="none" stroke="#8a8f93" stroke-width="10.5"/>
+  <path d="M180 269 L180 290 M180 290 C192 281 207 284 210 302 M180 290 C189 290 198 296 198 311 M180 290 C168 281 154.5 284 151.5 302 M180 290 C171 290 163.5 296 163.5 311" fill="none" stroke="#3b2c12" stroke-width="22.5"/>
+  <path d="M180 269 L180 290 M180 290 C192 281 207 284 210 302 M180 290 C189 290 198 296 198 311 M180 290 C168 281 154.5 284 151.5 302 M180 290 C171 290 163.5 296 163.5 311" fill="none" stroke="#8a8f93" stroke-width="10.5"/>
+  <path d="M210 74 C198 64 168 62 156 74 C148 88 156 104 172 108 C188 112 202 104 210 94 Z" fill="#fff" stroke="#3b2c12" stroke-width="4.5"/>
+  <circle cx="176" cy="86" r="9" fill="#e5532a" stroke="#3b2c12" stroke-width="3"/>
+  <circle cx="177.8" cy="86" r="4.3" fill="#231d18"/>
+  <circle cx="174.8" cy="83.2" r="1.9" fill="#fff"/>
+  <use href="#ave-mp-p-mand" fill="#3a3a3c" stroke="#3b2c12" stroke-width="7"/>
+  <use href="#ave-mp-p-maxila" fill="#f3ecdc" stroke="#3b2c12" stroke-width="7"/>
+</svg>

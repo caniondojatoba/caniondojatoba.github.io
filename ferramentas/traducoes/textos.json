@@ -65,6 +65,18 @@
   ]
  },
  {
+  "texto": "Quanto custa?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html",
+   "cachoeira-do-capivari.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
   "texto": "ATÉ 12",
   "tipos": [
    "texto"
@@ -108,7 +120,8 @@
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "pousada.html"
   ]
  },
  {
@@ -155,6 +168,16 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "CÂNION DO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "como-chegar.html"
   ]
  },
  {
@@ -206,7 +229,8 @@
   ],
   "paginas": [
    "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html"
+   "cachoeira-do-jatoba.html",
+   "como-chegar.html"
   ]
  },
  {
@@ -242,7 +266,7 @@
   ]
  },
  {
-  "texto": "PASSEIO COM GUIA LOCAL",
+  "texto": "PASSEIO COM O GUIA VICTOR",
   "tipos": [
    "texto"
   ],
@@ -280,6 +304,24 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Perguntas",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html"
   ]
  },
  {
@@ -348,22 +390,6 @@
   ]
  },
  {
-  "texto": "Ver a pousada",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
-  ]
- },
- {
   "texto": "combinam",
   "tipos": [
    "texto"
@@ -389,6 +415,24 @@
    "cachoeira-do-jatoba.html",
    "cachoeira-do-capivari.html",
    "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "frequentes",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html"
   ]
  },
  {
@@ -472,6 +516,16 @@
   ]
  },
  {
+  "texto": "Tem taxa de entrada?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html",
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
   "texto": "de entrada",
   "tipos": [
    "texto"
@@ -480,6 +534,16 @@
    "cascata-dos-namorados.html",
    "cachoeira-da-poaia.html",
    "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "POUSADA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html",
+   "pousada.html"
   ]
  },
  {
@@ -577,6 +641,16 @@
   ]
  },
  {
+  "texto": "38 km da cidade",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "rio-guapore.html"
+  ]
+ },
+ {
   "texto": "4 km",
   "tipos": [
    "texto"
@@ -638,6 +712,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -649,6 +725,16 @@
   "paginas": [
    "index.html",
    "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Abrir no Google Maps",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "como-chegar.html"
   ]
  },
  {
@@ -666,6 +752,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -685,6 +773,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ],
   "onde": "a[aria-label]"
@@ -703,7 +793,18 @@
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "Arroz, feijão, macarrão e salada de maionese",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "pousada.html"
   ]
  },
  {
@@ -721,6 +822,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -750,6 +853,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -761,6 +866,16 @@
   "paginas": [
    "index.html",
    "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "CARRO NA PORTA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "rio-guapore.html"
   ]
  },
  {
@@ -802,13 +917,13 @@
   "onde": "input[data-nome]"
  },
  {
-  "texto": "Carro na porta",
+  "texto": "Café da manhã incluso",
   "tipos": [
    "texto"
   ],
   "paginas": [
    "index.html",
-   "rio-guapore.html"
+   "pousada.html"
   ]
  },
  {
@@ -820,6 +935,7 @@
   "paginas": [
    "index.html",
    "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
    "cachoeira-da-poaia.html"
   ],
   "onde": "input[data-nome]"
@@ -839,27 +955,10 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
- },
- {
-  "texto": "Chamar no WhatsApp",
-  "tipos": [
-   "atributo"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html",
-   "404.html"
-  ],
-  "onde": "a[aria-label]"
  },
  {
   "texto": "Choveu forte?",
@@ -910,6 +1009,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -931,6 +1032,16 @@
   ]
  },
  {
+  "texto": "Consultar datas",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "pousada.html"
+  ]
+ },
+ {
   "texto": "Contato",
   "tipos": [
    "texto"
@@ -945,6 +1056,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -962,7 +1075,19 @@
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "Criança até 12 anos não paga",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "pousada.html"
   ]
  },
  {
@@ -990,6 +1115,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -1001,6 +1128,7 @@
   ],
   "paginas": [
    "index.html",
+   "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
    "rio-guapore.html",
    "cachoeira-do-capivari.html",
@@ -1023,6 +1151,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ],
   "onde": "a[aria-label]"
@@ -1040,6 +1170,18 @@
   ]
  },
  {
+  "texto": "Desenho do Victor, guia local, acenando com o cajado na mão",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "como-chegar.html",
+   "pousada.html"
+  ],
+  "onde": "img[alt]"
+ },
+ {
   "texto": "Difícil",
   "tipos": [
    "texto"
@@ -1049,6 +1191,16 @@
    "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
    "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Duas carnes, geralmente frango e carne de gado",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "pousada.html"
   ]
  },
  {
@@ -1066,6 +1218,16 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Encomende junto com a reserva do passeio",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "pousada.html"
   ]
  },
  {
@@ -1100,8 +1262,42 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
+ },
+ {
+  "texto": "Falar com o Victor",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "como-chegar.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Falar com o Victor no WhatsApp",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "404.html"
+  ],
+  "onde": "a[aria-label]"
  },
  {
   "texto": "Fale com o Victor no WhatsApp:",
@@ -1208,8 +1404,21 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
+ },
+ {
+  "texto": "Ilustração: a pousada fica no km 17 da MT-199, ao pé da Serra Ricardo Franco",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "como-chegar.html"
+  ],
+  "onde": "svg[aria-label]"
  },
  {
   "texto": "Já fez trilha com o Victor?",
@@ -1225,7 +1434,9 @@
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html"
   ]
  },
  {
@@ -1277,6 +1488,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -1301,24 +1514,36 @@
   ]
  },
  {
+  "texto": "Olá, Victor! Vim pelo site e quero saber da hospedagem na pousada. Datas: Número de pessoas:",
+  "tipos": [
+   "whatsapp"
+  ],
+  "paginas": [
+   "index.html",
+   "pousada.html"
+  ],
+  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
   "texto": "Olá, Victor! Vim pelo site e quero saber dos passeios. Data: Número de pessoas:",
   "tipos": [
    "whatsapp"
   ],
   "paginas": [
    "index.html",
+   "como-chegar.html",
    "404.html"
   ],
   "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
  },
  {
-  "texto": "PARA TODAS AS IDADES",
+  "texto": "Os passeios saem com o seu carro. O Victor combina o ponto de encontro pelo WhatsApp.",
   "tipos": [
    "texto"
   ],
   "paginas": [
    "index.html",
-   "rio-guapore.html"
+   "como-chegar.html"
   ]
  },
  {
@@ -1336,6 +1561,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -1354,6 +1581,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -1405,6 +1634,34 @@
   ]
  },
  {
+  "texto": "Pix, cartão, dinheiro",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "Posso levar criança?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
   "texto": "Pousada",
   "tipos": [
    "texto"
@@ -1419,7 +1676,19 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
+  ]
+ },
+ {
+  "texto": "Pousada Cânion do Jatobá",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "como-chegar.html"
   ]
  },
  {
@@ -1440,6 +1709,26 @@
   ]
  },
  {
+  "texto": "Pular para o conteúdo",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "404.html"
+  ]
+ },
+ {
   "texto": "PÔR DO SOL NO RIO",
   "tipos": [
    "texto"
@@ -1448,6 +1737,16 @@
    "index.html",
    "canion-do-jatoba.html",
    "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Quarto com banheiro, ar-condicionado e Wi-Fi",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "pousada.html"
   ]
  },
  {
@@ -1464,7 +1763,8 @@
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "pousada.html"
   ]
  },
  {
@@ -1488,11 +1788,24 @@
  {
   "texto": "R$ 250",
   "tipos": [
+   "texto",
+   "json-ld"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-capivari.html",
+   "pousada.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "R$ 45",
+  "tipos": [
    "texto"
   ],
   "paginas": [
    "index.html",
-   "cachoeira-do-capivari.html"
+   "pousada.html"
   ]
  },
  {
@@ -1523,6 +1836,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -1540,7 +1855,9 @@
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html"
   ]
  },
  {
@@ -1574,6 +1891,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ],
   "onde": "nav[aria-label]"
@@ -1593,6 +1912,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -1655,6 +1976,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -1670,7 +1993,7 @@
   ]
  },
  {
-  "texto": "Trilha leve com banho no cânion, no Poço Azul e no Poço das Noivas.",
+  "texto": "Trilha leve com banho no cânion e volta pelo Poço Azul e pelo Poço das Noivas.",
   "tipos": [
    "texto"
   ],
@@ -1723,7 +2046,26 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
+  ]
+ },
+ {
+  "texto": "Ver a pousada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
   ]
  },
  {
@@ -1750,11 +2092,13 @@
   ],
   "paginas": [
    "index.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
  {
-  "texto": "Vila Bela da Santíssima Trindade – MT, 78245-000",
+  "texto": "Vila Bela da Santíssima Trindade – MT,",
   "tipos": [
    "texto"
   ],
@@ -1768,8 +2112,28 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
+ },
+ {
+  "texto": "Vila Bela da Santíssima Trindade, Mato Grosso, Brasil",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
  },
  {
   "texto": "Você segue com o seu carro até o começo de cada passeio.",
@@ -1806,7 +2170,7 @@
   ]
  },
  {
-  "texto": "WhatsApp (65) 99811-5314",
+  "texto": "WhatsApp",
   "tipos": [
    "texto"
   ],
@@ -1820,6 +2184,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -1849,6 +2215,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
    "404.html"
   ]
  },
@@ -1900,7 +2268,8 @@
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "pousada.html"
   ]
  },
  {
@@ -1953,15 +2322,6 @@
   ]
  },
  {
-  "texto": "Falar com o Victor",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "404.html"
-  ]
- },
- {
   "texto": "Trilha",
   "tipos": [
    "texto"
@@ -1990,6 +2350,15 @@
  },
  {
   "texto": "5 km de volta.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "A Cachoeira da Poaia é difícil? Vai criança?",
   "tipos": [
    "texto"
   ],
@@ -2053,6 +2422,24 @@
   ]
  },
  {
+  "texto": "Dá para ver a Cascata dos Namorados?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Dá. A trilha passa por um mirante de onde se vê a Cascata dos Namorados de cima.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
   "texto": "Mirante da Cascata dos Namorados",
   "tipos": [
    "texto"
@@ -2063,6 +2450,15 @@
  },
  {
   "texto": "Mirante: a Cascata dos Namorados vista de cima.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Não. Você paga só o guiamento: R$ 200 por pessoa.",
   "tipos": [
    "texto"
   ],
@@ -2109,6 +2505,15 @@
   ]
  },
  {
+  "texto": "Trilha difícil com guia em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
   "texto": "Várias",
   "tipos": [
    "texto"
@@ -2136,6 +2541,15 @@
   ]
  },
  {
+  "texto": "É a segunda trilha mais difícil de Vila Bela: 10 km, 5 de ida e 5 de volta. Famílias com criança fazem os passeios leves; para esta trilha, pergunte ao Victor a idade mínima. Vá de blusa de manga comprida, calça e sapato fechado.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
   "texto": "38 km",
   "tipos": [
    "texto"
@@ -2146,6 +2560,15 @@
  },
  {
   "texto": "38 km de carro desde a cidade.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "A Cachoeira do Capivari funciona na seca?",
   "tipos": [
    "texto"
   ],
@@ -2191,6 +2614,15 @@
   ]
  },
  {
+  "texto": "Com o carro na porta, em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
   "texto": "De novembro a maio, a Trilha do Cipó é opcional.",
   "tipos": [
    "texto"
@@ -2200,7 +2632,25 @@
   ]
  },
  {
-  "texto": "Fica a 38 km da cidade, e o carro estaciona de frente para a cachoeira. Passeio fácil, que vai bem com criança e idoso. Quem quiser mais aventura sobe a Trilha do Cipó.",
+  "texto": "De novembro a maio, não: o carro estaciona de frente para a cachoeira, então vai criança e idoso. Só tem caminhada se você escolher a Trilha do Cipó, que são 800 m só de subida.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Fica a 38 km da cidade, e o carro estaciona de frente para a cachoeira. De novembro a maio é um passeio fácil, que vai bem com criança e idoso; quem quiser mais aventura sobe a Trilha do Cipó. De junho a outubro, o passeio sai só com a Trilha do Cipó.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Funciona. De junho a outubro o passeio sai só com a Trilha do Cipó: R$ 250 por pessoa mais R$ 20 de entrada.",
   "tipos": [
    "texto"
   ],
@@ -2275,6 +2725,24 @@
  },
  {
   "texto": "PASSEIO LEVE",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Precisa caminhar para chegar na Cachoeira do Capivari?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "R$ 150 por pessoa mais R$ 20 de entrada. Com a Trilha do Cipó, R$ 250 mais R$ 20.",
   "tipos": [
    "texto"
   ],
@@ -2382,6 +2850,15 @@
   ]
  },
  {
+  "texto": "A saída é às 7h30, e a chegada fica entre 14h e 15h, conforme o tempo em cada parada. São 6 km de ida e 6 km de volta.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
   "texto": "ADULTOS",
   "tipos": [
    "texto"
@@ -2419,7 +2896,25 @@
   ]
  },
  {
+  "texto": "Fica em Vila Bela da Santíssima Trindade, no oeste de Mato Grosso. Com o Victor, você chega pela trilha: 6 km de ida, com 500 m de subida com corda, passando pela Cachoeira dos Macacos.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
   "texto": "MUITO DIFÍCIL",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Não. É só para adultos, e não há onde deixar as crianças durante a trilha. Para ir em família, veja o",
   "tipos": [
    "texto"
   ],
@@ -2457,7 +2952,16 @@
   "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
  },
  {
-  "texto": "Para quem quer aventura de verdade: 12 km de trilha, com 500 m de subida com corda, banho no alto da Cachoeira do Jatobá e volta por outra trilha, com mais cinco paradas.",
+  "texto": "Onde fica a Cachoeira do Jatobá?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Para quem quer aventura de verdade: 12 km ida e volta, com 500 m de subida com corda, passagem pela Cachoeira dos Macacos, banho no alto da Cachoeira do Jatobá e volta por outra trilha, com mais cinco paradas.",
   "tipos": [
    "texto"
   ],
@@ -2467,6 +2971,33 @@
  },
  {
   "texto": "Passagem pela Cachoeira dos Macacos.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Qual a diferença entre o Cânion do Jatobá e a Cachoeira do Jatobá?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Quanto tempo dura a trilha da Cachoeira do Jatobá?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "R$ 250 por pessoa, que é o guiamento, mais R$ 20 de entrada no atrativo.",
   "tipos": [
    "texto"
   ],
@@ -2493,6 +3024,15 @@
   ]
  },
  {
+  "texto": "São dois passeios. O Cânion do Jatobá é a trilha leve: 5 km sem subida, banho dentro do cânion, e vai com criança. A Cachoeira do Jatobá é a trilha mais difícil de Vila Bela: 12 km, 500 m de subida com corda e banho no alto da cachoeira, só para adultos.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
   "texto": "Só para",
   "tipos": [
    "texto"
@@ -2503,6 +3043,15 @@
  },
  {
   "texto": "Só para adultos: não dá para ir com crianças.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Trilha até o alto da cachoeira, com guia, em Vila Bela da Santíssima Trindade, Mato Grosso",
   "tipos": [
    "texto"
   ],
@@ -2530,6 +3079,15 @@
  },
  {
   "texto": "adultos",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "e a",
   "tipos": [
    "texto"
   ],
@@ -2619,7 +3177,7 @@
   ]
  },
  {
-  "texto": "A trilha não tem subida: criança de 8 anos faz tranquilo, e até bebê de colo vai.",
+  "texto": "A trilha não tem subida: criança faz tranquilo, e até bebê de colo vai.",
   "tipos": [
    "texto"
   ],
@@ -2673,7 +3231,25 @@
   ]
  },
  {
+  "texto": "Com guia local. Reserve com o Victor pelo WhatsApp, combine a data e o ponto de encontro e vá no seu carro: carro baixo consegue chegar. A temporada vai de novembro a maio.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
   "texto": "Começa a volta, com paradas no Poço Azul e no Poço das Noivas.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Como visitar o Cânion do Jatobá?",
   "tipos": [
    "texto"
   ],
@@ -2700,15 +3276,6 @@
   ]
  },
  {
-  "texto": "CÂNION DO",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "canion-do-jatoba.html"
-  ]
- },
- {
   "texto": "Cânion do Jatobá – passeio com guia",
   "tipos": [
    "json-ld"
@@ -2719,7 +3286,52 @@
   "onde": "dados para o Google (JSON-LD)"
  },
  {
+  "texto": "Dá para levar criança no Cânion do Jatobá?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Dá. A trilha não tem subida, e até bebê de colo vai. Criança até 9 anos não paga nada. O colete de adulto está incluso; o infantil é recomendado e você leva de casa.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Fica em Vila Bela da Santíssima Trindade, no oeste de Mato Grosso, perto da fronteira com a Bolívia. Você vai no seu carro até o ponto de encontro que o Victor combina pelo WhatsApp, e a trilha até o cânion tem 2,5 km e é plana.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
   "texto": "MANHÃ",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "O Cânion do Jatobá tem água o ano todo?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "O passeio acontece de novembro a maio. De junho a outubro, na seca, ele não sai. No começo e no fim da temporada, pergunte ao Victor como está a água.",
   "tipos": [
    "texto"
   ],
@@ -2748,6 +3360,51 @@
   "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
  },
  {
+  "texto": "Onde fica o Cânion do Jatobá e como chegar?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Procurando a Cachoeira do Jatobá? É outro passeio: 12 km, com 500 m de subida com corda, só para adultos.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Quanto custa o passeio no Cânion do Jatobá?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Quantos km tem a trilha e quanto tempo leva?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "R$ 150 por pessoa, que é o valor do guiamento, mais R$ 20 de entrada no atrativo. Criança até 9 anos não paga nada, nem a entrada; a partir de 10 anos, paga.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
   "texto": "Saída no horário que você escolher.",
   "tipos": [
    "texto"
@@ -2757,7 +3414,43 @@
   ]
  },
  {
-  "texto": "Um dos passeios mais procurados de Vila Bela: 2,5 km de trilha plana até o cânion, banho lá dentro e a volta passando pelo Poço Azul e pelo Poço das Noivas. Vai com criança.",
+  "texto": "São 5 km ida e volta, em trilha plana: 2,5 km até o cânion e 2,5 km de volta, passando pelo Poço Azul e pelo Poço das Noivas. A saída é às 7h30 ou 8h, e a chegada fica entre 12h e 12h30.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Trilha leve com guia em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Trilha plana de 2,5 km até o Cânion do Jatobá, banho lá dentro e a volta passando pelo Poço Azul e pelo Poço das Noivas. Vai com criança.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Veja a trilha da Cachoeira do Jatobá",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Veja como chegar",
   "tipos": [
    "texto"
   ],
@@ -2785,6 +3478,15 @@
  },
  {
   "texto": "1,8 km de volta pelo mesmo caminho.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "A Cascata dos Namorados é boa para ir com criança?",
   "tipos": [
    "texto"
   ],
@@ -2848,7 +3550,34 @@
   ]
  },
  {
+  "texto": "Dá para ver a Cascata dos Namorados de cima?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Dá, no passeio da Cachoeira da Poaia: a trilha passa por um mirante de onde se vê a Cascata dos Namorados de cima. Só que é uma trilha difícil, de 10 km.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
   "texto": "NAMORADOS",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Não. Você paga só o guiamento: R$ 120 por pessoa.",
   "tipos": [
    "texto"
   ],
@@ -2895,6 +3624,15 @@
   ]
  },
  {
+  "texto": "Trilha fácil com guia em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
   "texto": "criança",
   "tipos": [
    "texto"
@@ -2910,6 +3648,177 @@
   ],
   "paginas": [
    "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "É um dos passeios leves que a gente indica para famílias: 3,6 km de trilha plana, ida e volta, sem subida. O colete infantil é recomendado e você leva de casa.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "A pousada fica na Rodovia MT-199, km 17, na zona rural de Vila Bela da Santíssima Trindade (MT). Toque no botão e o Google Maps mostra o caminho.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "CHEGAR",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "COMO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "Carro baixo consegue chegar. Confirme a estrada com o Victor pelo WhatsApp.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "Conheça a pousada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "De Cuiabá até Vila Bela são cerca de 520 km de carro. Confira a rota no Google Maps.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "ENDEREÇO E MAPA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "Na pousada não pega TIM, Vivo nem Claro, só Wi-Fi: salve o caminho no celular ainda na cidade.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "Não. Carro baixo consegue chegar. Confirme a estrada pelo WhatsApp antes de sair.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "Não. Na região da pousada não pega TIM, Vivo nem Claro. A pousada tem Wi-Fi, e o contato é pelo WhatsApp.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "O",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "O Victor combina pelo WhatsApp o ponto de encontro de cada passeio. Você vai no seu carro até lá.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "Onde é o ponto de encontro dos passeios?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "Precisa de carro 4x4?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "Tem sinal de celular na pousada?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "endereço",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "sair",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "à Pousada Cânion do Jatobá, em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html"
   ]
  },
  {
@@ -2941,6 +3850,24 @@
  },
  {
   "texto": "Cachoeira do Funil e Cachoeira da Samambaia.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Como é a trilha do Funil e da Samambaia?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Duas cachoeiras com guia em Vila Bela da Santíssima Trindade, Mato Grosso",
   "tipos": [
    "texto"
   ],
@@ -3006,7 +3933,25 @@
   "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
  },
  {
+  "texto": "R$ 200 por pessoa, que é o guiamento, mais R$ 20 de entrada no atrativo.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
   "texto": "SAMAMBAIA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "São 8 km, 4 de ida e 4 de volta, em nível moderado, passando pela Cachoeira do Funil e pela Cachoeira da Samambaia. Vá de blusa de manga comprida, calça e sapato fechado.",
   "tipos": [
    "texto"
   ],
@@ -3069,7 +4014,7 @@
   ]
  },
  {
-  "texto": "Abrir no Google Maps",
+  "texto": "A família dele recebe você na Pousada Cânion do Jatobá, com café da manhã e almoço caseiro.",
   "tipos": [
    "texto"
   ],
@@ -3096,13 +4041,23 @@
   ]
  },
  {
-  "texto": "Arroz, feijão, macarrão e salada de maionese",
+  "texto": "Arara-vermelha-grande",
   "tipos": [
    "texto"
   ],
   "paginas": [
    "index.html"
   ]
+ },
+ {
+  "texto": "Arara-vermelha-grande em desenho",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "img[alt]"
  },
  {
   "texto": "Atalhos",
@@ -3134,15 +4089,6 @@
   "onde": "input[data-nome]"
  },
  {
-  "texto": "Café da manhã incluso",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "Capivari + Trilha do Cipó",
   "tipos": [
    "texto"
@@ -3162,24 +4108,6 @@
  },
  {
   "texto": "Como pago?",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Consultar datas",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Criança até 12 anos não paga",
   "tipos": [
    "texto"
   ],
@@ -3233,6 +4161,16 @@
   ]
  },
  {
+  "texto": "Desenho do Victor, guia local em Vila Bela da Santíssima Trindade (MT)",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "img[alt]"
+ },
+ {
   "texto": "Difíceis",
   "tipos": [
    "texto"
@@ -3242,16 +4180,7 @@
   ]
  },
  {
-  "texto": "Duas carnes, geralmente frango e carne de gado",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Encomende junto com a reserva do passeio",
+  "texto": "Durma na roça e volte do passeio para um almoço de comida de casa.",
   "tipos": [
    "texto"
   ],
@@ -3287,6 +4216,15 @@
   ]
  },
  {
+  "texto": "Ficou na dúvida sobre qual passeio combina com você? Chama o Victor no WhatsApp.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
   "texto": "Filtrar passeios",
   "tipos": [
    "atributo"
@@ -3297,7 +4235,7 @@
   "onde": "div[aria-label]"
  },
  {
-  "texto": "Fique perto das trilhas e volte para um almoço de comida de casa.",
+  "texto": "Fonte dos números: Silveira e d’Horta (2002), Papéis Avulsos de Zoologia. As aves dos cartões vivem na região de Vila Bela.",
   "tipos": [
    "texto"
   ],
@@ -3315,25 +4253,6 @@
   ]
  },
  {
-  "texto": "GUIA",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Ilustração: a pousada fica no km 17 da MT-199, ao pé da Serra Ricardo Franco",
-  "tipos": [
-   "atributo"
-  ],
-  "paginas": [
-   "index.html"
-  ],
-  "onde": "svg[aria-label]"
- },
- {
   "texto": "Jatobá",
   "tipos": [
    "texto"
@@ -3343,7 +4262,7 @@
   ]
  },
  {
-  "texto": "LOCAL",
+  "texto": "Mais dicas de como chegar",
   "tipos": [
    "texto"
   ],
@@ -3380,6 +4299,25 @@
    "index.html"
   ],
   "onde": "button[aria-label]"
+ },
+ {
+  "texto": "Maracanã-pequena",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Maracanã-pequena em desenho",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "img[alt]"
  },
  {
   "texto": "Marque os passeios, diga quantas pessoas vão e mande tudo para o Victor de uma vez.",
@@ -3448,6 +4386,15 @@
   ]
  },
  {
+  "texto": "Natureza",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
   "texto": "Noites na pousada",
   "tipos": [
    "texto"
@@ -3466,7 +4413,25 @@
   ]
  },
  {
+  "texto": "Num único levantamento, pesquisadores registraram 312 espécies de aves na região de Vila Bela. Somando todos os estudos, o Vale do Guaporé já tem pelo menos 472 espécies registradas. Traga seu binóculo!",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
   "texto": "Não. Na região da pousada não pega TIM, Vivo nem Claro. A pousada tem Wi-Fi, então o contato é pelo WhatsApp, por mensagem ou ligação. Antes de sair da cidade, salve o caminho no celular.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "O Victor é o guia local por trás do Cânion do Jatobá. Ele leva grupos fechados de até 12 pessoas pelas trilhas, pelas cachoeiras e pelo Rio Guaporé, em Vila Bela da Santíssima Trindade.",
   "tipos": [
    "texto"
   ],
@@ -3493,17 +4458,7 @@
   ]
  },
  {
-  "texto": "Olá, Victor! Vim pelo site e quero saber da hospedagem na pousada. Datas: Número de pessoas:",
-  "tipos": [
-   "whatsapp"
-  ],
-  "paginas": [
-   "index.html"
-  ],
-  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
- },
- {
-  "texto": "Os passeios saem com o seu carro. O Victor combina o ponto de encontro pelo WhatsApp.",
+  "texto": "PASSEIOS COM O GUIA",
   "tipos": [
    "texto"
   ],
@@ -3512,13 +4467,60 @@
   ]
  },
  {
-  "texto": "PASSEIOS COM",
+  "texto": "Papagaio-campeiro",
   "tipos": [
    "texto"
   ],
   "paginas": [
    "index.html"
   ]
+ },
+ {
+  "texto": "Papagaio-campeiro em desenho",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "img[alt]"
+ },
+ {
+  "texto": "Para quem ama a natureza, Vila Bela é um espetáculo de cores. Aqui a Amazônia encontra o Cerrado, e quem mora na região garante: araras, papagaios e periquitos estão por toda parte.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Passeios com o guia Victor em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Periquito-de-encontro-amarelo",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Periquito-de-encontro-amarelo em desenho",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "img[alt]"
  },
  {
   "texto": "Pix, cartão ou dinheiro. A reserva é feita com 50% de sinal, e a vaga só fica garantida depois dele.",
@@ -3531,24 +4533,6 @@
  },
  {
   "texto": "Por adulto",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Posso levar criança?",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Pousada Cânion do Jatobá",
   "tipos": [
    "texto"
   ],
@@ -3575,7 +4559,7 @@
   ]
  },
  {
-  "texto": "Quarto com banheiro, ar-condicionado e Wi-Fi",
+  "texto": "Quem é o",
   "tipos": [
    "texto"
   ],
@@ -3638,15 +4622,6 @@
   ]
  },
  {
-  "texto": "R$ 45",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "Seu roteiro",
   "tipos": [
    "texto"
@@ -3656,7 +4631,7 @@
   ]
  },
  {
-  "texto": "Sim, nos passeios leves: Cânion do Jatobá, Cascata dos Namorados, Cachoeira do Capivari e Rio Guaporé (a partir de 5 anos; até 10 anos paga meia, R$ 125). No Cânion, criança até 9 anos não paga nada, nem a entrada. No Cânion e na Cascata, o colete infantil é recomendado e você leva de casa; no Rio Guaporé tem colete para todos. A Cachoeira do Jatobá é só para adultos, e não há onde deixar as crianças durante as trilhas difíceis.",
+  "texto": "Sim, nos passeios leves: Cânion do Jatobá, Cascata dos Namorados, Cachoeira do Capivari e Rio Guaporé. No Rio Guaporé vai criança a partir de 5 anos, e até 10 anos paga meia (R$ 125). No Cânion, criança até 9 anos não paga nada, nem a entrada. No Cânion e na Cascata, o colete infantil é recomendado e você leva de casa; no Rio Guaporé tem colete para todos. A Cachoeira do Jatobá é só para adultos, e não há onde deixar as crianças durante as trilhas difíceis. Para a Cachoeira da Poaia, Funil e Samambaia, Teresa de Benguela e a Trilha do Cipó, pergunte ao Victor a idade mínima.",
   "tipos": [
    "texto"
   ],
@@ -3710,7 +4685,35 @@
   ]
  },
  {
-  "texto": "Trilhas, cachoeiras e o Rio Guaporé com o Victor, guia de Vila Bela. Pousada com café da manhã e almoço caseiro, ao pé da Serra Ricardo Franco.",
+  "texto": "Trilhas, cachoeiras e o Rio Guaporé com o Victor, guia local em Vila Bela. Pousada com café da manhã e almoço caseiro, ao pé da Serra Ricardo Franco.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Tucanuçu",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Tucanuçu em desenho",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "img[alt]"
+ },
+ {
+  "texto": "VICTOR",
   "tipos": [
    "texto"
   ],
@@ -3729,6 +4732,15 @@
  },
  {
   "texto": "Valores por pessoa, só o guiamento. Toque no passeio para ver o roteiro, o que levar e como reservar.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Victor",
   "tipos": [
    "texto"
   ],
@@ -3809,6 +4821,15 @@
   ]
  },
  {
+  "texto": "viva",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
   "texto": "· MT",
   "tipos": [
    "texto"
@@ -3818,12 +4839,166 @@
   ]
  },
  {
-  "texto": "Água, lanche e seus remédios. Nas trilhas difíceis, vá de blusa de manga comprida, calça e sapato fechado. Em cada passeio tem a lista completa.",
+  "texto": "Água, lanche e seus remédios. Nas trilhas moderadas e difíceis, vá de blusa de manga comprida, calça e sapato fechado. Em cada passeio tem a lista completa.",
   "tipos": [
    "texto"
   ],
   "paginas": [
    "index.html"
+  ]
+ },
+ {
+  "texto": "A Pousada Cânion do Jatobá é da família do Victor e fica na Rodovia MT-199, km 17, na zona rural de Vila Bela da Santíssima Trindade. É para quem quer dormir fora da cidade e voltar do passeio para um almoço de comida de casa.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "A pousada serve almoço?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "ALMOÇO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "Almoço",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "CAFÉ DA MANHÃ",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "CASEIRO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "Café da manhã e almoço caseiro em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "Durante as trilhas difíceis não tem ninguém para ficar com as crianças na pousada; por isso, famílias com criança fazem os passeios leves.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "Na pousada não pega TIM, Vivo nem Claro, mas tem Wi-Fi, e o contato é pelo WhatsApp.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "POUSADA DA FAMÍLIA DO VICTOR",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "Pousada da família do guia Victor na zona rural de Vila Bela da Santíssima Trindade (MT): quarto de casal com café da manhã, banheiro, ar-condicionado e Wi-Fi, e almoço caseiro.",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "pousada.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "Quanto custa a diária na Pousada Cânion do Jatobá?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "R$ 250 o quarto de casal por noite, com café da manhã. O quarto tem banheiro, ar-condicionado e Wi-Fi, e criança até 12 anos não paga.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "Serve almoço caseiro por R$ 45 por pessoa: arroz, feijão, macarrão, salada de maionese e duas carnes, geralmente frango e carne de gado. Criança até 12 anos não paga. Encomende junto com a reserva.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "caseiro",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "o quarto de casal",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "por noite",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
   ]
  },
  {
@@ -3863,6 +5038,24 @@
   ]
  },
  {
+  "texto": "A partir de 5 anos. De 5 a 10 anos paga meia (R$ 125); a partir de 11, paga inteira. Tem colete salva-vidas para todos.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "A saída é às 15h ou 16h, e a volta é com o pôr do sol.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
   "texto": "BARCO",
   "tipos": [
    "texto"
@@ -3881,7 +5074,25 @@
   ]
  },
  {
+  "texto": "Criança pode ir no passeio de barco?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
   "texto": "Criança vai a partir de 5 anos. Até 10 anos paga meia (R$ 125); a partir de 11, paga inteira.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Dá para ver boto no Rio Guaporé?",
   "tipos": [
    "texto"
   ],
@@ -3917,6 +5128,15 @@
   ]
  },
  {
+  "texto": "Funciona. De junho a outubro continuam dois passeios: este e a Cachoeira do Capivari com a Trilha do Cipó.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
   "texto": "GUAPORÉ",
   "tipos": [
    "texto"
@@ -3927,6 +5147,15 @@
  },
  {
   "texto": "NO RIO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "O passeio no Rio Guaporé funciona na seca?",
   "tipos": [
    "texto"
   ],
@@ -3964,6 +5193,15 @@
   ]
  },
  {
+  "texto": "Passeio de barco no pôr do sol em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
   "texto": "Passeio de barco, sem trilha.",
   "tipos": [
    "texto"
@@ -3982,6 +5220,15 @@
   ]
  },
  {
+  "texto": "Pelo caminho dá para ver boto, araras e macacos. É natureza: ninguém garante, mas a chance existe.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
   "texto": "PÔR DO SOL",
   "tipos": [
    "texto"
@@ -3992,6 +5239,15 @@
  },
  {
   "texto": "Pôr do sol no rio.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Que horas é o passeio de barco?",
   "tipos": [
    "texto"
   ],
@@ -4208,6 +5464,15 @@
   ]
  },
  {
+  "texto": "Como é a trilha da Cachoeira Teresa de Benguela?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
   "texto": "E POÇO",
   "tipos": [
    "texto"
@@ -4255,7 +5520,25 @@
   "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
  },
  {
+  "texto": "R$ 230 por pessoa, sem taxa de entrada.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
   "texto": "São 4 km no total: 2 km de subida até a Cachoeira Teresa de Benguela e 2 km de volta. O passeio inclui também a Cachoeira do Encanto e o Poço do Amor.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "São 4 km: 2 km de subida na ida, de nível moderado a difícil, e 2 km de volta. No caminho estão a Cachoeira Teresa de Benguela, a Cachoeira do Encanto e o Poço do Amor.",
   "tipos": [
    "texto"
   ],
@@ -4290,6 +5573,15 @@
    "teresa-de-benguela.html"
   ],
   "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "Trilha até a cachoeira, com guia, em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
  },
  {
   "texto": "Volta: mais 2 km.",
