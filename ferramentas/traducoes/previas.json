@@ -22,7 +22,7 @@
   },
   "canion-do-jatoba.html": {
    "en": {
-    "titulo": "Cânion do Jatobá | Easy guided hike in Vila Bela, Brazil",
+    "titulo": "Jatobá Canyon | Easy guided hike in Vila Bela, Brazil",
     "descricao": "Easy 5 km trail with swims in the canyon, Poço Azul and Poço das Noivas. Kid-friendly. R$ 150 + R$ 20 entry fee. Book on WhatsApp.",
     "preco": "R$ 150 per person + R$ 20 entry fee"
    },
@@ -34,7 +34,7 @@
   },
   "cachoeira-do-jatoba.html": {
    "en": {
-    "titulo": "Cachoeira do Jatobá | Guided adventure in Vila Bela, Brazil",
+    "titulo": "Jatobá Falls | Guided adventure in Vila Bela, Brazil",
     "descricao": "The hardest trail in Vila Bela: 12 km, a rope-assisted climb and a swim at the top of the waterfall. Adults only. R$ 250 + R$ 20 entry fee.",
     "preco": "R$ 250 per person + R$ 20 entry fee"
    },
@@ -46,8 +46,8 @@
   },
   "cascata-dos-namorados.html": {
    "en": {
-    "titulo": "Cascata dos Namorados | Family tour in Vila Bela, Brazil",
-    "descricao": "Flat 3.6 km trail to Cascata dos Namorados and Cascatinha. Kid-friendly. R$ 120, no entry fee. Book on WhatsApp.",
+    "titulo": "Lovers Falls | Family tour in Vila Bela, Brazil",
+    "descricao": "Flat 3.6 km trail to Lovers Falls and Cascatinha. Kid-friendly. R$ 120, no entry fee. Book on WhatsApp.",
     "preco": "R$ 120 per person · no entry fee"
    },
    "es": {
@@ -70,10 +70,10 @@
   },
   "cachoeira-do-capivari.html": {
    "en": {
-    "titulo": "Cachoeira do Capivari | All-ages tour in Vila Bela, Brazil",
-    "descricao": "You park facing the waterfall, so kids and seniors can come. R$ 150 + R$ 20 entry fee. With the Trilha do Cipó, R$ 250. Book on WhatsApp.",
+    "titulo": "Capivari Falls | All-ages tour in Vila Bela, Brazil",
+    "descricao": "You park facing the waterfall, so kids and seniors can come. R$ 150 + R$ 20 entry fee. With the Cipó Trail, R$ 250. Book on WhatsApp.",
     "preco": "R$ 150 per person + R$ 20 entry fee",
-    "extra": "With the Trilha do Cipó: R$ 250"
+    "extra": "With the Cipó Trail: R$ 250"
    },
    "es": {
     "titulo": "Cachoeira do Capivari | Para todas las edades, Vila Bela",
@@ -84,8 +84,8 @@
   },
   "cachoeira-da-poaia.html": {
    "en": {
-    "titulo": "Cachoeira da Poaia | Guided hike in Vila Bela, Brazil",
-    "descricao": "Hard 10 km trail with natural pools and the viewpoint over Cascata dos Namorados. R$ 200, no entry fee. Book on WhatsApp.",
+    "titulo": "Poaia Falls | Guided hike in Vila Bela, Brazil",
+    "descricao": "Hard 10 km trail with natural pools and the viewpoint over Lovers Falls. R$ 200, no entry fee. Book on WhatsApp.",
     "preco": "R$ 200 per person · no entry fee"
    },
    "es": {
@@ -96,8 +96,8 @@
   },
   "funil-e-samambaia.html": {
    "en": {
-    "titulo": "Funil e Samambaia | Two-waterfall guided hike in Vila Bela",
-    "descricao": "Moderate 8 km trail to Cachoeira do Funil and Cachoeira da Samambaia. R$ 200 + R$ 20 entry fee. Book on WhatsApp.",
+    "titulo": "Funil and Samambaia Falls | Guided hike in Vila Bela",
+    "descricao": "Moderate 8 km trail to Funil Falls and Samambaia Falls. R$ 200 + R$ 20 entry fee. Book on WhatsApp.",
     "preco": "R$ 200 per person + R$ 20 entry fee"
    },
    "es": {
@@ -108,8 +108,8 @@
   },
   "teresa-de-benguela.html": {
    "en": {
-    "titulo": "Teresa de Benguela | Guided hike in Vila Bela, Brazil",
-    "descricao": "A 4 km hike (2 km uphill) to Cachoeira Teresa de Benguela, Cachoeira do Encanto and Poço do Amor. R$ 230, no entry fee.",
+    "titulo": "Teresa de Benguela Falls | Guided hike in Vila Bela",
+    "descricao": "A 4 km hike (2 km uphill) to Teresa de Benguela Falls, Encanto Falls and Poço do Amor. R$ 230, no entry fee.",
     "preco": "R$ 230 per person · no entry fee"
    },
    "es": {
