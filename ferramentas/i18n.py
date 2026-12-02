@@ -13,7 +13,13 @@ Uso (na raiz do repositório):
   python3 ferramentas/i18n.py montar
 Depois rode: node ferramentas/previas.js   (títulos, descrições e prévias de cada idioma)
 
-Partes marcadas com translate="no" não são traduzidas (ex.: o seletor de idiomas).
+Partes marcadas com translate="no", ou já escritas em outro idioma (lang="en", lang="es"),
+não são traduzidas (ex.: o seletor de idiomas e as linhas em inglês/espanhol da página 404).
+
+Tradução específica de uma página: quando o mesmo texto em português precisa de outra tradução
+num lugar só (ex.: o adesivo "TRILHA / DIFÍCIL" da Poaia, que em inglês fica "HARD / HIKE"),
+acrescente em en.json/es.json a chave "pagina.html#N::texto", onde N é a ocorrência do texto
+naquela página (1 = a primeira). O montar para com erro se uma dessas chaves deixar de ser usada.
 """
 import html as H
 import json
@@ -34,6 +40,7 @@ PROTEGIDO = re.compile(r'(<script\b[^>]*>.*?</script>|<style\b[^>]*>.*?</style>|
 TAG = re.compile(r'(<[^>]+>)')
 LETRA = re.compile(r'[A-Za-zÀ-ÿ]')
 WA = re.compile(r'(https://wa\.me/5565998115314\?text=)([^"]+)')
+INTOCAVEL = re.compile(r'\s(translate="no"|lang="(?!pt)[^"]*")')  # não traduzir este elemento nem o que há dentro
 
 
 def chave(t):
@@ -48,14 +55,26 @@ def percorrer(doc, ao_texto, ao_atributo, ao_wa):
     saida = []
     pilha_no = []  # profundidade das tags abertas dentro de translate="no"
     nivel = 0
+
+    def atributos(tok, nome):
+        def atr(m):
+            n, v = m.group(1), m.group(2)
+            if n in ATRIBUTOS and LETRA.search(v):
+                return f' {n}="{ao_atributo(H.unescape(v), n, nome)}"'
+            return m.group(0)
+        tok = re.sub(r'\s([a-zA-Z-]+)="([^"]*)"', atr, tok)
+        return WA.sub(lambda m: m.group(1) + ao_wa(unquote(m.group(2))), tok)
+
     for bloco in PROTEGIDO.split(corpo):
         if not bloco:
             continue
         if PROTEGIDO.fullmatch(bloco):
-            if pilha_no:
-                saida.append(bloco)
-                continue
-            # dentro de <svg> só o <title>/<desc> seria texto; o site não usa. Mantém como está.
+            # script/style/comentário ficam como estão. Das ilustrações (<svg>) só se traduz o
+            # aria-label/title da tag de abertura (ex.: o mapa com role="img"); o desenho não muda.
+            if bloco.startswith('<svg') and not pilha_no:
+                abre = re.match(r'<svg\b[^>]*>', bloco).group(0)
+                if not INTOCAVEL.search(abre):
+                    bloco = atributos(abre, 'svg') + bloco[len(abre):]
             saida.append(bloco)
             continue
         for tok in TAG.split(bloco):
@@ -71,15 +90,9 @@ def percorrer(doc, ao_texto, ao_atributo, ao_wa):
                         pilha_no.pop()
                     saida.append(tok)
                     continue
-                if not pilha_no and 'translate="no"' not in tok:
-                    def atr(m):
-                        n, v = m.group(1), m.group(2)
-                        if n in ATRIBUTOS and LETRA.search(v):
-                            return f' {n}="{ao_atributo(H.unescape(v), n, nome)}"'
-                        return m.group(0)
-                    tok = re.sub(r'\s([a-zA-Z-]+)="([^"]*)"', atr, tok)
-                    tok = WA.sub(lambda m: m.group(1) + ao_wa(unquote(m.group(2))), tok)
-                elif 'translate="no"' in tok and not vazia:
+                if not pilha_no and not INTOCAVEL.search(tok):
+                    tok = atributos(tok, nome)
+                elif INTOCAVEL.search(tok) and not vazia:
                     pilha_no.append(nivel)
                 if not vazia:
                     nivel += 1
@@ -96,15 +109,18 @@ def percorrer(doc, ao_texto, ao_atributo, ao_wa):
 
 
 def ld_textos(doc):
-    """(chave, texto) traduzíveis do JSON-LD: nome do passeio e descrição da empresa."""
+    """Textos traduzíveis do JSON-LD: nome do passeio, descrição e faixa de preço da empresa."""
     out = []
     for js in re.findall(r'<script type="application/ld\+json">(.*?)</script>', doc, re.S):
         d = json.loads(js)
         if d.get('@type') == 'TouristTrip':
             out.append(d['name'])
-            out.append(d['provider']['description'])
-        elif d.get('@type') == 'LocalBusiness':
-            out.append(d['description'])
+            d = d['provider']
+        elif d.get('@type') != 'LocalBusiness':
+            continue
+        out.append(d['description'])
+        if d.get('priceRange'):
+            out.append(d['priceRange'])
     return out
 
 
@@ -142,16 +158,29 @@ def montar():
         if faltam:
             sys.exit(f'[{lang}] faltam {len(faltam)} traduções, ex.: {faltam[:5]}')
         os.makedirs(os.path.join(RAIZ, lang), exist_ok=True)
+        usadas = set()
 
         def tr(t):
             return dic[chave(t)]
 
         for pg in PAGINAS:
             doc = open(os.path.join(RAIZ, pg), encoding='utf-8').read()
+            vistas = {}
+
+            def tr_pg(t):
+                """tradução do texto nesta página, respeitando as chaves "pagina.html#N::texto"."""
+                k = chave(t)
+                vistas[k] = vistas.get(k, 0) + 1
+                propria = f'{pg}#{vistas[k]}::{k}'
+                if propria in dic:
+                    usadas.add(propria)
+                    return dic[propria]
+                return dic[k]
+
             novo = percorrer(doc,
-                             lambda t: H.escape(tr(t), quote=False),
-                             lambda v, n, tag: H.escape(tr(v), quote=True),
-                             lambda t: quote(tr(t), safe=''))
+                             lambda t: H.escape(tr_pg(t), quote=False),
+                             lambda v, n, tag: H.escape(tr_pg(v), quote=True),
+                             lambda t: quote(tr_pg(t), safe=''))
             novo = novo.replace('<html lang="pt-BR">', f'<html lang="{lang}">', 1)
             # endereços próprios desta versão (canonical/og:url/JSON-LD); previas.js completa o resto do <head>
             url_pt = SITE + '/' + ('' if pg == 'index.html' else pg)
@@ -160,15 +189,20 @@ def montar():
 
             def ld(m):
                 d = json.loads(m.group(2))
+                empresa = None
                 if d.get('@type') == 'TouristTrip':
                     d['name'] = tr(d['name'])
-                    d['provider']['description'] = tr(d['provider']['description'])
                     d['url'] = url_lang
                     d['offers']['url'] = url_lang
                     d['inLanguage'] = lang
+                    empresa = d['provider']
                 elif d.get('@type') == 'LocalBusiness':
-                    d['description'] = tr(d['description'])
                     d['url'] = url_lang
+                    empresa = d
+                if empresa:
+                    empresa['description'] = tr(empresa['description'])
+                    if empresa.get('priceRange'):
+                        empresa['priceRange'] = tr(empresa['priceRange'])
                 return m.group(1) + json.dumps(d, ensure_ascii=False) + m.group(3)
             novo = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', ld, novo, flags=re.S)
             # seletor de idiomas: marca o idioma atual
@@ -176,6 +210,9 @@ def montar():
                           lambda m: m.group(1) + m.group(2) + m.group(3) + (' aria-current="page"' if m.group(2) == lang else '') + '>',
                           novo)
             open(os.path.join(RAIZ, lang, pg), 'w', encoding='utf-8').write(novo)
+        sem_uso = sorted(k for k in dic if '::' in k and k not in usadas)
+        if sem_uso:
+            sys.exit(f'[{lang}] traduções específicas que não casaram com nenhum texto (a página mudou?): {sem_uso}')
         print(f'{lang}: {len(PAGINAS)} páginas montadas')
     sitemap()
 

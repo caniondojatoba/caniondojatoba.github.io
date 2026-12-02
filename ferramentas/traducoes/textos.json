@@ -1,0 +1,4330 @@
+[
+ {
+  "texto": "TRILHA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "+ R$ 20 de entrada por pessoa.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html",
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "AVENTURA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html",
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Blusa de manga comprida, calça e sapato fechado",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "CACHOEIRA DO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html",
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Com chuva forte, o passeio é remarcado.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "ATÉ 12",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Agendar este passeio",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Bom saber",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "CRIANÇA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Calçado que possa molhar",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Colete infantil, se for com criança (recomendado)",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Como é o",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "DE NOVEMBRO A MAIO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Dá para fazer mais de um passeio na mesma viagem. Estes combinam bem:",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "FÁCIL",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "JATOBÁ",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Mandar para quem vai junto",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "O que levar",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "PASSEIO COM GUIA LOCAL",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "PASSEIO FAMÍLIA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Passeios que",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Quarto de casal com café da manhã por R$ 250 a noite, e almoço caseiro a R$ 45 por pessoa.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "R$ 20",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cachoeira-do-capivari.html",
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Roupa de banho",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Seus remédios (o guia não pode dar medicamento)",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "VAI COM",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Ver a pousada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "combinam",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "de entrada no atrativo",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cachoeira-do-capivari.html",
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "ida e volta",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "por grupo",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "sem subida",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "só o guiamento",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Água e lanche",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Sem taxa de entrada.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html",
+   "cachoeira-da-poaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "de entrada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html",
+   "cachoeira-da-poaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Duas cachoeiras",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "MODERADA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "+ R$ 20 de entrada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "10 km",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "12 km",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "15h às 18h",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "2 cachoeiras",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "3,6 km",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "4 km",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "5 km",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "7h30 às 15h",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "8 km",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "@caniondojatoba",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "A trilha mais difícil de Vila Bela: chegada de frente para a cachoeira e banho no alto dela.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Agendar",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Agendar no WhatsApp",
+  "tipos": [
+   "atributo",
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ],
+  "onde": "a[aria-label]"
+ },
+ {
+  "texto": "Antes de",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Avaliar no Google",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Barco",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Bora pra trilha?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "CACHOEIRAS E POÇO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Cachoeira da Poaia",
+  "tipos": [
+   "texto",
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "funil-e-samambaia.html"
+  ],
+  "onde": "input[data-nome]"
+ },
+ {
+  "texto": "Cachoeira do Capivari",
+  "tipos": [
+   "texto",
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "rio-guapore.html"
+  ],
+  "onde": "input[data-nome]"
+ },
+ {
+  "texto": "Cachoeira do Jatobá",
+  "tipos": [
+   "texto",
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-da-poaia.html"
+  ],
+  "onde": "input[data-nome]"
+ },
+ {
+  "texto": "Carro na porta",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Cascata dos Namorados",
+  "tipos": [
+   "texto",
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-da-poaia.html"
+  ],
+  "onde": "input[data-nome]"
+ },
+ {
+  "texto": "Chama o Victor no WhatsApp e garante sua vaga na temporada.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Chamar no WhatsApp",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ],
+  "onde": "a[aria-label]"
+ },
+ {
+  "texto": "Choveu forte?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Com chuva forte ou risco de tromba d'água, o passeio não acontece. A gente remarca para outra data, conforme a agenda do Victor.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Como chegar",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Como funciona a",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Contato",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Conte como foi no Google. Cada avaliação ajuda um guia local a chegar mais longe.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Criança e idoso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "CÂNION DO JATOBÁ",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Cânion do Jatobá",
+  "tipos": [
+   "texto",
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "teresa-de-benguela.html"
+  ],
+  "onde": "input[data-nome]"
+ },
+ {
+  "texto": "Cânion do Jatobá, página inicial",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ],
+  "onde": "a[aria-label]"
+ },
+ {
+  "texto": "DUAS CACHOEIRAS",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Difícil",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Em datas movimentadas, reserve de 15 a 30 dias antes: a temporada é curta e as vagas acabam.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Escolha o passeio e a data",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Facebook",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Fale com o Victor no WhatsApp:",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Fim de tarde de barco, com o pôr do sol visto da água.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Funil e Samambaia",
+  "tipos": [
+   "texto",
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "teresa-de-benguela.html"
+  ],
+  "onde": "input[data-nome]"
+ },
+ {
+  "texto": "Fácil",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Garanta a vaga com 50% de sinal",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Grupos fechados de até 12 pessoas",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Guia Victor · Vila Bela – MT",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Já fez trilha com o Victor?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Manhã",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Moderada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Moderada a difícil",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Monte seu roteiro",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Muito difícil",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "O carro para de frente para a cachoeira. Vai criança e idoso. Na seca, só com a Trilha do Cipó: R$ 250 + R$ 20.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Olá, Victor! Vim pelo site e quero saber dos passeios. Data: Número de pessoas:",
+  "tipos": [
+   "whatsapp"
+  ],
+  "paginas": [
+   "index.html",
+   "404.html"
+  ],
+  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
+  "texto": "PARA TODAS AS IDADES",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Passeios",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Passeios com guia local em Vila Bela da Santíssima Trindade (MT), pousada com café da manhã e almoço caseiro, ao pé da Serra Ricardo Franco.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Passeios com guia local em Vila Bela da Santíssima Trindade (MT): Cânion do Jatobá, cachoeiras e Rio Guaporé. Pousada com café da manhã e almoço caseiro.",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "Piscinas naturais, quedas d'água e o mirante da Cascata dos Namorados.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Pix, cartão ou dinheiro. A vaga só fica garantida com o sinal.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Pousada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Pousada e almoço",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "PÔR DO SOL NO RIO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "R$",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "R$ 120 a R$ 250",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "R$ 250",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Rio Guaporé",
+  "tipos": [
+   "texto",
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-capivari.html"
+  ],
+  "onde": "input[data-nome]"
+ },
+ {
+  "texto": "Rodovia MT-199, KM 17, Zona Rural",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Seguir no Instagram",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Sem taxa",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Seções",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ],
+  "onde": "nav[aria-label]"
+ },
+ {
+  "texto": "Siga",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Subida até a Cachoeira Teresa de Benguela, com a Cachoeira do Encanto e o Poço do Amor.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "SÓ ADULTOS",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "TRILHA DIFÍCIL",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Teresa de Benguela",
+  "tipos": [
+   "texto",
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "funil-e-samambaia.html"
+  ],
+  "onde": "input[data-nome]"
+ },
+ {
+  "texto": "Todos os passeios",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Trilha curta e plana até a Cascata dos Namorados e a Cascatinha.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Trilha leve com banho no cânion, no Poço Azul e no Poço das Noivas.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Uma trilha, duas cachoeiras: a do Funil e a da Samambaia.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "VAI COM CRIANÇA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Valores por pessoa, referentes ao guiamento; a entrada do atrativo é à parte quando indicada. Confirme valores e datas pelo WhatsApp. © 2026 Cânion do Jatobá.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Ver o passeio",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Ver os passeios",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Vila Bela da Santíssima Trindade – MT, 78245-000",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Você segue com o seu carro até o começo de cada passeio.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Vá no seu carro",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "WhatsApp (65) 99811-5314",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "barco incluso, sem taxa",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "caniondojatoba@gmail.com",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "404.html"
+  ]
+ },
+ {
+  "texto": "ir",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "passeio",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "por pessoa",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "reserva",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "sem taxa de entrada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "ERRO 404",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Esta página não existe ou mudou de endereço. Os passeios continuam todos aqui, é só escolher.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Falar com o Victor",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "404.html"
+  ]
+ },
+ {
+  "texto": "Trilha",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "404.html"
+  ]
+ },
+ {
+  "texto": "errada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "404.html"
+  ]
+ },
+ {
+  "texto": "5 km de trilha na ida.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "5 km de volta.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "A segunda trilha mais difícil de Vila Bela, com várias piscinas naturais, quedas d'água e um mirante de onde se vê a Cascata dos Namorados lá de cima.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "A segunda trilha mais difícil de Vila Bela: 10 km no total.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Avise antes se tiver alguma alergia.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "CACHOEIRA DA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Cachoeira da Poaia – passeio com guia",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "DIFÍCIL",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Mirante da Cascata dos Namorados",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Mirante: a Cascata dos Namorados vista de cima.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Olha esse passeio em Vila Bela: Cachoeira da Poaia",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ],
+  "onde": "button[data-texto]"
+ },
+ {
+  "texto": "Olá, Victor! Vim pelo site e quero agendar o passeio Cachoeira da Poaia. Data: Número de pessoas:",
+  "tipos": [
+   "whatsapp"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ],
+  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
+  "texto": "POAIA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Piscinas naturais e quedas d'água.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "Várias",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "a 2ª mais difícil",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "piscinas naturais",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
+  "texto": "38 km",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "38 km de carro desde a cidade.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "AS IDADES",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "CAPIVARI",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Cachoeira do Capivari – passeio com guia",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "Com a Trilha do Cipó:",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "De novembro a maio, a Trilha do Cipó é opcional.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Fica a 38 km da cidade, e o carro estaciona de frente para a cachoeira. Passeio fácil, que vai bem com criança e idoso. Quem quiser mais aventura sobe a Trilha do Cipó.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "NA SECA, COM A TRILHA DO CIPÓ",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Na seca, de junho a outubro, o passeio sai só com a Trilha do Cipó (R$ 250 + R$ 20 de entrada).",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "O carro estaciona de frente para a Cachoeira do Capivari.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Olha esse passeio em Vila Bela: Cachoeira do Capivari",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ],
+  "onde": "button[data-texto]"
+ },
+ {
+  "texto": "Olá, Victor! Vim pelo site e quero agendar o passeio Cachoeira do Capivari. Com a Trilha do Cipó? (sim/não): Data: Número de pessoas:",
+  "tipos": [
+   "whatsapp"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ],
+  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
+  "texto": "Opcional",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "PARA TODAS",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "PASSEIO LEVE",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Trilha do Cipó: 800 m só de subida, a única dificuldade do passeio. Com a trilha, o valor é R$ 250 por pessoa.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Tênis, se for subir a Trilha do Cipó",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Vai",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Vai criança e idoso.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "carro para em frente",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "criança e idoso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "de carro da cidade",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "14h a 15h",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "5 paradas",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "500 m de subida com corda. Depois, a trilha fica plana.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "7h30",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "ADULTOS",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Cachoeira do Jatobá – passeio com guia",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "Chegada de frente para a Cachoeira do Jatobá. A trilha contorna a cachoeira e o banho é no alto dela.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Chegada, conforme o tempo em cada parada.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "MUITO DIFÍCIL",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "O guia leva kit de primeiros socorros. Avise antes se tiver alguma alergia.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Olha esse passeio em Vila Bela: Cachoeira do Jatobá",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ],
+  "onde": "button[data-texto]"
+ },
+ {
+  "texto": "Olá, Victor! Vim pelo site e quero agendar o passeio Cachoeira do Jatobá. Data: Número de pessoas:",
+  "tipos": [
+   "whatsapp"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ],
+  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
+  "texto": "Para quem quer aventura de verdade: 12 km de trilha, com 500 m de subida com corda, banho no alto da Cachoeira do Jatobá e volta por outra trilha, com mais cinco paradas.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Passagem pela Cachoeira dos Macacos.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Saída.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "SÓ",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Só para",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Só para adultos: não dá para ir com crianças.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Volta com mais",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Volta por outra trilha, com mais cinco paradas: Arco-Íris, Esmeralda, Poço do Solteiro, Túnel do Paraíso e Pingo de Prata.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "adultos",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "sobe com corda",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "volta até 15h",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "É a trilha mais difícil de Vila Bela: 6 km de ida e 6 km de volta.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": ", nem a entrada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "11h",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "12h a 12h30",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "2,5 km de trilha plana, sem subida. O único ponto de atenção é atravessar o leito do córrego: sem chuva forte, a água só molha o pé.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "7h30 ou 8h",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "7h30 às 12h30",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "A trilha não tem subida: criança de 8 anos faz tranquilo, e até bebê de colo vai.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Banho no Cânion do Jatobá.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Carro baixo consegue chegar. Confirme a estrada no WhatsApp antes de sair.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Chegada.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Colete de adulto incluso; o infantil é recomendado e você traz",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Com chuva forte ou risco de tromba d'água, o passeio não acontece e é remarcado.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Começa a volta, com paradas no Poço Azul e no Poço das Noivas.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Criança até 9 anos",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Criança até 9 anos não paga nada, nem a entrada.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "CÂNION DO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Cânion do Jatobá – passeio com guia",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "MANHÃ",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Olha esse passeio em Vila Bela: Cânion do Jatobá",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ],
+  "onde": "button[data-texto]"
+ },
+ {
+  "texto": "Olá, Victor! Vim pelo site e quero agendar o passeio Cânion do Jatobá. Data: Número de pessoas:",
+  "tipos": [
+   "whatsapp"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ],
+  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
+  "texto": "Saída no horário que você escolher.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Um dos passeios mais procurados de Vila Bela: 2,5 km de trilha plana até o cânion, banho lá dentro e a volta passando pelo Poço Azul e pelo Poço das Noivas. Vai com criança.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "não paga",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "1,8 km de trilha plana, sem subida.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "1,8 km de volta pelo mesmo caminho.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Atravessa o córrego: só molha o pé",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "CASCATA DOS",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Cascata dos Namorados e Cascatinha.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Cascata dos Namorados – passeio com guia",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "Dá para levar",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Dá para levar criança.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "NAMORADOS",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Olha esse passeio em Vila Bela: Cascata dos Namorados",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ],
+  "onde": "button[data-texto]"
+ },
+ {
+  "texto": "Olá, Victor! Vim pelo site e quero agendar o passeio Cascata dos Namorados. Data: Número de pessoas:",
+  "tipos": [
+   "whatsapp"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ],
+  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
+  "texto": "Travessia do leito do córrego: sem chuva forte, só molha o pé.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Trilha curta e plana até a Cascata dos Namorados e a Cascatinha. É um dos passeios leves que a gente indica para quem vem com crianças.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "criança",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "É o segundo passeio que a gente indica para famílias com crianças.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "4 km de trilha na ida, em nível moderado.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "4 km de volta.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "8 km no total, em nível moderado.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Cachoeira do Funil e Cachoeira da Samambaia.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "FUNIL E",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Funil e Samambaia – passeio com guia",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "NUMA SÓ",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Nível",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Olha esse passeio em Vila Bela: Funil e Samambaia",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ],
+  "onde": "button[data-texto]"
+ },
+ {
+  "texto": "Olá, Victor! Vim pelo site e quero agendar o passeio Funil e Samambaia. Data: Número de pessoas:",
+  "tipos": [
+   "whatsapp"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ],
+  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
+  "texto": "SAMAMBAIA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "Uma trilha, duas cachoeiras: a do Funil e a da Samambaia. São 8 km no total, em nível moderado.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "moderado",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "numa trilha",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "nível da trilha",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
+ },
+ {
+  "texto": "+ R$ 20 entrada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "8 passeios",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Abrir no Google Maps",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Adultos",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Almoço caseiro",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Arroz, feijão, macarrão e salada de maionese",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Atalhos",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "nav[aria-label]"
+ },
+ {
+  "texto": "Até 12",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Cachoeira do Capivari + Trilha do Cipó",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "input[data-nome]"
+ },
+ {
+  "texto": "Café da manhã incluso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Capivari + Trilha do Cipó",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Como",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Como pago?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Consultar datas",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Criança até 12 anos não paga",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Crianças",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Cânion do",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "DA SANTÍSSIMA TRINDADE",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Data",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "De novembro a maio. Na seca, de junho a outubro, seguem o passeio de barco no Rio Guaporé e a Cachoeira do Capivari com a Trilha do Cipó.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Difíceis",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Duas carnes, geralmente frango e carne de gado",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Encomende junto com a reserva do passeio",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Enviar no WhatsApp",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Escolha seu",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Estimativa com passeios e entradas, mais o almoço se marcado. Crianças e hospedagem o Victor confirma no WhatsApp: criança até 12 anos não paga almoço nem diária.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Filtrar passeios",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "div[aria-label]"
+ },
+ {
+  "texto": "Fique perto das trilhas e volte para um almoço de comida de casa.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Fáceis",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "GUIA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Ilustração: a pousada fica no km 17 da MT-199, ao pé da Serra Ricardo Franco",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "svg[aria-label]"
+ },
+ {
+  "texto": "Jatobá",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "LOCAL",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Mais um adulto",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "button[aria-label]"
+ },
+ {
+  "texto": "Mais uma criança",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "button[aria-label]"
+ },
+ {
+  "texto": "Mais uma noite",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "button[aria-label]"
+ },
+ {
+  "texto": "Marque os passeios, diga quantas pessoas vão e mande tudo para o Victor de uma vez.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Menos um adulto",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "button[aria-label]"
+ },
+ {
+  "texto": "Menos uma criança",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "button[aria-label]"
+ },
+ {
+  "texto": "Menos uma noite",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "button[aria-label]"
+ },
+ {
+  "texto": "Moderados",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Monte seu",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Na roça, ao pé da Serra Ricardo Franco",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Noites na pousada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Nov a mai",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Não. Na região da pousada não pega TIM, Vivo nem Claro. A pousada tem Wi-Fi, então o contato é pelo WhatsApp, por mensagem ou ligação. Antes de sair da cidade, salve o caminho no celular.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "O guia leva primeiros socorros?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "O que levar?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Olá, Victor! Vim pelo site e quero saber da hospedagem na pousada. Datas: Número de pessoas:",
+  "tipos": [
+   "whatsapp"
+  ],
+  "paginas": [
+   "index.html"
+  ],
+  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
+  "texto": "Os passeios saem com o seu carro. O Victor combina o ponto de encontro pelo WhatsApp.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "PASSEIOS COM",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Pix, cartão ou dinheiro. A reserva é feita com 50% de sinal, e a vaga só fica garantida depois dele.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Por adulto",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Posso levar criança?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Pousada Cânion do Jatobá",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Pousada e",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Quando é a temporada?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Quarto com banheiro, ar-condicionado e Wi-Fi",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Quero o almoço caseiro na volta",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "R$ 0",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "R$ 120",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "R$ 150",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "R$ 200",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "R$ 230",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "R$ 45",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Seu roteiro",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Sim, nos passeios leves: Cânion do Jatobá, Cascata dos Namorados, Cachoeira do Capivari e Rio Guaporé (a partir de 5 anos; até 10 anos paga meia, R$ 125). No Cânion, criança até 9 anos não paga nada, nem a entrada. No Cânion e na Cascata, o colete infantil é recomendado e você leva de casa; no Rio Guaporé tem colete para todos. A Cachoeira do Jatobá é só para adultos, e não há onde deixar as crianças durante as trilhas difíceis.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Sim, o Victor leva kit de primeiros socorros, mas não pode dar medicamento. Avise antes se tiver alguma alergia e leve os seus remédios.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Também na seca",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Tem sinal de celular?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Todos",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Total para 2 adultos",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Trilhas, cachoeiras e o Rio Guaporé com o Victor, guia de Vila Bela. Pousada com café da manhã e almoço caseiro, ao pé da Serra Ricardo Franco.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "VILA BELA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Valores por pessoa, só o guiamento. Toque no passeio para ver o roteiro, o que levar e como reservar.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "almoço caseiro",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "almoço caseiro na volta",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "chegar",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "do leve ao mais puxado",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "o quarto de casal, por noite",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "pessoas por grupo fechado",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "roteiro",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "temporada das cachoeiras",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "· MT",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Água, lanche e seus remédios. Nas trilhas difíceis, vá de blusa de manga comprida, calça e sapato fechado. Em cada passeio tem a lista completa.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "(jun a out)",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "15h ou 16h",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "17h a 18h",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "5 a 10 anos",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "BARCO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Criança de",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Criança vai a partir de 5 anos. Até 10 anos paga meia (R$ 125); a partir de 11, paga inteira.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "FIM DE TARDE",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Fim de tarde de barco pelo Rio Guaporé, vendo bichos pelo caminho e o pôr do sol na água. Funciona também na seca.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Funciona também na seca, de junho a outubro.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "GUAPORÉ",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "NO RIO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Olha esse passeio em Vila Bela: Rio Guaporé",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ],
+  "onde": "button[data-texto]"
+ },
+ {
+  "texto": "Olá, Victor! Vim pelo site e quero agendar o passeio Rio Guaporé. Data: Número de pessoas:",
+  "tipos": [
+   "whatsapp"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ],
+  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
+  "texto": "PASSEIO DE BARCO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Passeio de barco, sem trilha.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Pelo caminho dá para ver boto, araras e macacos. Com sorte, aparece até o boto-cor-de-rosa.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "PÔR DO SOL",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Pôr do sol no rio.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "R$ 125",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "RIO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Rio Guaporé – passeio com guia",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "Saída de barco.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Saída às",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "TAMBÉM NA SECA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "TARDE",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Também na",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Tem colete salva-vidas para todos, adultos e crianças.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Volta com o",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Volta.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "barco incluso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "de entrada nem de barco",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "paga meia:",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "passeio no rio",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "pôr do sol",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "seca",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "sem trilha",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "Água",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "rio-guapore.html"
+  ]
+ },
+ {
+  "texto": "2 km",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "BENGUELA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "CACHOEIRAS",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Cachoeira Teresa de Benguela, Cachoeira do Encanto e Poço do Amor.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "E POÇO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Ida: 2 km de subida, em nível de moderado a difícil.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Nível de moderado a difícil: a ida é toda de subida.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Olha esse passeio em Vila Bela: Teresa de Benguela",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ],
+  "onde": "button[data-texto]"
+ },
+ {
+  "texto": "Olá, Victor! Vim pelo site e quero agendar o passeio Teresa de Benguela. Data: Número de pessoas:",
+  "tipos": [
+   "whatsapp"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ],
+  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
+  "texto": "São 4 km no total: 2 km de subida até a Cachoeira Teresa de Benguela e 2 km de volta. O passeio inclui também a Cachoeira do Encanto e o Poço do Amor.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "TERESA DE",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "TRÊS PARADAS",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Teresa de Benguela – passeio com guia",
+  "tipos": [
+   "json-ld"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ],
+  "onde": "dados para o Google (JSON-LD)"
+ },
+ {
+  "texto": "Volta: mais 2 km.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "a difícil",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "de subida na ida",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "e um poço",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ }
+]

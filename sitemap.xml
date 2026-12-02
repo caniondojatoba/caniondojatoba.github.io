@@ -1,12 +1,165 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://caniondojatoba.com.br/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://caniondojatoba.com.br/canion-do-jatoba.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://caniondojatoba.com.br/cachoeira-do-jatoba.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://caniondojatoba.com.br/cascata-dos-namorados.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://caniondojatoba.com.br/rio-guapore.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://caniondojatoba.com.br/cachoeira-do-capivari.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://caniondojatoba.com.br/cachoeira-da-poaia.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://caniondojatoba.com.br/funil-e-samambaia.html</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://caniondojatoba.com.br/teresa-de-benguela.html</loc><lastmod>2026-12-01</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://caniondojatoba.com.br/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/canion-do-jatoba.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/canion-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/canion-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/canion-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/canion-do-jatoba.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/cachoeira-do-jatoba.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/cachoeira-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/cachoeira-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/cachoeira-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/cachoeira-do-jatoba.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/cascata-dos-namorados.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/cascata-dos-namorados.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/cascata-dos-namorados.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/cascata-dos-namorados.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/cascata-dos-namorados.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/rio-guapore.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/rio-guapore.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/rio-guapore.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/rio-guapore.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/rio-guapore.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/cachoeira-do-capivari.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/cachoeira-do-capivari.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/cachoeira-do-capivari.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/cachoeira-do-capivari.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/cachoeira-do-capivari.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/cachoeira-da-poaia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/cachoeira-da-poaia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/cachoeira-da-poaia.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/cachoeira-da-poaia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/cachoeira-da-poaia.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/funil-e-samambaia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/funil-e-samambaia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/funil-e-samambaia.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/funil-e-samambaia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/funil-e-samambaia.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/teresa-de-benguela.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/teresa-de-benguela.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/teresa-de-benguela.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/teresa-de-benguela.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/teresa-de-benguela.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/en/canion-do-jatoba.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/canion-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/canion-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/canion-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/canion-do-jatoba.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/en/cachoeira-do-jatoba.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/cachoeira-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/cachoeira-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/cachoeira-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/cachoeira-do-jatoba.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/en/cascata-dos-namorados.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/cascata-dos-namorados.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/cascata-dos-namorados.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/cascata-dos-namorados.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/cascata-dos-namorados.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/en/rio-guapore.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/rio-guapore.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/rio-guapore.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/rio-guapore.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/rio-guapore.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/en/cachoeira-do-capivari.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/cachoeira-do-capivari.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/cachoeira-do-capivari.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/cachoeira-do-capivari.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/cachoeira-do-capivari.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/en/cachoeira-da-poaia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/cachoeira-da-poaia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/cachoeira-da-poaia.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/cachoeira-da-poaia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/cachoeira-da-poaia.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/en/funil-e-samambaia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/funil-e-samambaia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/funil-e-samambaia.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/funil-e-samambaia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/funil-e-samambaia.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/en/teresa-de-benguela.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/teresa-de-benguela.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/teresa-de-benguela.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/teresa-de-benguela.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/teresa-de-benguela.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/es/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/es/canion-do-jatoba.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/canion-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/canion-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/canion-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/canion-do-jatoba.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/es/cachoeira-do-jatoba.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/cachoeira-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/cachoeira-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/cachoeira-do-jatoba.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/cachoeira-do-jatoba.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/es/cascata-dos-namorados.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/cascata-dos-namorados.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/cascata-dos-namorados.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/cascata-dos-namorados.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/cascata-dos-namorados.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/es/rio-guapore.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/rio-guapore.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/rio-guapore.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/rio-guapore.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/rio-guapore.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/es/cachoeira-do-capivari.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/cachoeira-do-capivari.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/cachoeira-do-capivari.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/cachoeira-do-capivari.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/cachoeira-do-capivari.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/es/cachoeira-da-poaia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/cachoeira-da-poaia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/cachoeira-da-poaia.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/cachoeira-da-poaia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/cachoeira-da-poaia.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/es/funil-e-samambaia.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/funil-e-samambaia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/funil-e-samambaia.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/funil-e-samambaia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/funil-e-samambaia.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/es/teresa-de-benguela.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/teresa-de-benguela.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/teresa-de-benguela.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/teresa-de-benguela.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/teresa-de-benguela.html"/>
+  </url>
 </urlset>

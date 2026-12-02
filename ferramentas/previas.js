@@ -9,7 +9,9 @@
 //
 // Como usar (na raiz do repositório, com Node e Playwright/Chromium instalados):
 //   node ferramentas/previas.js
-// Rode de novo sempre que mudar preço, título ou descrição de um passeio (edite a tabela PAGINAS abaixo).
+// Rode de novo sempre que mudar preço, título ou descrição de um passeio (edite a tabela PAGINAS abaixo;
+// as versões em inglês e espanhol ficam em ferramentas/traducoes/previas.json).
+// Idiomas: português na raiz, inglês em /en/ e espanhol em /es/ (geradas por ferramentas/i18n.py montar).
 
 const fs = require('fs');
 const path = require('path');
@@ -20,7 +22,7 @@ const SITE = 'https://caniondojatoba.com.br';
 const CHAPEU = 'PASSEIO COM GUIA · VILA BELA-MT';
 
 const PAGINAS = [
-  { arquivo: 'index.html', imagem: 'capa.jpg', largura: 1200, altura: 675,
+  { arquivo: 'index.html', imagem: 'capa.jpg', largura: 1200, altura: 675, cena: 'translateY(92px) scale(1.03)',
     titulo: 'Cânion do Jatobá | Passeios com o Victor Guia em Vila Bela-MT',
     descricao: 'Cachoeiras, trilhas e o Rio Guaporé com guia local. Pousada e almoço caseiro. Monte seu roteiro e reserve pelo WhatsApp.',
     alt: 'Ilustração do Cânion do Jatobá: trilhas, cachoeiras e Rio Guaporé com o guia Victor, pousada e almoço caseiro' },
@@ -63,7 +65,7 @@ function pedacos(html, arquivo) {
 }
 
 function paginaDaPrevia(p, partes) {
-  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+  return `<!doctype html><html lang="${p.htmlLang}"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
 <style>${partes.css}
 html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#a9dfe6}
@@ -79,12 +81,9 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#a9dfe6}
 .cartao .preco{display:inline-block;margin-top:8px;font:700 27px/1.2 Poppins,sans-serif;color:var(--creme);background:var(--petroleo);
   border:4px solid var(--tinta);border-radius:999px;padding:9px 24px 10px}
 .cartao .extra{display:block;margin-top:6px;font:600 20px/1.2 Poppins,sans-serif;color:var(--texto)}
-.selo-site{position:absolute;z-index:5;left:34px;bottom:30px;display:flex;align-items:center;gap:12px;background:var(--creme);
-  border:5px solid var(--tinta);border-radius:999px;box-shadow:6px 6px 0 var(--tinta);padding:7px 22px 7px 8px;font:700 24px/1 Poppins,sans-serif;color:var(--tinta)}
-.selo-site img{width:54px;height:54px;border-radius:50%}
 </style></head><body>
 ${partes.heroi}
-<div class="cartao"><span class="chapeu">${CHAPEU}</span><h1 class="titulo">${partes.h1}</h1>
+<div class="cartao"><span class="chapeu">${p.chapeu}</span><h1 class="titulo">${partes.h1}</h1>
 <span class="preco">${p.preco}</span>${p.extra ? `<span class="extra">${p.extra}</span>` : ''}</div>
 </body></html>`;
 }
@@ -100,13 +99,28 @@ function meta(html, chave, valor, depoisDe) {
   return html.replace(m[0], m[0] + '\n' + tag);
 }
 
-function atualizaHead(html, p) {
-  const url = p.arquivo === 'index.html' ? SITE + '/' : `${SITE}/${p.arquivo}`;
+const IDIOMAS = [
+  { lang: 'pt', html: 'pt-BR', og: 'pt_BR', pasta: '' },
+  { lang: 'en', html: 'en', og: 'en_US', pasta: 'en/' },
+  { lang: 'es', html: 'es', og: 'es_LA', pasta: 'es/' },
+];
+const endereco = (L, arquivo) => `${SITE}/${L.pasta}${arquivo === 'index.html' ? '' : arquivo}`;
+
+function atualizaHead(html, p, L, arquivo) {
+  const url = endereco(L, arquivo);
   const img = `${SITE}/${p.imagem}`;
   html = html.replace(/<title>[^<]*<\/title>/, `<title>${attr(p.titulo)}</title>`);
   html = meta(html, 'description', p.descricao, 'viewport');
+  html = html.replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${url}">`);
+  // versões em outros idiomas (Google) — refeitas a cada execução
+  html = html.replace(/\n?<link rel="alternate" hreflang="[^"]*" href="[^"]*">/g, '');
+  const alternos = IDIOMAS.map(o => `<link rel="alternate" hreflang="${o.html}" href="${endereco(o, arquivo)}">`)
+    .concat(`<link rel="alternate" hreflang="x-default" href="${endereco(IDIOMAS[0], arquivo)}">`).join('\n');
+  html = html.replace(/(<link rel="canonical" href="[^"]*">)/, `$1\n${alternos}`);
   html = meta(html, 'og:type', 'website', 'theme-color');
-  html = meta(html, 'og:locale', 'pt_BR', 'og:type');
+  html = meta(html, 'og:locale', L.og, 'og:type');
+  html = html.replace(/\n?<meta property="og:locale:alternate" content="[^"]*">/g, '');
+  html = html.replace(/(<meta property="og:locale" content="[^"]*">)/, '$1' + IDIOMAS.filter(o => o !== L).map(o => `\n<meta property="og:locale:alternate" content="${o.og}">`).join(''));
   html = meta(html, 'og:site_name', 'Cânion do Jatobá', 'og:locale');
   html = meta(html, 'og:title', p.titulo, 'og:site_name');
   html = meta(html, 'og:description', p.descricao, 'og:title');
@@ -126,34 +140,47 @@ function atualizaHead(html, p) {
 }
 
 (async () => {
-  fs.mkdirSync(path.join(RAIZ, 'previas'), { recursive: true });
+  const arqTr = path.join(RAIZ, 'ferramentas', 'traducoes', 'previas.json');
+  const TR = fs.existsSync(arqTr) ? JSON.parse(fs.readFileSync(arqTr, 'utf8')) : null;
   const navegador = await chromium.launch();
   const aba = await navegador.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
-  for (const p of PAGINAS) {
-    let html = ler(p.arquivo);
-    if (p.arquivo !== 'index.html') {
-      const slug = p.arquivo.replace('.html', '');
-      p.imagem = `previas/${slug}.jpg`; p.largura = 1200; p.altura = 630;
-      const nome = p.titulo.split(' | ')[0];
-      p.alt = `Ilustração do passeio ${nome}, em Vila Bela-MT: ${p.preco}`;
-      await aba.setContent(paginaDaPrevia(p, pedacos(html, p.arquivo)), { waitUntil: 'networkidle' });
-      await aba.evaluate(() => document.fonts.ready);
-      const texto = await aba.$eval('.cartao .titulo', h => {
-        const medir = () => { const r = document.createRange(); r.selectNodeContents(h); return r.getBoundingClientRect().width; };
-        let px = 86;
-        while (medir() > 615 && px > 56) { px -= 2; h.style.fontSize = px + 'px'; }
-        return { px, largura: Math.round(medir()) };
-      });
-      if (texto.largura > 615) throw new Error(`nome largo demais em ${p.arquivo}: ${texto.largura}px`);
-      const largura = await aba.$eval('.cartao', e => e.getBoundingClientRect().width);
-      if (largura > 1120) throw new Error(`quadro largo demais em ${p.arquivo}: ${largura}px`);
-      let q = 86, buf;
-      do { buf = await aba.screenshot({ type: 'jpeg', quality: q }); q -= 6; } while (buf.length > 280 * 1024 && q > 40);
-      fs.writeFileSync(path.join(RAIZ, p.imagem), buf);
-      console.log(`${p.imagem}: ${Math.round(buf.length / 1024)} KB, nome em ${texto.px}px (${texto.largura}px de largura)`);
+  for (const L of IDIOMAS) {
+    if (L.lang !== 'pt' && (!TR || !fs.existsSync(path.join(RAIZ, L.pasta, 'index.html')))) { console.log(`(${L.lang}: sem páginas ou traduções, pulando)`); continue; }
+    fs.mkdirSync(path.join(RAIZ, 'previas', L.lang === 'pt' ? '' : L.lang), { recursive: true });
+    for (const base of PAGINAS) {
+      const p = { ...base, ...(L.lang === 'pt' ? {} : TR.paginas[base.arquivo][L.lang]) };
+      const arq = L.pasta + base.arquivo;
+      const html = ler(arq);
+      const inicio = base.arquivo === 'index.html';
+      if (!(inicio && L.lang === 'pt')) {
+        const slug = inicio ? 'inicio' : base.arquivo.replace('.html', '');
+        p.imagem = L.lang === 'pt' ? `previas/${slug}.jpg` : `previas/${L.lang}/${slug}.jpg`;
+        p.largura = 1200; p.altura = 630;
+        if (!inicio) {
+          const nome = p.titulo.split(' | ')[0];
+          p.alt = { pt: `Ilustração do passeio ${nome}, em Vila Bela-MT: ${p.preco}`, en: `Illustration of the ${nome} tour in Vila Bela, Brazil: ${p.preco}`,
+            es: `Ilustración del paseo ${nome} en Vila Bela, Brasil: ${p.preco}` }[L.lang];
+        }
+        const dados = { ...p, htmlLang: L.html, chapeu: L.lang === 'pt' ? CHAPEU : TR.chapeu[L.lang], preco: inicio ? TR.inicio_frase[L.lang] : p.preco };
+        await aba.setContent(paginaDaPrevia(dados, pedacos(html, arq)), { waitUntil: 'networkidle' });
+        await aba.evaluate(() => document.fonts.ready);
+        const texto = await aba.$eval('.cartao .titulo', h => {
+          const medir = () => { const r = document.createRange(); r.selectNodeContents(h); return r.getBoundingClientRect().width; };
+          let px = 86;
+          while (medir() > 615 && px > 56) { px -= 2; h.style.fontSize = px + 'px'; }
+          return { px, largura: Math.round(medir()) };
+        });
+        if (texto.largura > 615) throw new Error(`nome largo demais em ${arq}: ${texto.largura}px`);
+        const largura = await aba.$eval('.cartao', e => e.getBoundingClientRect().width);
+        if (largura > 1120) throw new Error(`quadro largo demais em ${arq}: ${largura}px`);
+        let q = 86, buf;
+        do { buf = await aba.screenshot({ type: 'jpeg', quality: q }); q -= 6; } while (buf.length > 280 * 1024 && q > 40);
+        fs.writeFileSync(path.join(RAIZ, p.imagem), buf);
+        console.log(`${p.imagem}: ${Math.round(buf.length / 1024)} KB, nome em ${texto.px}px (${texto.largura}px de largura)`);
+      }
+      fs.writeFileSync(path.join(RAIZ, arq), atualizaHead(html, p, L, base.arquivo));
+      console.log(`${arq}: título ${p.titulo.length} car., descrição ${p.descricao.length} car., imagem ${p.imagem}`);
     }
-    fs.writeFileSync(path.join(RAIZ, p.arquivo), atualizaHead(html, p));
-    console.log(`${p.arquivo}: título ${p.titulo.length} car., descrição ${p.descricao.length} car., imagem ${p.imagem}`);
   }
   await navegador.close();
 })().catch(e => { console.error(e); process.exit(1); });

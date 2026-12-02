@@ -1,0 +1,122 @@
+{
+ "chapeu": {
+  "en": "GUIDED TOUR · VILA BELA, BRAZIL",
+  "es": "PASEO GUIADO · VILA BELA, BRASIL"
+ },
+ "inicio_frase": {
+  "en": "Waterfall hikes & the Guaporé River with a local guide",
+  "es": "Senderos, cascadas y el río Guaporé con guía local"
+ },
+ "paginas": {
+  "index.html": {
+   "en": {
+    "titulo": "Cânion do Jatobá | Guided tours with Victor in Vila Bela",
+    "descricao": "Waterfalls, trails and the Guaporé River with a local guide. Guesthouse and home-cooked lunch. Build your trip and book on WhatsApp.",
+    "alt": "Illustration of Cânion do Jatobá: trails, waterfalls and the Guaporé River with guide Victor, plus the guesthouse and home-cooked lunch"
+   },
+   "es": {
+    "titulo": "Cânion do Jatobá | Paseos con el guía Victor en Vila Bela",
+    "descricao": "Cascadas, senderos y el río Guaporé con guía local. Posada y almuerzo casero. Arma tu viaje y reserva por WhatsApp.",
+    "alt": "Ilustración del Cânion do Jatobá: senderos, cascadas y el río Guaporé con el guía Victor, posada y almuerzo casero"
+   }
+  },
+  "canion-do-jatoba.html": {
+   "en": {
+    "titulo": "Cânion do Jatobá | Easy guided hike in Vila Bela, Brazil",
+    "descricao": "Easy 5 km trail with swims in the canyon, Poço Azul and Poço das Noivas. Kid-friendly. R$ 150 + R$ 20 entry fee. Book on WhatsApp.",
+    "preco": "R$ 150 per person + R$ 20 entry fee"
+   },
+   "es": {
+    "titulo": "Cânion do Jatobá | Caminata fácil con guía en Vila Bela",
+    "descricao": "Sendero fácil de 5 km con baño en el cañón, el Poço Azul y el Poço das Noivas. Apto para niños. R$ 150 + R$ 20 de entrada. Reserva por WhatsApp.",
+    "preco": "R$ 150 por persona + R$ 20 de entrada"
+   }
+  },
+  "cachoeira-do-jatoba.html": {
+   "en": {
+    "titulo": "Cachoeira do Jatobá | Guided adventure in Vila Bela, Brazil",
+    "descricao": "The hardest trail in Vila Bela: 12 km, a rope-assisted climb and a swim at the top of the waterfall. Adults only. R$ 250 + R$ 20 entry fee.",
+    "preco": "R$ 250 per person + R$ 20 entry fee"
+   },
+   "es": {
+    "titulo": "Cachoeira do Jatobá | Aventura con guía en Vila Bela, Brasil",
+    "descricao": "El sendero más difícil de Vila Bela: 12 km, subida con cuerda y baño en lo alto de la cascada. Solo adultos. R$ 250 + R$ 20 de entrada.",
+    "preco": "R$ 250 por persona + R$ 20 de entrada"
+   }
+  },
+  "cascata-dos-namorados.html": {
+   "en": {
+    "titulo": "Cascata dos Namorados | Family tour in Vila Bela, Brazil",
+    "descricao": "Flat 3.6 km trail to Cascata dos Namorados and Cascatinha. Kid-friendly. R$ 120, no entry fee. Book on WhatsApp.",
+    "preco": "R$ 120 per person · no entry fee"
+   },
+   "es": {
+    "titulo": "Cascata dos Namorados | Paseo familiar en Vila Bela, Brasil",
+    "descricao": "Sendero plano de 3,6 km hasta la Cascata dos Namorados y la Cascatinha. Apto para niños. R$ 120, sin tarifa de entrada. Reserva por WhatsApp.",
+    "preco": "R$ 120 por persona · sin tarifa de entrada"
+   }
+  },
+  "rio-guapore.html": {
+   "en": {
+    "titulo": "Guaporé River | Sunset boat tour in Vila Bela, Brazil",
+    "descricao": "Late-afternoon boat trip at sunset, with a chance to see river dolphins, macaws and monkeys. R$ 250, no extra fees. Kids 5 to 10 pay half.",
+    "preco": "R$ 250 per person · boat included"
+   },
+   "es": {
+    "titulo": "Río Guaporé | Paseo en barco al atardecer en Vila Bela",
+    "descricao": "Paseo en barco al atardecer, con posibilidad de ver delfines de río, guacamayos y monos. R$ 250, sin tarifas extra. Niños de 5 a 10 años pagan la mitad.",
+    "preco": "R$ 250 por persona · barco incluido"
+   }
+  },
+  "cachoeira-do-capivari.html": {
+   "en": {
+    "titulo": "Cachoeira do Capivari | All-ages tour in Vila Bela, Brazil",
+    "descricao": "You park facing the waterfall, so kids and seniors can come. R$ 150 + R$ 20 entry fee. With the Trilha do Cipó, R$ 250. Book on WhatsApp.",
+    "preco": "R$ 150 per person + R$ 20 entry fee",
+    "extra": "With the Trilha do Cipó: R$ 250"
+   },
+   "es": {
+    "titulo": "Cachoeira do Capivari | Para todas las edades, Vila Bela",
+    "descricao": "Estacionas frente a la cascada: pueden ir niños y adultos mayores. R$ 150 + R$ 20 de entrada. Con la Trilha do Cipó, R$ 250. Reserva por WhatsApp.",
+    "preco": "R$ 150 por persona + R$ 20 de entrada",
+    "extra": "Con la Trilha do Cipó: R$ 250"
+   }
+  },
+  "cachoeira-da-poaia.html": {
+   "en": {
+    "titulo": "Cachoeira da Poaia | Guided hike in Vila Bela, Brazil",
+    "descricao": "Hard 10 km trail with natural pools and the viewpoint over Cascata dos Namorados. R$ 200, no entry fee. Book on WhatsApp.",
+    "preco": "R$ 200 per person · no entry fee"
+   },
+   "es": {
+    "titulo": "Cachoeira da Poaia | Caminata con guía en Vila Bela, Brasil",
+    "descricao": "Sendero difícil de 10 km con piscinas naturales y el mirador de la Cascata dos Namorados. R$ 200, sin tarifa de entrada. Reserva por WhatsApp.",
+    "preco": "R$ 200 por persona · sin tarifa de entrada"
+   }
+  },
+  "funil-e-samambaia.html": {
+   "en": {
+    "titulo": "Funil e Samambaia | Two-waterfall guided hike in Vila Bela",
+    "descricao": "Moderate 8 km trail to Cachoeira do Funil and Cachoeira da Samambaia. R$ 200 + R$ 20 entry fee. Book on WhatsApp.",
+    "preco": "R$ 200 per person + R$ 20 entry fee"
+   },
+   "es": {
+    "titulo": "Funil e Samambaia | Dos cascadas con guía en Vila Bela",
+    "descricao": "Sendero moderado de 8 km hasta la Cachoeira do Funil y la Cachoeira da Samambaia. R$ 200 + R$ 20 de entrada. Reserva por WhatsApp.",
+    "preco": "R$ 200 por persona + R$ 20 de entrada"
+   }
+  },
+  "teresa-de-benguela.html": {
+   "en": {
+    "titulo": "Teresa de Benguela | Guided hike in Vila Bela, Brazil",
+    "descricao": "A 4 km hike (2 km uphill) to Cachoeira Teresa de Benguela, Cachoeira do Encanto and Poço do Amor. R$ 230, no entry fee.",
+    "preco": "R$ 230 per person · no entry fee"
+   },
+   "es": {
+    "titulo": "Teresa de Benguela | Caminata con guía en Vila Bela, Brasil",
+    "descricao": "4 km de sendero, 2 de subida, hasta la Cachoeira Teresa de Benguela, la Cachoeira do Encanto y el Poço do Amor. R$ 230, sin tarifa de entrada.",
+    "preco": "R$ 230 por persona · sin tarifa de entrada"
+   }
+  }
+ }
+}
