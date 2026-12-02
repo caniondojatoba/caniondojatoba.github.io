@@ -39,6 +39,9 @@ PAGINAS = ['index.html', 'canion-do-jatoba.html', 'cachoeira-do-jatoba.html', 'c
 IDIOMAS = {'en': 'en', 'es': 'es'}
 SITE = 'https://caniondojatoba.com.br'
 ATRIBUTOS = ('alt', 'title', 'aria-label', 'placeholder', 'data-texto', 'data-nome')
+# Verificação do site no Google Search Console (propriedade https://caniondojatoba.com.br/). Fica no <head> da página
+# inicial, exatamente como o Google forneceu. NÃO REMOVER: sem ela o Google perde a verificação. O montar recoloca se sumir.
+GOOGLE = '<meta name="google-site-verification" content="szkSrkwYu1fIdq66Hipv5yEO1QfPv5MUyZg86yhxHIc" />'
 PROTEGIDO = re.compile(r'(<script\b[^>]*>.*?</script>|<style\b[^>]*>.*?</style>|<svg\b[^>]*>.*?</svg>|<!--.*?-->)', re.S)
 TAG = re.compile(r'(<[^>]+>)')
 LETRA = re.compile(r'[A-Za-zÀ-ÿ]')
@@ -57,6 +60,22 @@ def nb(t):
     t = re.sub(r'(?<=\d)[ \u00a0](?=(?:km|m|am|pm)\b)', '&nbsp;', t)
     t = re.sub(r'(?i)(?<=\bkm)[ \u00a0](?=\d)', '&nbsp;', t)
     return t.replace('\u00a0', '&nbsp;')
+
+
+def verificacao_google():
+    """Garante a tag do Search Console no <head> da página inicial (as versões en/ e es/ herdam o <head> dela)."""
+    cam = os.path.join(RAIZ, 'index.html')
+    doc = open(cam, encoding='utf-8').read()
+    cabeca = doc[:doc.index('<body')]
+    if GOOGLE in cabeca:
+        return
+    if 'google-site-verification' in cabeca:
+        sys.exit('index.html tem uma tag google-site-verification diferente da registrada em ferramentas/i18n.py (GOOGLE). Confira qual vale.')
+    m = re.search(r'<meta name="viewport"[^>]*>', doc)
+    if not m:
+        sys.exit('index.html sem <meta name="viewport">: não sei onde recolocar a tag do Google.')
+    open(cam, 'w', encoding='utf-8').write(doc[:m.end()] + '\n' + GOOGLE + doc[m.end():])
+    print('index.html: tag de verificação do Google recolocada no <head>')
 
 
 def tipografia():
@@ -184,6 +203,7 @@ def extrair():
 
 
 def montar():
+    verificacao_google()
     tipografia()
     extrair()  # parte sempre das páginas atuais: esquecer o "extrair" não deixa en/ pela metade
     textos = {e['texto'] for e in json.load(open(os.path.join(PASTA, 'textos.json'), encoding='utf-8'))}
