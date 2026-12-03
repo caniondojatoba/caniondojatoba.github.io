@@ -757,48 +757,6 @@
   ]
  },
  {
-  "texto": "Agendar",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html",
-   "como-chegar.html",
-   "pousada.html",
-   "404.html"
-  ]
- },
- {
-  "texto": "Agendar no WhatsApp",
-  "tipos": [
-   "atributo",
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html",
-   "como-chegar.html",
-   "pousada.html",
-   "404.html"
-  ],
-  "onde": "a[aria-label]"
- },
- {
   "texto": "Antes de",
   "tipos": [
    "texto"
@@ -1353,16 +1311,7 @@
   ],
   "paginas": [
    "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html",
    "como-chegar.html",
-   "pousada.html",
    "404.html"
   ]
  },
@@ -4217,6 +4166,15 @@
  },
  {
   "texto": "Adultos",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Agendar no WhatsApp",
   "tipos": [
    "texto"
   ],

@@ -73,9 +73,8 @@ function pedacos(html, arquivo) {
   const i = html.search(/<div class="hero[ "]/), j = html.indexOf('<section class="abre', i);
   const h1 = (html.match(/<h1 class="titulo">([\s\S]*?)<\/h1>/) || [])[1]
   const h1Limpo = h1 && h1.replace(/<span class="sub">[\s\S]*?<\/span>/, ''); // the keyword line stays out of the share image
-  const logo = (html.match(/<a class="marca"[^>]*><img src="(data:image\/png;base64,[^"]+)"/) || [])[1];
-  if (!css || i < 0 || j < 0 || !h1 || !logo) throw new Error('estrutura inesperada em ' + arquivo);
-  return { css, heroi: html.slice(i, j), h1: h1Limpo, logo };
+  if (!css || i < 0 || j < 0 || !h1) throw new Error('estrutura inesperada em ' + arquivo);
+  return { css, heroi: html.slice(i, j), h1: h1Limpo };
 }
 
 function paginaDaPrevia(p, partes) {
