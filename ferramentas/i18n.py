@@ -35,7 +35,8 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PASTA = os.path.join(RAIZ, 'ferramentas', 'traducoes')
 PAGINAS = ['index.html', 'canion-do-jatoba.html', 'cachoeira-do-jatoba.html', 'cascata-dos-namorados.html',
            'rio-guapore.html', 'cachoeira-do-capivari.html', 'cachoeira-da-poaia.html', 'funil-e-samambaia.html',
-           'teresa-de-benguela.html', 'como-chegar.html', 'pousada.html']
+           'teresa-de-benguela.html', 'como-chegar.html', 'pousada.html',
+           'quem-e-o-victor.html', 'natureza-viva.html', 'como-reservar.html', 'antes-de-ir.html']
 IDIOMAS = {'en': 'en', 'es': 'es'}
 SITE = 'https://caniondojatoba.com.br'
 ATRIBUTOS = ('alt', 'title', 'aria-label', 'placeholder', 'data-texto', 'data-nome')
@@ -278,7 +279,7 @@ def montar():
 
 
 def sitemap():
-    """sitemap.xml com as 33 páginas e as versões de cada uma nos outros idiomas."""
+    """sitemap.xml com todas as páginas da lista PAGINAS nos três idiomas e as versões de cada uma nos outros."""
     versoes = [('pt-BR', ''), ('en', 'en/'), ('es', 'es/')]
     url = lambda pasta, pg: f'{SITE}/{pasta}' + ('' if pg == 'index.html' else pg)
     linhas = ['<?xml version="1.0" encoding="UTF-8"?>',

@@ -1,7 +1,7 @@
 // Prévias de compartilhamento (WhatsApp, Instagram, Facebook) do site Cânion do Jatobá.
 //
 // O que faz:
-//   1. Desenha uma imagem 1200x630 para cada passeio (previas/<passeio>.jpg), no estilo ilustrado
+//   1. Desenha uma imagem 1200x630 para cada página (previas/<página>.jpg), no estilo ilustrado
 //      do site: a ilustração do topo da página do passeio, o nome e o preço.
 //   2. Atualiza no <head> de cada página: <title>, descrição, og:title, og:description, og:image
 //      (+ largura, altura e texto alternativo), og:url, og:type, og:site_name, og:locale,
@@ -63,6 +63,24 @@ const PAGINAS = [
     titulo: 'Pousada Cânion do Jatobá em Vila Bela-MT, com café da manhã',
     descricao: 'Quarto de casal com café da manhã por R$ 250, na zona rural de Vila Bela-MT. Banheiro, ar e Wi-Fi; criança até 12 anos não paga. Reserve pelo WhatsApp.', nome: 'Pousada Cânion do Jatobá',
     alt: 'Ilustração da Pousada Cânion do Jatobá, em Vila Bela-MT: R$ 250 o quarto de casal, com café da manhã' },
+
+  // páginas de informação (abertas pelo menu lateral): sem preço; "h1" troca o título só na imagem, quando o da página é comprido
+  { arquivo: "quem-e-o-victor.html", preco: "Grupos fechados de até 12 pessoas", chapeu: "GUIA LOCAL · VILA BELA-MT", cena: "translateY(92px) scale(1.03)",
+    titulo: "Quem é o Victor, guia local em Vila Bela-MT",
+    descricao: "Conheça o Victor, guia local em Vila Bela da Santíssima Trindade (MT). Ele leva grupos fechados de até 12 pessoas a trilhas, cachoeiras e ao Rio Guaporé.", nome: "Quem é o Victor",
+    alt: "Ilustração do Cânion do Jatobá: o Victor, guia local em Vila Bela-MT, leva grupos fechados de até 12 pessoas" },
+  { arquivo: "natureza-viva.html", preco: "Araras, tucanos e papagaios", chapeu: "AVES DA REGIÃO · VILA BELA-MT", cena: "translateY(92px) scale(1.03)",
+    titulo: "Natureza viva em Vila Bela-MT: araras, tucanos e papagaios",
+    descricao: "Em Vila Bela da Santíssima Trindade (MT), a Amazônia encontra o Cerrado. Veja cinco aves da região, como a arara-vermelha-grande e o tucanuçu.", nome: "Natureza viva",
+    alt: "Ilustração do Cânion do Jatobá, em Vila Bela-MT, região de araras, tucanos e papagaios" },
+  { arquivo: "como-reservar.html", preco: "A vaga fica garantida com 50% de sinal", chapeu: "RESERVA PELO WHATSAPP", cena: "translateY(46px) scale(1.05)", fundo: "#bfe8ea", seloMinX: 950, h1: "Como <span class=\"hl\">reservar</span>",
+    titulo: "Como reservar passeios em Vila Bela-MT | Guia Victor",
+    descricao: "Reserve pelo WhatsApp com o guia Victor, em Vila Bela-MT: escolha o passeio e a data e garanta a vaga com 50% de sinal. Grupos fechados de até 12 pessoas.", nome: "Como funciona a reserva",
+    alt: "Ilustração: como funciona a reserva dos passeios com o guia Victor, em Vila Bela-MT" },
+  { arquivo: "antes-de-ir.html", preco: "O que levar, criança, pagamento e mais", chapeu: "PERGUNTAS FREQUENTES", cena: "translateY(46px) scale(1.05)", fundo: "#bfe8ea", seloMinX: 950,
+    titulo: "Antes de ir: o que levar e dúvidas comuns | Cânion do Jatobá",
+    descricao: "O que levar, se criança pode ir, quando é a temporada, como pagar e se tem sinal de celular: tire as dúvidas antes do seu passeio em Vila Bela-MT.", nome: "Antes de ir",
+    alt: "Ilustração: perguntas frequentes sobre os passeios com o guia Victor, em Vila Bela-MT" },
 ];
 
 const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
@@ -186,6 +204,8 @@ function atualizaHead(html, p, L, arquivo) {
         }
         fs.writeFileSync(path.join(RAIZ, arq), atualizaHead(html, p, L, base.arquivo)); // o texto primeiro: não depende do navegador
         const partes = pedacos(html, arq);
+        const h1Previa = L.lang === 'pt' ? base.h1 : (TR.paginas[base.arquivo][L.lang] || {}).h1; // título mais curto só na imagem; cada idioma tem o seu
+        if (h1Previa) partes.h1 = h1Previa;
         if (base.cenaDe) { // a prévia usa o desenho de outra página (a casa da pousada), com o selo desta
           const outra = pedacos(ler(L.pasta + base.cenaDe), L.pasta + base.cenaDe), SELO = /<div class="adesivo[^"]*">[\s\S]*?<\/div>/;
           partes.heroi = outra.heroi.replace(SELO, (partes.heroi.match(SELO) || [''])[0]);

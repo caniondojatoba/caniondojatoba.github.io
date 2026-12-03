@@ -65,6 +65,16 @@
   ]
  },
  {
+  "texto": "Posso levar criança?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html",
+   "antes-de-ir.html"
+  ]
+ },
+ {
   "texto": "Quanto custa?",
   "tipos": [
    "texto"
@@ -88,7 +98,8 @@
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "quem-e-o-victor.html"
   ]
  },
  {
@@ -105,6 +116,24 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Antes de",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "antes-de-ir.html"
   ]
  },
  {
@@ -145,6 +174,23 @@
   ]
  },
  {
+  "texto": "Choveu forte?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-reservar.html"
+  ]
+ },
+ {
   "texto": "Colete infantil, se for com criança (recomendado)",
   "tipos": [
    "texto"
@@ -152,6 +198,40 @@
   "paginas": [
    "canion-do-jatoba.html",
    "cascata-dos-namorados.html"
+  ]
+ },
+ {
+  "texto": "Com chuva forte ou risco de tromba d'água, o passeio não acontece. A gente remarca para outra data, conforme a agenda do Victor.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-reservar.html"
+  ]
+ },
+ {
+  "texto": "Como funciona a",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-reservar.html"
   ]
  },
  {
@@ -211,6 +291,57 @@
   ]
  },
  {
+  "texto": "Em datas movimentadas, reserve de 15 a 30 dias antes: a temporada é curta e as vagas acabam.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-reservar.html"
+  ]
+ },
+ {
+  "texto": "Escolha o passeio e a data",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-reservar.html"
+  ]
+ },
+ {
+  "texto": "Fale com o Victor no WhatsApp:",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-reservar.html"
+  ]
+ },
+ {
   "texto": "FÁCIL",
   "tipos": [
    "texto"
@@ -220,6 +351,40 @@
    "cascata-dos-namorados.html",
    "rio-guapore.html",
    "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "Garanta a vaga com 50% de sinal",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-reservar.html"
+  ]
+ },
+ {
+  "texto": "Grupos fechados de até 12 pessoas",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-reservar.html"
   ]
  },
  {
@@ -238,6 +403,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -344,6 +513,23 @@
   ]
  },
  {
+  "texto": "Pix, cartão ou dinheiro. A vaga só fica garantida com o sinal.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-reservar.html"
+  ]
+ },
+ {
   "texto": "Quarto de casal com café da manhã por R$ 250 a noite, e almoço caseiro a R$ 45 por pessoa.",
   "tipos": [
    "texto"
@@ -409,6 +595,56 @@
   ]
  },
  {
+  "texto": "Ver a pousada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Você segue com o seu carro até o começo de cada passeio.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-reservar.html"
+  ]
+ },
+ {
+  "texto": "Vá no seu carro",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-reservar.html"
+  ]
+ },
+ {
   "texto": "combinam",
   "tipos": [
    "texto"
@@ -469,6 +705,23 @@
   ]
  },
  {
+  "texto": "ir",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "antes-de-ir.html"
+  ]
+ },
+ {
   "texto": "por grupo",
   "tipos": [
    "texto"
@@ -481,6 +734,23 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "reserva",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-reservar.html"
   ]
  },
  {
@@ -553,6 +823,27 @@
    "cascata-dos-namorados.html",
    "cachoeira-da-poaia.html",
    "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Conheça a pousada",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html",
+   "quem-e-o-victor.html"
+  ]
+ },
+ {
+  "texto": "Falar com o Victor",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html",
+   "quem-e-o-victor.html",
+   "404.html"
   ]
  },
  {
@@ -733,6 +1024,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -757,24 +1052,6 @@
   ]
  },
  {
-  "texto": "Antes de",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html",
-   "como-chegar.html"
-  ]
- },
- {
   "texto": "Antes de ir (perguntas)",
   "tipos": [
    "texto"
@@ -791,17 +1068,11 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
-  ]
- },
- {
-  "texto": "Arroz, feijão, macarrão e salada de maionese",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "pousada.html"
   ]
  },
  {
@@ -821,6 +1092,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -852,6 +1127,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -914,16 +1193,6 @@
   "onde": "input[data-nome]"
  },
  {
-  "texto": "Café da manhã incluso",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "pousada.html"
-  ]
- },
- {
   "texto": "Cascata dos Namorados",
   "tipos": [
    "texto",
@@ -954,41 +1223,11 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
-  ]
- },
- {
-  "texto": "Choveu forte?",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
-  ]
- },
- {
-  "texto": "Com chuva forte ou risco de tromba d'água, o passeio não acontece. A gente remarca para outra data, conforme a agenda do Victor.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
   ]
  },
  {
@@ -1008,24 +1247,11 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
-  ]
- },
- {
-  "texto": "Como funciona a",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
   ]
  },
  {
@@ -1045,17 +1271,11 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
-  ]
- },
- {
-  "texto": "Consultar datas",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "pousada.html"
   ]
  },
  {
@@ -1075,6 +1295,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1094,17 +1318,11 @@
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
    "como-chegar.html",
-   "pousada.html"
-  ]
- },
- {
-  "texto": "Criança até 12 anos não paga",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "pousada.html"
+   "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html"
   ]
  },
  {
@@ -1134,6 +1352,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1170,6 +1392,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ],
   "onde": "a[aria-label]"
@@ -1194,7 +1420,9 @@
   "paginas": [
    "index.html",
    "como-chegar.html",
-   "pousada.html"
+   "pousada.html",
+   "como-reservar.html",
+   "antes-de-ir.html"
   ],
   "onde": "img[alt]"
  },
@@ -1208,60 +1436,6 @@
    "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
    "funil-e-samambaia.html"
-  ]
- },
- {
-  "texto": "Duas carnes, geralmente frango e carne de gado",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "pousada.html"
-  ]
- },
- {
-  "texto": "Em datas movimentadas, reserve de 15 a 30 dias antes: a temporada é curta e as vagas acabam.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
-  ]
- },
- {
-  "texto": "Encomende junto com a reserva do passeio",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "pousada.html"
-  ]
- },
- {
-  "texto": "Escolha o passeio e a data",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
   ]
  },
  {
@@ -1281,6 +1455,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1301,17 +1479,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
-   "404.html"
-  ]
- },
- {
-  "texto": "Falar com o Victor",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "como-chegar.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1332,26 +1503,13 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ],
   "onde": "a[aria-label]"
- },
- {
-  "texto": "Fale com o Victor no WhatsApp:",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
-  ]
  },
  {
   "texto": "Fechar o menu",
@@ -1370,6 +1528,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ],
   "onde": "button[aria-label]"
@@ -1414,40 +1576,6 @@
   ]
  },
  {
-  "texto": "Garanta a vaga com 50% de sinal",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
-  ]
- },
- {
-  "texto": "Grupos fechados de até 12 pessoas",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
-  ]
- },
- {
   "texto": "Guia Victor · Vila Bela – MT",
   "tipos": [
    "texto"
@@ -1464,6 +1592,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1494,7 +1626,11 @@
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
    "como-chegar.html",
-   "pousada.html"
+   "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html"
   ]
  },
  {
@@ -1514,6 +1650,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1547,6 +1687,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ],
   "onde": "button[aria-label]"
@@ -1589,6 +1733,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1619,6 +1767,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1633,17 +1785,6 @@
   ]
  },
  {
-  "texto": "Olá, Victor! Vim pelo site e quero saber da hospedagem na pousada. Datas: Número de pessoas:",
-  "tipos": [
-   "whatsapp"
-  ],
-  "paginas": [
-   "index.html",
-   "pousada.html"
-  ],
-  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
- },
- {
   "texto": "Olá, Victor! Vim pelo site e quero saber dos passeios. Data: Número de pessoas:",
   "tipos": [
    "whatsapp"
@@ -1651,6 +1792,10 @@
   "paginas": [
    "index.html",
    "como-chegar.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ],
   "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
@@ -1682,6 +1827,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1702,6 +1851,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1736,23 +1889,6 @@
   ]
  },
  {
-  "texto": "Pix, cartão ou dinheiro. A vaga só fica garantida com o sinal.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
-  ]
- },
- {
   "texto": "Pix, cartão, dinheiro",
   "tipos": [
    "json-ld"
@@ -1771,16 +1907,6 @@
   "onde": "dados para o Google (JSON-LD)"
  },
  {
-  "texto": "Posso levar criança?",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "cachoeira-do-jatoba.html"
-  ]
- },
- {
   "texto": "Pousada",
   "tipos": [
    "texto"
@@ -1797,6 +1923,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1827,6 +1957,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1847,6 +1981,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1859,16 +1997,6 @@
    "index.html",
    "canion-do-jatoba.html",
    "cachoeira-do-capivari.html"
-  ]
- },
- {
-  "texto": "Quarto com banheiro, ar-condicionado e Wi-Fi",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "pousada.html"
   ]
  },
  {
@@ -1888,6 +2016,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1980,6 +2112,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -1999,7 +2135,11 @@
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
    "como-chegar.html",
-   "pousada.html"
+   "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html"
   ]
  },
  {
@@ -2035,6 +2175,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ],
   "onde": "nav[aria-label]"
@@ -2056,6 +2200,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -2120,6 +2268,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -2190,24 +2342,11 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
-  ]
- },
- {
-  "texto": "Ver a pousada",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
   ]
  },
  {
@@ -2236,6 +2375,10 @@
    "index.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -2256,6 +2399,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -2278,40 +2425,6 @@
   "onde": "dados para o Google (JSON-LD)"
  },
  {
-  "texto": "Você segue com o seu carro até o começo de cada passeio.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
-  ]
- },
- {
-  "texto": "Vá no seu carro",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
-  ]
- },
- {
   "texto": "WhatsApp",
   "tipos": [
    "texto"
@@ -2328,6 +2441,10 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
   ]
  },
@@ -2359,24 +2476,11 @@
    "teresa-de-benguela.html",
    "como-chegar.html",
    "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
    "404.html"
-  ]
- },
- {
-  "texto": "ir",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
   ]
  },
  {
@@ -2412,23 +2516,6 @@
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
    "pousada.html"
-  ]
- },
- {
-  "texto": "reserva",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
   ]
  },
  {
@@ -2479,6 +2566,159 @@
   ],
   "paginas": [
    "404.html"
+  ]
+ },
+ {
+  "texto": "Como pago?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "De novembro a maio. Na seca, de junho a outubro, seguem o passeio de barco no Rio Guaporé e a Cachoeira do Capivari com a Trilha do Cipó.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "LANCHE",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "NA MOCHILA",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "Não. Na região da pousada não pega TIM, Vivo nem Claro. A pousada tem Wi-Fi, então o contato é pelo WhatsApp, por mensagem ou ligação. Antes de sair da cidade, salve o caminho no celular.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "O guia leva primeiros socorros?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "O que levar, primeiros socorros, criança, temporada, pagamento e sinal de celular: abra cada pergunta para ver a resposta.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "O que levar?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "PERGUNTAS FREQUENTES",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "Perguntas frequentes sobre os passeios em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "Pix, cartão ou dinheiro. A reserva é feita com 50% de sinal, e a vaga só fica garantida depois dele.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "Quando é a temporada?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "Sim, nos passeios leves: Cânion do Jatobá, Cascata dos Namorados, Cachoeira do Capivari e Rio Guaporé. No Rio Guaporé vai criança a partir de 5 anos, e até 10 anos paga meia (R$ 125). No Cânion, criança até 9 anos não paga nada, nem a entrada. No Cânion e na Cascata, o colete infantil é recomendado e você leva de casa; no Rio Guaporé tem colete para todos. A Cachoeira do Jatobá é só para adultos, e não há onde deixar as crianças durante as trilhas difíceis. Para a Cachoeira da Poaia, Funil e Samambaia, Teresa de Benguela e a Trilha do Cipó, pergunte ao Victor a idade mínima.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "Sim, o Victor leva kit de primeiros socorros, mas não pode dar medicamento. Avise antes se tiver alguma alergia e leve os seus remédios.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "Tem sinal de celular?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "ÁGUA E",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "Água, lanche e seus remédios. Nas trilhas moderadas e difíceis, vá de blusa de manga comprida, calça e sapato fechado. Em cada passeio tem a lista completa.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
   ]
  },
  {
@@ -3946,15 +4186,6 @@
   ]
  },
  {
-  "texto": "Conheça a pousada",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "como-chegar.html"
-  ]
- },
- {
   "texto": "De Cuiabá até Vila Bela são cerca de 520 km de carro. Confira a rota no Google Maps.",
   "tipos": [
    "texto"
@@ -4069,6 +4300,51 @@
   ],
   "paginas": [
    "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "PASSO A PASSO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-reservar.html"
+  ]
+ },
+ {
+  "texto": "RESERVA PELO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-reservar.html"
+  ]
+ },
+ {
+  "texto": "Você fala com o Victor no WhatsApp, escolhe o passeio e a data e garante a vaga com 50% de sinal.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-reservar.html"
+  ]
+ },
+ {
+  "texto": "WHATSAPP",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-reservar.html"
+  ]
+ },
+ {
+  "texto": "dos passeios com o guia Victor em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-reservar.html"
   ]
  },
  {
@@ -4264,15 +4540,6 @@
   ]
  },
  {
-  "texto": "A família dele recebe você na Pousada Cânion do Jatobá, com café da manhã e almoço caseiro.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "Adultos",
   "tipos": [
    "texto"
@@ -4280,34 +4547,6 @@
   "paginas": [
    "index.html"
   ]
- },
- {
-  "texto": "Almoço caseiro",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Arara-vermelha-grande",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Arara-vermelha-grande em desenho",
-  "tipos": [
-   "atributo"
-  ],
-  "paginas": [
-   "index.html"
-  ],
-  "onde": "img[alt]"
  },
  {
   "texto": "Atalhos",
@@ -4357,15 +4596,6 @@
   ]
  },
  {
-  "texto": "Como pago?",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "Crianças",
   "tipos": [
    "texto"
@@ -4402,35 +4632,7 @@
   ]
  },
  {
-  "texto": "De novembro a maio. Na seca, de junho a outubro, seguem o passeio de barco no Rio Guaporé e a Cachoeira do Capivari com a Trilha do Cipó.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Desenho do Victor, guia local em Vila Bela da Santíssima Trindade (MT)",
-  "tipos": [
-   "atributo"
-  ],
-  "paginas": [
-   "index.html"
-  ],
-  "onde": "img[alt]"
- },
- {
   "texto": "Difíceis",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Durma na roça e volte do passeio para um almoço de comida de casa.",
   "tipos": [
    "texto"
   ],
@@ -4466,15 +4668,6 @@
   ]
  },
  {
-  "texto": "Ficou na dúvida sobre qual passeio combina com você? Chama o Victor no WhatsApp.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "Filtrar passeios",
   "tipos": [
    "atributo"
@@ -4483,15 +4676,6 @@
    "index.html"
   ],
   "onde": "div[aria-label]"
- },
- {
-  "texto": "Fonte dos números: Silveira e d’Horta (2002), Papéis Avulsos de Zoologia. As aves dos cartões vivem na região de Vila Bela.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
  },
  {
   "texto": "Fáceis",
@@ -4551,25 +4735,6 @@
   "onde": "button[aria-label]"
  },
  {
-  "texto": "Maracanã-pequena",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Maracanã-pequena em desenho",
-  "tipos": [
-   "atributo"
-  ],
-  "paginas": [
-   "index.html"
-  ],
-  "onde": "img[alt]"
- },
- {
   "texto": "Marque os passeios, diga quantas pessoas vão e mande tudo para o Victor de uma vez.",
   "tipos": [
    "texto"
@@ -4627,24 +4792,6 @@
   ]
  },
  {
-  "texto": "Na roça, ao pé da Serra Ricardo Franco",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Natureza",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "Noites na pousada",
   "tipos": [
    "texto"
@@ -4663,80 +4810,7 @@
   ]
  },
  {
-  "texto": "Num único levantamento, pesquisadores registraram 312 espécies de aves na região de Vila Bela. Somando todos os estudos, o Vale do Guaporé já tem pelo menos 472 espécies registradas. Traga seu binóculo!",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Não. Na região da pousada não pega TIM, Vivo nem Claro. A pousada tem Wi-Fi, então o contato é pelo WhatsApp, por mensagem ou ligação. Antes de sair da cidade, salve o caminho no celular.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "O Victor é o guia local por trás do Cânion do Jatobá. Ele leva grupos fechados de até 12 pessoas pelas trilhas, pelas cachoeiras e pelo Rio Guaporé, em Vila Bela da Santíssima Trindade.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "O guia leva primeiros socorros?",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "O que levar?",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "PASSEIOS COM O GUIA",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Papagaio-campeiro",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Papagaio-campeiro em desenho",
-  "tipos": [
-   "atributo"
-  ],
-  "paginas": [
-   "index.html"
-  ],
-  "onde": "img[alt]"
- },
- {
-  "texto": "Para quem ama a natureza, Vila Bela é um espetáculo de cores. Aqui a Amazônia encontra o Cerrado, e quem mora na região garante: araras, papagaios e periquitos estão por toda parte.",
   "tipos": [
    "texto"
   ],
@@ -4754,62 +4828,7 @@
   ]
  },
  {
-  "texto": "Periquito-de-encontro-amarelo",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Periquito-de-encontro-amarelo em desenho",
-  "tipos": [
-   "atributo"
-  ],
-  "paginas": [
-   "index.html"
-  ],
-  "onde": "img[alt]"
- },
- {
-  "texto": "Pix, cartão ou dinheiro. A reserva é feita com 50% de sinal, e a vaga só fica garantida depois dele.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "Por adulto",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Pousada e",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Quando é a temporada?",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Quem é o",
   "tipos": [
    "texto"
   ],
@@ -4881,34 +4900,7 @@
   ]
  },
  {
-  "texto": "Sim, nos passeios leves: Cânion do Jatobá, Cascata dos Namorados, Cachoeira do Capivari e Rio Guaporé. No Rio Guaporé vai criança a partir de 5 anos, e até 10 anos paga meia (R$ 125). No Cânion, criança até 9 anos não paga nada, nem a entrada. No Cânion e na Cascata, o colete infantil é recomendado e você leva de casa; no Rio Guaporé tem colete para todos. A Cachoeira do Jatobá é só para adultos, e não há onde deixar as crianças durante as trilhas difíceis. Para a Cachoeira da Poaia, Funil e Samambaia, Teresa de Benguela e a Trilha do Cipó, pergunte ao Victor a idade mínima.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Sim, o Victor leva kit de primeiros socorros, mas não pode dar medicamento. Avise antes se tiver alguma alergia e leve os seus remédios.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "Também na seca",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Tem sinal de celular?",
   "tipos": [
    "texto"
   ],
@@ -4944,25 +4936,6 @@
   ]
  },
  {
-  "texto": "Tucanuçu",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Tucanuçu em desenho",
-  "tipos": [
-   "atributo"
-  ],
-  "paginas": [
-   "index.html"
-  ],
-  "onde": "img[alt]"
- },
- {
   "texto": "VICTOR",
   "tipos": [
    "texto"
@@ -4982,24 +4955,6 @@
  },
  {
   "texto": "Valores por pessoa, só o guiamento. Toque no passeio para ver o roteiro, o que levar e como reservar.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Victor",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "almoço caseiro",
   "tipos": [
    "texto"
   ],
@@ -5035,15 +4990,6 @@
   ]
  },
  {
-  "texto": "o quarto de casal, por noite",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "pessoas por grupo fechado",
   "tipos": [
    "texto"
@@ -5071,15 +5017,6 @@
   ]
  },
  {
-  "texto": "viva",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "· MT",
   "tipos": [
    "texto"
@@ -5089,12 +5026,188 @@
   ]
  },
  {
-  "texto": "Água, lanche e seus remédios. Nas trilhas moderadas e difíceis, vá de blusa de manga comprida, calça e sapato fechado. Em cada passeio tem a lista completa.",
+  "texto": "AVES DA REGIÃO",
   "tipos": [
    "texto"
   ],
   "paginas": [
-   "index.html"
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "Arara-vermelha-grande",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "Arara-vermelha-grande em desenho",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ],
+  "onde": "img[alt]"
+ },
+ {
+  "texto": "Araras, tucanos e papagaios em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "BINÓCULO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "Fonte dos números: Silveira e d’Horta (2002), Papéis Avulsos de Zoologia. As aves dos cartões vivem na região de Vila Bela.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "Maracanã-pequena",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "Maracanã-pequena em desenho",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ],
+  "onde": "img[alt]"
+ },
+ {
+  "texto": "Natureza",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "Num único levantamento, pesquisadores registraram 312 espécies de aves na região de Vila Bela. Somando todos os estudos, o Vale do Guaporé já tem pelo menos 472 espécies registradas. Traga seu binóculo!",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "Papagaio-campeiro",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "Papagaio-campeiro em desenho",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ],
+  "onde": "img[alt]"
+ },
+ {
+  "texto": "Para quem ama a natureza, Vila Bela é um espetáculo de cores. Aqui a Amazônia encontra o Cerrado, e quem mora na região garante: araras, papagaios e periquitos estão por toda parte.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "Periquito-de-encontro-amarelo",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "Periquito-de-encontro-amarelo em desenho",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ],
+  "onde": "img[alt]"
+ },
+ {
+  "texto": "TRAGA O",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "Tucanuçu",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "Tucanuçu em desenho",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ],
+  "onde": "img[alt]"
+ },
+ {
+  "texto": "VILA BELA – MT",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
+  ]
+ },
+ {
+  "texto": "viva",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html"
   ]
  },
  {
@@ -5134,6 +5247,15 @@
   ]
  },
  {
+  "texto": "Arroz, feijão, macarrão e salada de maionese",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
   "texto": "CAFÉ DA MANHÃ",
   "tipos": [
    "texto"
@@ -5161,7 +5283,52 @@
   ]
  },
  {
+  "texto": "Café da manhã incluso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "Consultar datas",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "Criança até 12 anos não paga",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "Duas carnes, geralmente frango e carne de gado",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
   "texto": "Durante as trilhas difíceis não tem ninguém para ficar com as crianças na pousada; por isso, famílias com criança fazem os passeios leves.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "Encomende junto com a reserva do passeio",
   "tipos": [
    "texto"
   ],
@@ -5177,6 +5344,16 @@
   "paginas": [
    "pousada.html"
   ]
+ },
+ {
+  "texto": "Olá, Victor! Vim pelo site e quero saber da hospedagem na pousada. Datas: Número de pessoas:",
+  "tipos": [
+   "whatsapp"
+  ],
+  "paginas": [
+   "pousada.html"
+  ],
+  "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
  },
  {
   "texto": "POUSADA DA FAMÍLIA DO VICTOR",
@@ -5199,6 +5376,15 @@
  },
  {
   "texto": "Quanto custa a diária na Pousada Cânion do Jatobá?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "pousada.html"
+  ]
+ },
+ {
+  "texto": "Quarto com banheiro, ar-condicionado e Wi-Fi",
   "tipos": [
    "texto"
   ],
@@ -5249,6 +5435,97 @@
   ],
   "paginas": [
    "pousada.html"
+  ]
+ },
+ {
+  "texto": "A família dele recebe você na Pousada Cânion do Jatobá, com café da manhã e almoço caseiro.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "quem-e-o-victor.html"
+  ]
+ },
+ {
+  "texto": "Desenho do Victor, guia local em Vila Bela da Santíssima Trindade (MT)",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "quem-e-o-victor.html"
+  ],
+  "onde": "img[alt]"
+ },
+ {
+  "texto": "Ficou na dúvida sobre qual passeio combina com você? Chama o Victor no WhatsApp.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "quem-e-o-victor.html"
+  ]
+ },
+ {
+  "texto": "GRUPOS DE",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "quem-e-o-victor.html"
+  ]
+ },
+ {
+  "texto": "GUIA LOCAL",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "quem-e-o-victor.html"
+  ]
+ },
+ {
+  "texto": "Guia local em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "quem-e-o-victor.html"
+  ]
+ },
+ {
+  "texto": "O GUIA DOS PASSEIOS",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "quem-e-o-victor.html"
+  ]
+ },
+ {
+  "texto": "O Victor é o guia local por trás do Cânion do Jatobá. Ele leva grupos fechados de até 12 pessoas pelas trilhas, pelas cachoeiras e pelo Rio Guaporé, em Vila Bela da Santíssima Trindade.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "quem-e-o-victor.html"
+  ]
+ },
+ {
+  "texto": "Quem é o",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "quem-e-o-victor.html"
+  ]
+ },
+ {
+  "texto": "Victor",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "quem-e-o-victor.html"
   ]
  },
  {

@@ -171,6 +171,79 @@
     "nome": "Pousada Cânion do Jatobá",
     "alt": "Ilustración de la Pousada Cânion do Jatobá en Vila Bela, Brasil: R$ 250 habitación doble, con desayuno"
    }
+  },
+  "quem-e-o-victor.html": {
+   "en": {
+    "titulo": "Meet Victor, a local guide in Vila Bela, Brazil",
+    "descricao": "Meet Victor, a local guide in Vila Bela, Brazil. He leads private groups of up to 12 people on hikes, to waterfalls and out on the Guaporé River.",
+    "preco": "Private groups of up to 12 people",
+    "chapeu": "LOCAL GUIDE · VILA BELA, BRAZIL",
+    "nome": "Meet Victor",
+    "alt": "Illustration of Jatobá Canyon: Victor, a local guide in Vila Bela, Brazil, leads private groups of up to 12 people"
+   },
+   "es": {
+    "titulo": "Conoce a Victor, guía local en Vila Bela, Brasil",
+    "descricao": "Conoce a Victor, guía local en Vila Bela da Santíssima Trindade, Brasil. Lleva grupos privados de hasta 12 personas a senderos, cascadas y al río Guaporé.",
+    "preco": "Grupos privados de hasta 12 personas",
+    "chapeu": "GUÍA LOCAL · VILA BELA, BRASIL",
+    "nome": "Conoce a Victor",
+    "alt": "Ilustración del Cânion do Jatobá: Victor, guía local en Vila Bela, Brasil, lleva grupos privados de hasta 12 personas"
+   }
+  },
+  "natureza-viva.html": {
+   "en": {
+    "titulo": "Birds of Vila Bela, Brazil: macaws, toucans and parrots",
+    "descricao": "In Vila Bela, Brazil, the Amazon meets the Cerrado. See five birds of the region, such as the Red-and-green Macaw and the Toco Toucan.",
+    "preco": "Macaws, toucans and parrots",
+    "chapeu": "BIRDS OF THE REGION · VILA BELA, BRAZIL",
+    "nome": "Nature comes alive",
+    "alt": "Illustration of Jatobá Canyon in Vila Bela, Brazil, a region of macaws, toucans and parrots"
+   },
+   "es": {
+    "titulo": "Aves de Vila Bela, Brasil: guacamayos, tucanes y loros",
+    "descricao": "En Vila Bela, Brasil, la Amazonía se encuentra con el Cerrado. Mira cinco aves de la región, como el guacamayo aliverde y el tucán toco.",
+    "preco": "Guacamayos, tucanes y loros",
+    "chapeu": "AVES DE LA REGIÓN · VILA BELA, BRASIL",
+    "nome": "Naturaleza viva",
+    "alt": "Ilustración del Cânion do Jatobá, en Vila Bela, Brasil, región de guacamayos, tucanes y loros"
+   }
+  },
+  "como-reservar.html": {
+   "en": {
+    "titulo": "How to book a tour in Vila Bela, Brazil | Cânion do Jatobá",
+    "descricao": "Book on WhatsApp with Victor, a local guide in Vila Bela, Brazil: choose a tour and date, and a 50% deposit secures your spot. Private groups of up to 12.",
+    "preco": "A 50% deposit secures your spot",
+    "chapeu": "BOOK ON WHATSAPP",
+    "nome": "How to book",
+    "alt": "Illustration: how to book a guided tour with Victor in Vila Bela, Brazil"
+   },
+   "es": {
+    "titulo": "Cómo reservar paseos en Vila Bela, Brasil | Cânion do Jatobá",
+    "descricao": "Reserva por WhatsApp con el guía Victor, en Vila Bela, Brasil: elige el paseo y la fecha y asegura tu lugar con un anticipo del 50%. Grupos de hasta 12.",
+    "preco": "Un anticipo del 50% asegura tu lugar",
+    "chapeu": "RESERVA POR WHATSAPP",
+    "nome": "Cómo funciona la reserva",
+    "h1": "Cómo <span class=\"hl\">reservar</span>",
+    "alt": "Ilustración: cómo funciona la reserva de los paseos con el guía Victor, en Vila Bela, Brasil"
+   }
+  },
+  "antes-de-ir.html": {
+   "en": {
+    "titulo": "Before you go: what to bring and FAQ | Cânion do Jatobá",
+    "descricao": "What to bring, children, the season, payment and cell service: answers to common questions before your tour in Vila Bela, Brazil.",
+    "preco": "What to bring, children, payment and more",
+    "chapeu": "FREQUENTLY ASKED QUESTIONS",
+    "nome": "Before you go",
+    "alt": "Illustration: frequently asked questions about guided tours with Victor in Vila Bela, Brazil"
+   },
+   "es": {
+    "titulo": "Antes de ir: qué llevar y dudas comunes | Cânion do Jatobá",
+    "descricao": "Qué llevar, si pueden ir niños, cuándo es la temporada, cómo pagar y si hay señal de celular: resuelve tus dudas antes del paseo en Vila Bela, Brasil.",
+    "preco": "Qué llevar, niños, pago y más",
+    "chapeu": "PREGUNTAS FRECUENTES",
+    "nome": "Antes de ir",
+    "alt": "Ilustración: preguntas frecuentes sobre los paseos con el guía Victor, en Vila Bela, Brasil"
+   }
   }
  }
 }
