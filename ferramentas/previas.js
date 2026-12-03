@@ -83,7 +83,7 @@ function paginaDaPrevia(p, partes) {
 html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:${p.fundo || '#a9dfe6'}}
 *,*::before,*::after{animation:none!important;transition:none!important}
 .hero{position:absolute;inset:0;height:630px!important;min-height:0!important${p.fundo ? ';background:' + p.fundo : ''}}
-.hero .cena{transform:${p.cena || 'scale(1.03)'}}
+.hero .cena{top:0!important;overflow:hidden!important;transform-origin:50% 75%!important;transform:${p.cena || 'scale(1.03)'}}.hero .cena .arara{translate:none!important}
 .hero .ondas{height:70px}
 .hero .adesivo{top:auto!important;bottom:118px;right:42px!important;scale:1.08;transform:rotate(7deg);opacity:1}
 .cartao{position:absolute;z-index:5;left:50%;top:22px;transform:translateX(-50%);width:max-content;max-width:1080px;box-sizing:border-box;
