@@ -44,7 +44,7 @@ const PAGINAS = [
     descricao: 'Fim de tarde de barco no Rio Guaporé, com pôr do sol e chance de ver boto, araras e macacos. R$ 250 com barco; de 5 a 10 anos paga meia. Reserve já.', nome: 'Rio Guaporé' },
   { arquivo: 'cachoeira-do-capivari.html', preco: 'R$ 150 por pessoa + R$ 20 de entrada', extra: 'Com a Trilha do Cipó: R$ 250 + R$ 20 de entrada', cena: 'translateY(60px) scale(1.03)',
     titulo: 'Cachoeira do Capivari em Vila Bela-MT | Guia Victor',
-    descricao: 'De novembro a maio, o carro para de frente para a cachoeira: vai criança e idoso. R$ 150 + R$ 20. Na seca, só com a Trilha do Cipó: R$ 250 + R$ 20.', nome: 'Cachoeira do Capivari' },
+    descricao: 'De novembro ao começo de junho, o carro para de frente para a cachoeira: vai criança e idoso. R$ 150 + R$ 20. Na seca, só com a Trilha do Cipó: R$ 250 + R$ 20.', nome: 'Cachoeira do Capivari' },
   { arquivo: 'cachoeira-da-poaia.html', preco: 'R$ 200 por pessoa · sem taxa de entrada',
     titulo: 'Cachoeira da Poaia, Vila Bela-MT: difícil | Guia Victor',
     descricao: 'A 2ª trilha mais difícil de Vila Bela: 10 km com piscinas naturais, quedas d\'água e o mirante da Cascata dos Namorados. R$ 200, sem taxa. Reserve já.', nome: 'Cachoeira da Poaia' },

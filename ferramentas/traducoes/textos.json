@@ -261,20 +261,6 @@
   ]
  },
  {
-  "texto": "DE NOVEMBRO A MAIO",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
-  ]
- },
- {
   "texto": "Dá para fazer mais de um passeio na mesma viagem. Estes combinam bem:",
   "tipos": [
    "texto"
@@ -432,6 +418,20 @@
    "cascata-dos-namorados.html",
    "rio-guapore.html",
    "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "NOVEMBRO AO COMEÇO DE JUNHO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html"
@@ -2567,7 +2567,7 @@
   ]
  },
  {
-  "texto": "De novembro a maio. Na seca, de junho a outubro, seguem o passeio de barco no Rio Guaporé e a Cachoeira do Capivari com a Trilha do Cipó.",
+  "texto": "De novembro ao começo de junho. Depois, na seca, até outubro, seguem o passeio de barco no Rio Guaporé e a Cachoeira do Capivari com a Trilha do Cipó.",
   "tipos": [
    "texto"
   ],
@@ -2994,7 +2994,7 @@
   ]
  },
  {
-  "texto": "De novembro a maio, a Trilha do Cipó é opcional.",
+  "texto": "De novembro ao começo de junho, a Trilha do Cipó é opcional.",
   "tipos": [
    "texto"
   ],
@@ -3003,7 +3003,7 @@
   ]
  },
  {
-  "texto": "De novembro a maio, não: o carro estaciona de frente para a cachoeira, então vai criança e idoso. Só tem caminhada se você escolher a Trilha do Cipó, que são 800 m só de subida.",
+  "texto": "De novembro ao começo de junho, não: o carro estaciona de frente para a cachoeira, então vai criança e idoso. Só tem caminhada se você escolher a Trilha do Cipó, que são 800 m só de subida.",
   "tipos": [
    "texto"
   ],
@@ -3012,7 +3012,7 @@
   ]
  },
  {
-  "texto": "Fica a 38 km da cidade, e o carro estaciona de frente para a cachoeira. De novembro a maio é um passeio fácil, que vai bem com criança e idoso; quem quiser mais aventura sobe a Trilha do Cipó. De junho a outubro, o passeio sai só com a Trilha do Cipó.",
+  "texto": "Fica a 38 km da cidade, e o carro estaciona de frente para a cachoeira. De novembro ao começo de junho é um passeio fácil, que vai bem com criança e idoso; quem quiser mais aventura sobe a Trilha do Cipó. Depois, na seca, até outubro, o passeio sai só com a Trilha do Cipó.",
   "tipos": [
    "texto"
   ],
@@ -3021,7 +3021,7 @@
   ]
  },
  {
-  "texto": "Funciona. De junho a outubro o passeio sai só com a Trilha do Cipó: R$ 250 por pessoa mais R$ 20 de entrada.",
+  "texto": "Funciona. Na seca, até outubro, o passeio sai só com a Trilha do Cipó: R$ 250 por pessoa mais R$ 20 de entrada.",
   "tipos": [
    "texto"
   ],
@@ -3039,7 +3039,7 @@
   ]
  },
  {
-  "texto": "Na seca, de junho a outubro, o passeio sai só com a Trilha do Cipó (R$ 250 + R$ 20 de entrada).",
+  "texto": "Na seca, até outubro, o passeio sai só com a Trilha do Cipó (R$ 250 + R$ 20 de entrada).",
   "tipos": [
    "texto"
   ],
@@ -3620,7 +3620,7 @@
   ]
  },
  {
-  "texto": "Com guia. Reserve com o Victor, guia local, pelo WhatsApp, combine a data e o ponto de encontro e vá no seu carro (carro baixo consegue chegar). A temporada vai de novembro a maio. Sem guia não dá para entrar. A Prefeitura de Vila Bela informa: “É obrigatório um condutor local ou guia para acessar o atrativo natural.”",
+  "texto": "Com guia. Reserve com o Victor, guia local, pelo WhatsApp, combine a data e o ponto de encontro e vá no seu carro (carro baixo consegue chegar). A temporada vai de novembro ao começo de junho. Sem guia não dá para entrar. A Prefeitura de Vila Bela informa: “É obrigatório um condutor local ou guia para acessar o atrativo natural.”",
   "tipos": [
    "texto"
   ],
@@ -3702,7 +3702,7 @@
   ]
  },
  {
-  "texto": "Fica em Vila Bela da Santíssima Trindade, no oeste de Mato Grosso, perto da fronteira com a Bolívia, dentro do Parque Estadual Serra Ricardo Franco. O começo da trilha fica a cerca de 17 km da cidade: você vai no seu carro até o ponto de encontro que o Victor combina pelo WhatsApp. A trilha até o cânion tem 2,5 km e é plana.",
+  "texto": "Fica em Vila Bela da Santíssima Trindade, no oeste de Mato Grosso, perto da fronteira com a Bolívia, dentro do Parque Estadual Serra Ricardo Franco. O começo da trilha fica a cerca de 17 km da cidade, por estrada de terra: você vai no seu carro até o ponto de encontro que o Victor combina pelo WhatsApp. A trilha até o cânion tem 2,5 km e é plana.",
   "tipos": [
    "texto"
   ],
@@ -3729,7 +3729,7 @@
   ]
  },
  {
-  "texto": "Não. O passeio acontece de novembro a maio. De junho a outubro, na seca, ele não sai. A Prefeitura de Vila Bela informa que “no fim do período de seca o cânion fica totalmente seco”. No começo e no fim da temporada, pergunte ao Victor como está a água.",
+  "texto": "Não. O passeio acontece de novembro ao começo de junho. Daí até outubro, na seca, ele não sai. A Prefeitura de Vila Bela informa que “no fim do período de seca o cânion fica totalmente seco”. No começo e no fim da temporada, pergunte ao Victor como está a água.",
   "tipos": [
    "texto"
   ],
@@ -4790,7 +4790,7 @@
   ]
  },
  {
-  "texto": "Nov a mai",
+  "texto": "Nov a jun",
   "tipos": [
    "texto"
   ],
@@ -4961,6 +4961,15 @@
   ]
  },
  {
+  "texto": "cachoeiras até início de junho",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
   "texto": "chegar",
   "tipos": [
    "texto"
@@ -4989,15 +4998,6 @@
  },
  {
   "texto": "roteiro",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "temporada das cachoeiras",
   "tipos": [
    "texto"
   ],
@@ -5644,7 +5644,7 @@
   ]
  },
  {
-  "texto": "Funciona. De junho a outubro continuam dois passeios: este e a Cachoeira do Capivari com a Trilha do Cipó.",
+  "texto": "Funciona. Na seca, até outubro, continuam dois passeios: este e a Cachoeira do Capivari com a Trilha do Cipó.",
   "tipos": [
    "texto"
   ],
