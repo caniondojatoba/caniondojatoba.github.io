@@ -32,7 +32,7 @@ const PAGINAS = [
     alt: 'Ilustração do Cânion do Jatobá com o guia Victor: trilhas, cachoeiras e Rio Guaporé em Vila Bela-MT' },
   { arquivo: 'canion-do-jatoba.html', preco: 'R$ 150 por pessoa + R$ 20 de entrada', cena: 'translateY(92px) scale(1.03)',
     titulo: 'Cânion do Jatobá, Vila Bela-MT: trilha leve | Guia Victor',
-    descricao: 'Trilha leve no Cânion do Jatobá: 5 km ida e volta, com banho no cânion e paradas no Poço Azul e no Poço das Noivas. Vai criança. R$ 150 + R$ 20 de entrada.', nome: 'Cânion do Jatobá' },
+    descricao: 'Trilha leve no Cânion do Jatobá: 5 km ida e volta, banho em água cristalina e azul-turquesa na temporada. Vai criança. R$ 150 + R$ 20 de entrada.', nome: 'Cânion do Jatobá' },
   { arquivo: 'cachoeira-do-jatoba.html', preco: 'R$ 250 por pessoa + R$ 20 de entrada',
     titulo: 'Cachoeira do Jatobá: trilha mais difícil de Vila Bela-MT',
     descricao: 'A trilha mais difícil de Vila Bela: 12 km, subida com corda, Cachoeira dos Macacos e banho no alto da cachoeira. Só adultos. R$ 250 + R$ 20. Reserve já.', nome: 'Cachoeira do Jatobá' },
@@ -79,7 +79,7 @@ const PAGINAS = [
     alt: "Ilustração: como funciona a reserva dos passeios com o guia Victor, em Vila Bela-MT" },
   { arquivo: "antes-de-ir.html", preco: "O que levar, criança, pagamento e mais", chapeu: "PERGUNTAS FREQUENTES", cena: "translateY(46px) scale(1.05)", fundo: "#bfe8ea", seloMinX: 950,
     titulo: "Antes de ir: o que levar e dúvidas comuns | Cânion do Jatobá",
-    descricao: "O que levar, se criança pode ir, quando é a temporada, como pagar e se tem sinal de celular: tire as dúvidas antes do seu passeio em Vila Bela-MT.", nome: "Antes de ir",
+    descricao: "O que levar, se criança pode ir, quando é a temporada, como pagar, se pega celular e em que idioma é o passeio: tire as dúvidas antes de ir a Vila Bela-MT.", nome: "Antes de ir",
     alt: "Ilustração: perguntas frequentes sobre os passeios com o guia Victor, em Vila Bela-MT" },
 ];
 

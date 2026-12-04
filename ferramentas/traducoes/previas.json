@@ -25,13 +25,13 @@
   "canion-do-jatoba.html": {
    "en": {
     "titulo": "Jatobá Canyon (Cânion do Jatobá) hike, Vila Bela, Brazil",
-    "descricao": "Easy 5 km round-trip trail to Jatobá Canyon in Vila Bela, Mato Grosso, Brazil, with a swim inside the canyon. Kid-friendly. R$ 150 + R$ 20 entry fee. Book now.",
+    "descricao": "Easy 5 km round-trip hike to Jatobá Canyon in Mato Grosso, Brazil: swim in crystal-clear turquoise water, Nov to early June. Kid-friendly. R$ 150 + R$ 20 entry.",
     "preco": "R$ 150 per person + R$ 20 entry fee",
     "nome": "Jatobá Canyon"
    },
    "es": {
     "titulo": "Cânion do Jatobá: caminata fácil al cañón, Vila Bela, Brasil",
-    "descricao": "Sendero fácil de 5 km (ida y vuelta): baño en el cañón del Jatobá y regreso por el Poço Azul y el Poço das Noivas. Apto para niños. R$ 150 + R$ 20 de entrada.",
+    "descricao": "Sendero fácil de 5 km ida y vuelta al Cânion do Jatobá: agua cristalina y azul turquesa de nov. a inicios de junio. Apto para niños. R$ 150 + R$ 20 de entrada.",
     "preco": "R$ 150 por persona + R$ 20 de entrada",
     "nome": "Cânion do Jatobá"
    }
@@ -230,7 +230,7 @@
   "antes-de-ir.html": {
    "en": {
     "titulo": "Before you go: what to bring and FAQ | Cânion do Jatobá",
-    "descricao": "What to bring, children, the season, payment and cell service: answers to common questions before your tour in Vila Bela, Brazil.",
+    "descricao": "What to bring, children, the season, payment, cell service and language: answers to common questions before your tour in Vila Bela, Brazil.",
     "preco": "What to bring, children, payment and more",
     "chapeu": "FREQUENTLY ASKED QUESTIONS",
     "nome": "Before you go",
@@ -238,7 +238,7 @@
    },
    "es": {
     "titulo": "Antes de ir: qué llevar y dudas comunes | Cânion do Jatobá",
-    "descricao": "Qué llevar, si pueden ir niños, cuándo es la temporada, cómo pagar y si hay señal de celular: resuelve tus dudas antes del paseo en Vila Bela, Brasil.",
+    "descricao": "Qué llevar, si pueden ir niños, cuándo es la temporada, cómo pagar, si hay señal y en qué idioma es el paseo: aclara tus dudas antes de ir a Vila Bela, Brasil.",
     "preco": "Qué llevar, niños, pago y más",
     "chapeu": "PREGUNTAS FRECUENTES",
     "nome": "Antes de ir",

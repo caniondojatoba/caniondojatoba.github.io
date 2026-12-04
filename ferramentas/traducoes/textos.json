@@ -2576,6 +2576,24 @@
   ]
  },
  {
+  "texto": "Em português, com o Victor. Quem vem de fora do Brasil costuma trazer tradutor. Se você vier sem tradutor, avise ao reservar: uma pessoa da nossa equipe fala inglês e, se combinado antes, pode ajudar na tradução.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
+  "texto": "Em que idioma são os passeios?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "antes-de-ir.html"
+  ]
+ },
+ {
   "texto": "LANCHE",
   "tipos": [
    "texto"
@@ -2612,7 +2630,7 @@
   ]
  },
  {
-  "texto": "O que levar, primeiros socorros, criança, temporada, pagamento e sinal de celular: abra cada pergunta para ver a resposta.",
+  "texto": "O que levar, primeiros socorros, criança, temporada, pagamento, sinal de celular e idioma: abra cada pergunta para ver a resposta.",
   "tipos": [
    "texto"
   ],
@@ -3711,7 +3729,16 @@
   ]
  },
  {
-  "texto": "Fica em Vila Bela da Santíssima Trindade, no oeste de Mato Grosso, perto da fronteira com a Bolívia, dentro do Parque Estadual Serra Ricardo Franco. O começo da trilha fica a cerca de 17 km da cidade, por estrada de terra: você vai no seu carro até o ponto de encontro que o Victor combina pelo WhatsApp. A trilha até o cânion tem 2,5 km e é plana.",
+  "texto": "Em português, com o Victor. Quem vem de outro país costuma trazer tradutor. Se você vier sem tradutor, avise ao reservar: uma pessoa da nossa equipe fala inglês e, se combinado antes, pode ajudar na tradução. Se você viaja com agência, ela pode fechar o passeio direto com o Victor. Os valores são em reais (R$).",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Fica em Vila Bela da Santíssima Trindade, no oeste de Mato Grosso, perto da fronteira com a Bolívia, dentro do Parque Estadual Serra Ricardo Franco. De Cuiabá, capital do estado, até Vila Bela são cerca de 520 km de carro. O começo da trilha fica a cerca de 17 km da cidade, por estrada de terra: você vai no seu carro até o ponto de encontro que o Victor combina pelo WhatsApp. A trilha até o cânion tem 2,5 km e é plana.",
   "tipos": [
    "texto"
   ],
@@ -3866,7 +3893,7 @@
   ]
  },
  {
-  "texto": "Trilha plana de 2,5 km até o Cânion do Jatobá, banho lá dentro e a volta passando pelo Poço Azul e pelo Poço das Noivas. Vai com criança.",
+  "texto": "Trilha plana de 2,5 km até o Cânion do Jatobá, banho lá dentro e a volta passando pelo Poço Azul e pelo Poço das Noivas. Na temporada, a água fica cristalina e azul-turquesa. Vai com criança.",
   "tipos": [
    "texto"
   ],
@@ -3885,6 +3912,15 @@
  },
  {
   "texto": "Veja como chegar",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Vem de fora do Brasil? Em que idioma é o passeio?",
   "tipos": [
    "texto"
   ],
