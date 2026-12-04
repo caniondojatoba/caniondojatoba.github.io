@@ -90,6 +90,12 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/antes-de-ir.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/antes-de-ir.html"/>
   </url>
+  <url><loc>https://caniondojatoba.com.br/serra-ricardo-franco.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/serra-ricardo-franco.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/serra-ricardo-franco.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/serra-ricardo-franco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/serra-ricardo-franco.html"/>
+  </url>
   <url><loc>https://caniondojatoba.com.br/en/</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/"/>
@@ -180,6 +186,12 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/antes-de-ir.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/antes-de-ir.html"/>
   </url>
+  <url><loc>https://caniondojatoba.com.br/en/serra-ricardo-franco.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/serra-ricardo-franco.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/serra-ricardo-franco.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/serra-ricardo-franco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/serra-ricardo-franco.html"/>
+  </url>
   <url><loc>https://caniondojatoba.com.br/es/</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/"/>
@@ -269,5 +281,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/antes-de-ir.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/antes-de-ir.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/antes-de-ir.html"/>
+  </url>
+  <url><loc>https://caniondojatoba.com.br/es/serra-ricardo-franco.html</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://caniondojatoba.com.br/serra-ricardo-franco.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://caniondojatoba.com.br/en/serra-ricardo-franco.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://caniondojatoba.com.br/es/serra-ricardo-franco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://caniondojatoba.com.br/serra-ricardo-franco.html"/>
   </url>
 </urlset>

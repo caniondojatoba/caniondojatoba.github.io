@@ -36,7 +36,8 @@ PASTA = os.path.join(RAIZ, 'ferramentas', 'traducoes')
 PAGINAS = ['index.html', 'canion-do-jatoba.html', 'cachoeira-do-jatoba.html', 'cascata-dos-namorados.html',
            'rio-guapore.html', 'cachoeira-do-capivari.html', 'cachoeira-da-poaia.html', 'funil-e-samambaia.html',
            'teresa-de-benguela.html', 'como-chegar.html', 'pousada.html',
-           'quem-e-o-victor.html', 'natureza-viva.html', 'como-reservar.html', 'antes-de-ir.html']
+           'quem-e-o-victor.html', 'natureza-viva.html', 'como-reservar.html', 'antes-de-ir.html',
+           'serra-ricardo-franco.html']
 IDIOMAS = {'en': 'en', 'es': 'es'}
 SITE = 'https://caniondojatoba.com.br'
 ATRIBUTOS = ('alt', 'title', 'aria-label', 'placeholder', 'data-texto', 'data-nome')

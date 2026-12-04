@@ -26,9 +26,9 @@ const ROSTO = 'data:image/svg+xml;base64,' + fs.readFileSync(path.join(RAIZ, 'il
 const embute = html => html.replace(/src="\/ilustracoes\/([a-z0-9-]+\.svg)"/g, (m, a) => 'src="data:image/svg+xml;base64,' + fs.readFileSync(path.join(RAIZ, 'ilustracoes', a)).toString('base64') + '"');
 
 const PAGINAS = [
-  { arquivo: 'index.html', cena: 'translateY(92px) scale(1.03)', chapeu: 'PASSEIOS COM GUIA · VILA BELA-MT',
-    titulo: 'Cânion do Jatobá | Passeios com o Guia Victor em Vila Bela-MT',
-    descricao: 'Cachoeiras, trilhas e o Rio Guaporé com o guia Victor em Vila Bela da Santíssima Trindade (MT). 8 passeios a partir de R$ 120. Reserve no WhatsApp.',
+  { arquivo: 'index.html', cena: 'translateY(92px) scale(1.03)', chapeu: 'SERRA RICARDO FRANCO · VILA BELA-MT',
+    titulo: 'Cânion do Jatobá | Guia Victor na Serra Ricardo Franco, Vila Bela-MT',
+    descricao: 'Cânion do Jatobá, cachoeiras e trilhas na Serra Ricardo Franco e barco no Rio Guaporé com o guia Victor, em Vila Bela-MT. 8 passeios a partir de R$ 120.',
     alt: 'Ilustração do Cânion do Jatobá com o guia Victor: trilhas, cachoeiras e Rio Guaporé em Vila Bela-MT' },
   { arquivo: 'canion-do-jatoba.html', preco: 'R$ 150 por pessoa + R$ 20 de entrada', cena: 'translateY(92px) scale(1.03)',
     titulo: 'Cânion do Jatobá, Vila Bela-MT: trilha leve | Guia Victor',
@@ -61,7 +61,7 @@ const PAGINAS = [
     alt: 'Mapa ilustrado: a Pousada Cânion do Jatobá fica no km 17 da MT-199, em Vila Bela da Santíssima Trindade (MT)' },
   { arquivo: 'pousada.html', preco: 'R$ 250 o quarto de casal, com café da manhã', chapeu: 'HOSPEDAGEM · VILA BELA-MT', cenaDe: 'como-chegar.html', cena: 'translateY(46px) scale(1.05)', fundo: '#bfe8ea', seloMinX: 950,
     titulo: 'Pousada Cânion do Jatobá em Vila Bela-MT, com café da manhã',
-    descricao: 'Quarto de casal com café da manhã por R$ 250, na zona rural de Vila Bela-MT. Banheiro, ar e Wi-Fi; criança até 12 anos não paga. Reserve pelo WhatsApp.', nome: 'Pousada Cânion do Jatobá',
+    descricao: 'Pousada ao pé da Serra Ricardo Franco, em Vila Bela-MT: quarto de casal com café da manhã por R$ 250. Banheiro, ar e Wi-Fi; criança até 12 anos não paga.', nome: 'Pousada Cânion do Jatobá',
     alt: 'Ilustração da Pousada Cânion do Jatobá, em Vila Bela-MT: R$ 250 o quarto de casal, com café da manhã' },
 
   // páginas de informação (abertas pelo menu lateral): sem preço; "h1" troca o título só na imagem, quando o da página é comprido
@@ -81,6 +81,10 @@ const PAGINAS = [
     titulo: "Antes de ir: o que levar e dúvidas comuns | Cânion do Jatobá",
     descricao: "O que levar, se criança pode ir, quando é a temporada, como pagar, se pega celular e em que idioma é o passeio: tire as dúvidas antes de ir a Vila Bela-MT.", nome: "Antes de ir",
     alt: "Ilustração: perguntas frequentes sobre os passeios com o guia Victor, em Vila Bela-MT" },
+  { arquivo: "serra-ricardo-franco.html", preco: "Cânion, cachoeiras e trilhas com guia local", chapeu: "ONDE FICAM OS PASSEIOS · VILA BELA-MT", cena: "translateY(40px) scale(1.03)",
+    titulo: "Serra Ricardo Franco: cachoeiras e cânion em Vila Bela-MT",
+    descricao: "Conheça a Serra Ricardo Franco, em Vila Bela-MT: Cânion do Jatobá, cachoeiras e trilhas com o guia local Victor. Veja os passeios, quando ir e como chegar.", nome: "Serra Ricardo Franco",
+    alt: "Ilustração da Serra Ricardo Franco, em Vila Bela-MT: paredão de pedra com cachoeiras, mata e uma trilha" },
 ];
 
 const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');

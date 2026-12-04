@@ -87,6 +87,16 @@
   ]
  },
  {
+  "texto": ", plataforma oficial de promoção turística do Governo de Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
   "texto": "ATÉ 12",
   "tipos": [
    "texto"
@@ -99,7 +109,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
-   "quem-e-o-victor.html"
+   "quem-e-o-victor.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -185,6 +196,16 @@
   ]
  },
  {
+  "texto": "Com chuva forte ou risco de tromba d'água, o passeio não acontece e é remarcado.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
   "texto": "Com chuva forte ou risco de tromba d'água, o passeio não acontece. A gente remarca para outra data, conforme a agenda do Victor.",
   "tipos": [
    "texto"
@@ -242,6 +263,16 @@
   "paginas": [
    "canion-do-jatoba.html",
    "como-chegar.html"
+  ]
+ },
+ {
+  "texto": "Descubra Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -409,6 +440,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -486,6 +518,16 @@
   ]
  },
  {
+  "texto": "O que dizem as fontes",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
   "texto": "O que levar",
   "tipos": [
    "texto"
@@ -557,7 +599,8 @@
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
    "como-chegar.html",
-   "pousada.html"
+   "pousada.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -575,6 +618,26 @@
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
    "como-reservar.html"
+  ]
+ },
+ {
+  "texto": "Prefeitura de Vila Bela",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Páginas oficiais consultadas em 3 de dezembro de 2026.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -691,6 +754,16 @@
   ]
  },
  {
+  "texto": "Veja como chegar",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
   "texto": "Ver a pousada",
   "tipos": [
    "texto"
@@ -783,7 +856,8 @@
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
    "como-chegar.html",
-   "pousada.html"
+   "pousada.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -818,6 +892,16 @@
   ]
  },
  {
+  "texto": "oficiais",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
   "texto": "por grupo",
   "tipos": [
    "texto"
@@ -829,7 +913,8 @@
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -890,6 +975,18 @@
   ]
  },
  {
+  "texto": "Na Serra Ricardo Franco, em Vila Bela da Santíssima Trindade, no oeste de Mato Grosso. Você vai no seu carro até o ponto de encontro que o Victor combina pelo WhatsApp.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
   "texto": "Sem taxa de entrada.",
   "tipos": [
    "texto"
@@ -928,7 +1025,8 @@
   ],
   "paginas": [
    "como-chegar.html",
-   "quem-e-o-victor.html"
+   "quem-e-o-victor.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -973,7 +1071,8 @@
    "rio-guapore.html",
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -986,7 +1085,8 @@
    "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
    "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html"
+   "funil-e-samambaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -997,7 +1097,8 @@
   "paginas": [
    "index.html",
    "cachoeira-do-jatoba.html",
-   "cachoeira-da-poaia.html"
+   "cachoeira-da-poaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1009,7 +1110,8 @@
    "index.html",
    "canion-do-jatoba.html",
    "rio-guapore.html",
-   "cachoeira-do-capivari.html"
+   "cachoeira-do-capivari.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1020,7 +1122,8 @@
   "paginas": [
    "index.html",
    "cachoeira-do-jatoba.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1032,7 +1135,8 @@
    "index.html",
    "canion-do-jatoba.html",
    "cascata-dos-namorados.html",
-   "cachoeira-da-poaia.html"
+   "cachoeira-da-poaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1042,7 +1146,8 @@
   ],
   "paginas": [
    "index.html",
-   "rio-guapore.html"
+   "rio-guapore.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1053,7 +1158,8 @@
   "paginas": [
    "index.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1067,7 +1173,8 @@
    "cascata-dos-namorados.html",
    "rio-guapore.html",
    "cachoeira-do-capivari.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1077,7 +1184,8 @@
   ],
   "paginas": [
    "index.html",
-   "cachoeira-da-poaia.html"
+   "cachoeira-da-poaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1089,7 +1197,8 @@
    "index.html",
    "cachoeira-do-jatoba.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1113,6 +1222,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1123,7 +1233,8 @@
   ],
   "paginas": [
    "index.html",
-   "cachoeira-da-poaia.html"
+   "cachoeira-da-poaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1157,6 +1268,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1181,6 +1293,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1192,7 +1305,8 @@
   "paginas": [
    "index.html",
    "canion-do-jatoba.html",
-   "cachoeira-do-capivari.html"
+   "cachoeira-do-capivari.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1216,6 +1330,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1226,7 +1341,8 @@
   ],
   "paginas": [
    "index.html",
-   "funil-e-samambaia.html"
+   "funil-e-samambaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1236,7 +1352,8 @@
   ],
   "paginas": [
    "index.html",
-   "rio-guapore.html"
+   "rio-guapore.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1250,7 +1367,8 @@
    "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
    "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html"
+   "funil-e-samambaia.html",
+   "serra-ricardo-franco.html"
   ],
   "onde": "input[data-nome]"
  },
@@ -1263,7 +1381,8 @@
   "paginas": [
    "index.html",
    "rio-guapore.html",
-   "cachoeira-do-capivari.html"
+   "cachoeira-do-capivari.html",
+   "serra-ricardo-franco.html"
   ],
   "onde": "input[data-nome]"
  },
@@ -1287,7 +1406,8 @@
   "paginas": [
    "index.html",
    "cachoeira-do-jatoba.html",
-   "cachoeira-da-poaia.html"
+   "cachoeira-da-poaia.html",
+   "serra-ricardo-franco.html"
   ],
   "onde": "input[data-nome]"
  },
@@ -1302,7 +1422,8 @@
    "canion-do-jatoba.html",
    "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
-   "cachoeira-da-poaia.html"
+   "cachoeira-da-poaia.html",
+   "serra-ricardo-franco.html"
   ],
   "onde": "input[data-nome]"
  },
@@ -1327,6 +1448,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1351,6 +1473,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1375,7 +1498,26 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
+  ]
+ },
+ {
+  "texto": "Conheça a Serra Ricardo Franco",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "natureza-viva.html"
   ]
  },
  {
@@ -1399,6 +1541,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1422,7 +1565,8 @@
    "quem-e-o-victor.html",
    "natureza-viva.html",
    "como-reservar.html",
-   "antes-de-ir.html"
+   "antes-de-ir.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1432,7 +1576,8 @@
   ],
   "paginas": [
    "index.html",
-   "rio-guapore.html"
+   "rio-guapore.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1456,6 +1601,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1472,7 +1618,8 @@
    "cascata-dos-namorados.html",
    "rio-guapore.html",
    "cachoeira-do-capivari.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ],
   "onde": "input[data-nome]"
  },
@@ -1497,6 +1644,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ],
   "onde": "a[aria-label]"
@@ -1510,7 +1658,8 @@
    "index.html",
    "cachoeira-do-jatoba.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1536,7 +1685,8 @@
    "index.html",
    "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
-   "funil-e-samambaia.html"
+   "funil-e-samambaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1560,6 +1710,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1584,6 +1735,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1608,6 +1760,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ],
   "onde": "a[aria-label]"
@@ -1633,6 +1786,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ],
   "onde": "button[aria-label]"
@@ -1645,7 +1799,8 @@
   "paginas": [
    "index.html",
    "canion-do-jatoba.html",
-   "cachoeira-do-capivari.html"
+   "cachoeira-do-capivari.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1658,7 +1813,8 @@
    "index.html",
    "cachoeira-do-jatoba.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ],
   "onde": "input[data-nome]"
  },
@@ -1674,7 +1830,8 @@
    "rio-guapore.html",
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1698,6 +1855,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1732,7 +1890,8 @@
    "quem-e-o-victor.html",
    "natureza-viva.html",
    "como-reservar.html",
-   "antes-de-ir.html"
+   "antes-de-ir.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1756,6 +1915,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1769,7 +1929,8 @@
    "cascata-dos-namorados.html",
    "rio-guapore.html",
    "cachoeira-do-capivari.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1793,6 +1954,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ],
   "onde": "button[aria-label]"
@@ -1805,7 +1967,8 @@
   "paginas": [
    "index.html",
    "cachoeira-do-jatoba.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1815,7 +1978,8 @@
   ],
   "paginas": [
    "index.html",
-   "funil-e-samambaia.html"
+   "funil-e-samambaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1839,6 +2003,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1849,7 +2014,8 @@
   ],
   "paginas": [
    "index.html",
-   "cachoeira-da-poaia.html"
+   "cachoeira-da-poaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1873,6 +2039,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1883,7 +2050,8 @@
   ],
   "paginas": [
    "index.html",
-   "rio-guapore.html"
+   "rio-guapore.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -1898,6 +2066,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ],
   "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
@@ -1933,6 +2102,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -1957,11 +2127,12 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
  {
-  "texto": "Passeios com guia local em Vila Bela da Santíssima Trindade (MT): Cânion do Jatobá, cachoeiras e Rio Guaporé. Pousada com café da manhã e almoço caseiro.",
+  "texto": "Passeios com guia local em Vila Bela da Santíssima Trindade (MT): Cânion do Jatobá e cachoeiras na Serra Ricardo Franco e barco no Rio Guaporé. Pousada com café da manhã e almoço caseiro.",
   "tipos": [
    "json-ld"
   ],
@@ -1987,7 +2158,8 @@
    "index.html",
    "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
-   "funil-e-samambaia.html"
+   "funil-e-samambaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2029,6 +2201,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -2063,6 +2236,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -2087,6 +2261,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -2098,7 +2273,8 @@
   "paginas": [
    "index.html",
    "canion-do-jatoba.html",
-   "cachoeira-do-capivari.html"
+   "cachoeira-do-capivari.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2122,6 +2298,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -2140,7 +2317,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
-   "pousada.html"
+   "pousada.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2194,7 +2372,8 @@
    "index.html",
    "canion-do-jatoba.html",
    "rio-guapore.html",
-   "cachoeira-do-capivari.html"
+   "cachoeira-do-capivari.html",
+   "serra-ricardo-franco.html"
   ],
   "onde": "input[data-nome]"
  },
@@ -2219,6 +2398,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -2242,7 +2422,8 @@
    "quem-e-o-victor.html",
    "natureza-viva.html",
    "como-reservar.html",
-   "antes-de-ir.html"
+   "antes-de-ir.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2258,7 +2439,33 @@
    "rio-guapore.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Serra Ricardo Franco",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
+   "serra-ricardo-franco.html",
+   "404.html"
   ]
  },
  {
@@ -2282,6 +2489,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ],
   "onde": "nav[aria-label]"
@@ -2307,6 +2515,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -2317,7 +2526,8 @@
   ],
   "paginas": [
    "index.html",
-   "funil-e-samambaia.html"
+   "funil-e-samambaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2327,7 +2537,8 @@
   ],
   "paginas": [
    "index.html",
-   "cachoeira-da-poaia.html"
+   "cachoeira-da-poaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2339,7 +2550,8 @@
    "index.html",
    "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
-   "funil-e-samambaia.html"
+   "funil-e-samambaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2351,7 +2563,8 @@
   "paginas": [
    "index.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ],
   "onde": "input[data-nome]"
  },
@@ -2376,6 +2589,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -2387,7 +2601,8 @@
   "paginas": [
    "index.html",
    "canion-do-jatoba.html",
-   "cachoeira-da-poaia.html"
+   "cachoeira-da-poaia.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2400,7 +2615,8 @@
    "cascata-dos-namorados.html",
    "rio-guapore.html",
    "cachoeira-do-capivari.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2411,7 +2627,8 @@
   "paginas": [
    "index.html",
    "cachoeira-do-jatoba.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2426,7 +2643,8 @@
    "rio-guapore.html",
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2450,6 +2668,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -2467,7 +2686,8 @@
    "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
+   "teresa-de-benguela.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2483,6 +2703,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -2507,6 +2728,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -2549,6 +2771,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -2560,7 +2783,18 @@
   "paginas": [
    "index.html",
    "canion-do-jatoba.html",
-   "cachoeira-do-capivari.html"
+   "cachoeira-do-capivari.html",
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "cachoeiras até início de junho",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2584,6 +2818,7 @@
    "natureza-viva.html",
    "como-reservar.html",
    "antes-de-ir.html",
+   "serra-ricardo-franco.html",
    "404.html"
   ]
  },
@@ -2619,7 +2854,8 @@
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
-   "pousada.html"
+   "pousada.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2633,7 +2869,18 @@
    "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
    "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html"
+   "funil-e-samambaia.html",
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "VILA BELA – MT",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "natureza-viva.html",
+   "serra-ricardo-franco.html"
   ]
  },
  {
@@ -2991,6 +3238,15 @@
   "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
  },
  {
+  "texto": "Onde fica a Cachoeira da Poaia?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-da-poaia.html"
+  ]
+ },
+ {
   "texto": "POAIA",
   "tipos": [
    "texto"
@@ -3009,7 +3265,7 @@
   ]
  },
  {
-  "texto": "Trilha difícil com guia em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "texto": "Trilha difícil com guia na Serra Ricardo Franco, em Vila Bela da Santíssima Trindade, Mato Grosso",
   "tipos": [
    "texto"
   ],
@@ -3127,7 +3383,7 @@
   ]
  },
  {
-  "texto": "Com o carro na porta, em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "texto": "Com o carro na porta, na Serra Ricardo Franco, em Vila Bela da Santíssima Trindade, Mato Grosso",
   "tipos": [
    "texto"
   ],
@@ -3181,6 +3437,15 @@
   ]
  },
  {
+  "texto": "Na Serra Ricardo Franco, a 38 km da cidade de Vila Bela da Santíssima Trindade, no oeste de Mato Grosso. Você vai no seu carro até o ponto de encontro que o Victor combina pelo WhatsApp.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
   "texto": "Na seca, até outubro, o passeio sai só com a Trilha do Cipó (R$ 250 + R$ 20 de entrada).",
   "tipos": [
    "texto"
@@ -3217,6 +3482,15 @@
    "cachoeira-do-capivari.html"
   ],
   "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
+  "texto": "Onde fica a Cachoeira do Capivari?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
  },
  {
   "texto": "Opcional",
@@ -3418,7 +3692,7 @@
   ]
  },
  {
-  "texto": "Fica em Vila Bela da Santíssima Trindade, no oeste de Mato Grosso. Com o Victor, você chega pela trilha: 6 km de ida, com 500 m de subida com corda, passando pela Cachoeira dos Macacos.",
+  "texto": "Fica na Serra Ricardo Franco, em Vila Bela da Santíssima Trindade, no oeste de Mato Grosso. Com o Victor, você chega pela trilha: 6 km de ida, com 500 m de subida com corda, passando pela Cachoeira dos Macacos.",
   "tipos": [
    "texto"
   ],
@@ -3573,7 +3847,7 @@
   ]
  },
  {
-  "texto": "Trilha até o alto da cachoeira, com guia, em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "texto": "Trilha até o alto da cachoeira, com guia, na Serra Ricardo Franco, em Vila Bela da Santíssima Trindade, Mato Grosso",
   "tipos": [
    "texto"
   ],
@@ -3646,15 +3920,6 @@
  },
  {
   "texto": ", nem a entrada",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "canion-do-jatoba.html"
-  ]
- },
- {
-  "texto": ", plataforma oficial de promoção turística do Governo de Mato Grosso",
   "tipos": [
    "texto"
   ],
@@ -3762,15 +4027,6 @@
   ]
  },
  {
-  "texto": "Com chuva forte ou risco de tromba d'água, o passeio não acontece e é remarcado.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "canion-do-jatoba.html"
-  ]
- },
- {
   "texto": "Com guia. Reserve com o Victor, guia local, pelo WhatsApp, combine a data e o ponto de encontro e vá no seu carro (carro baixo consegue chegar). A temporada vai de novembro ao começo de junho. Sem guia não dá para entrar. A Prefeitura de Vila Bela informa: “É obrigatório um condutor local ou guia para acessar o atrativo natural.”",
   "tipos": [
    "texto"
@@ -3835,15 +4091,6 @@
   ]
  },
  {
-  "texto": "Descubra Mato Grosso",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "canion-do-jatoba.html"
-  ]
- },
- {
   "texto": "Dá para levar criança no Cânion do Jatobá?",
   "tipos": [
    "texto"
@@ -3898,15 +4145,6 @@
   ]
  },
  {
-  "texto": "O que dizem as fontes",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "canion-do-jatoba.html"
-  ]
- },
- {
   "texto": "Olha esse passeio em Vila Bela: Cânion do Jatobá",
   "tipos": [
    "atributo"
@@ -3936,25 +4174,7 @@
   ]
  },
  {
-  "texto": "Prefeitura de Vila Bela",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "canion-do-jatoba.html"
-  ]
- },
- {
   "texto": "Procurando a Cachoeira do Jatobá? É outro passeio: 12 km, com 500 m de subida com corda, só para adultos.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "canion-do-jatoba.html"
-  ]
- },
- {
-  "texto": "Páginas oficiais consultadas em 3 de dezembro de 2026.",
   "tipos": [
    "texto"
   ],
@@ -4017,7 +4237,7 @@
   ]
  },
  {
-  "texto": "Trilha leve com guia em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "texto": "Trilha leve com guia na Serra Ricardo Franco, em Vila Bela da Santíssima Trindade, Mato Grosso",
   "tipos": [
    "texto"
   ],
@@ -4044,15 +4264,6 @@
   ]
  },
  {
-  "texto": "Veja como chegar",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "canion-do-jatoba.html"
-  ]
- },
- {
   "texto": "Vem de fora do Brasil? Em que idioma é o passeio?",
   "tipos": [
    "texto"
@@ -4063,15 +4274,6 @@
  },
  {
   "texto": "não paga",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "canion-do-jatoba.html"
-  ]
- },
- {
-  "texto": "oficiais",
   "tipos": [
    "texto"
   ],
@@ -4263,6 +4465,15 @@
   "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
  },
  {
+  "texto": "Onde fica a Cascata dos Namorados?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cascata-dos-namorados.html"
+  ]
+ },
+ {
   "texto": "Travessia do leito do córrego: sem chuva forte, só molha o pé.",
   "tipos": [
    "texto"
@@ -4281,7 +4492,7 @@
   ]
  },
  {
-  "texto": "Trilha fácil com guia em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "texto": "Trilha fácil com guia na Serra Ricardo Franco, em Vila Bela da Santíssima Trindade, Mato Grosso",
   "tipos": [
    "texto"
   ],
@@ -4560,7 +4771,7 @@
   ]
  },
  {
-  "texto": "Duas cachoeiras com guia em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "texto": "Duas cachoeiras com guia na Serra Ricardo Franco, em Vila Bela da Santíssima Trindade, Mato Grosso",
   "tipos": [
    "texto"
   ],
@@ -4624,6 +4835,15 @@
    "funil-e-samambaia.html"
   ],
   "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
+ },
+ {
+  "texto": "Onde ficam as cachoeiras do Funil e da Samambaia?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "funil-e-samambaia.html"
+  ]
  },
  {
   "texto": "R$ 200 por pessoa, que é o guiamento, mais R$ 20 de entrada no atrativo.",
@@ -4763,15 +4983,6 @@
  },
  {
   "texto": "Cânion do",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "DA SANTÍSSIMA TRINDADE",
   "tipos": [
    "texto"
   ],
@@ -4949,6 +5160,15 @@
   ]
  },
  {
+  "texto": "Muito além do cânion: cachoeiras, trilhas e o Rio Guaporé. Pousada com café da manhã e almoço caseiro.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
   "texto": "Noites na pousada",
   "tipos": [
    "texto"
@@ -4976,7 +5196,7 @@
   ]
  },
  {
-  "texto": "Passeios com o guia Victor em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "texto": "Passeios com o guia Victor na Serra Ricardo Franco, em Vila Bela da Santíssima Trindade, Mato Grosso",
   "tipos": [
    "texto"
   ],
@@ -5048,6 +5268,24 @@
   ]
  },
  {
+  "texto": "SERRA RICARDO FRANCO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Sete passeios na Serra Ricardo Franco e um de barco no Rio Guaporé. Valores por pessoa, só o guiamento. Toque no passeio para ver o roteiro, o que levar e como reservar.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
   "texto": "Seu roteiro",
   "tipos": [
    "texto"
@@ -5084,15 +5322,6 @@
   ]
  },
  {
-  "texto": "Trilhas, cachoeiras e o Rio Guaporé com o Victor, guia local em Vila Bela. Pousada com café da manhã e almoço caseiro, ao pé da Serra Ricardo Franco.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "VICTOR",
   "tipos": [
    "texto"
@@ -5102,34 +5331,7 @@
   ]
  },
  {
-  "texto": "VILA BELA",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "Valores por pessoa, só o guiamento. Toque no passeio para ver o roteiro, o que levar e como reservar.",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
   "texto": "almoço caseiro na volta",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "cachoeiras até início de junho",
   "tipos": [
    "texto"
   ],
@@ -5175,6 +5377,15 @@
  },
  {
   "texto": "· MT",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "· VILA BELA",
   "tipos": [
    "texto"
   ],
@@ -5350,15 +5561,6 @@
   "onde": "img[alt]"
  },
  {
-  "texto": "VILA BELA – MT",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "natureza-viva.html"
-  ]
- },
- {
   "texto": "viva",
   "tipos": [
    "texto"
@@ -5368,7 +5570,7 @@
   ]
  },
  {
-  "texto": "A Pousada Cânion do Jatobá é da família do Victor e fica na Rodovia MT-199, km 17, na zona rural de Vila Bela da Santíssima Trindade. É para quem quer dormir fora da cidade e voltar do passeio para um almoço de comida de casa.",
+  "texto": "A Pousada Cânion do Jatobá é da família do Victor e fica na Rodovia MT-199, km 17, na zona rural de Vila Bela da Santíssima Trindade, ao pé da Serra Ricardo Franco. É para quem quer dormir fora da cidade e voltar do passeio para um almoço de comida de casa.",
   "tipos": [
    "texto"
   ],
@@ -5522,7 +5724,7 @@
   ]
  },
  {
-  "texto": "Pousada da família do guia Victor na zona rural de Vila Bela da Santíssima Trindade (MT): quarto de casal com café da manhã, banheiro, ar-condicionado e Wi-Fi, e almoço caseiro.",
+  "texto": "Pousada da família do guia Victor na zona rural de Vila Bela da Santíssima Trindade (MT), ao pé da Serra Ricardo Franco: quarto de casal com café da manhã, banheiro, ar-condicionado e Wi-Fi, e almoço caseiro.",
   "tipos": [
    "json-ld"
   ],
@@ -5659,7 +5861,7 @@
   ]
  },
  {
-  "texto": "O Victor é o guia local por trás do Cânion do Jatobá. Ele leva grupos fechados de até 12 pessoas pelas trilhas, pelas cachoeiras e pelo Rio Guaporé, em Vila Bela da Santíssima Trindade.",
+  "texto": "O Victor é o guia local por trás do Cânion do Jatobá. Ele leva grupos fechados de até 12 pessoas pelas trilhas e cachoeiras da Serra Ricardo Franco e pelo Rio Guaporé, em Vila Bela da Santíssima Trindade.",
   "tipos": [
    "texto"
   ],
@@ -6112,6 +6314,483 @@
   ]
  },
  {
+  "texto": ", página de História",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "1 DE BARCO",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "7 PASSEIOS",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "A Pousada Cânion do Jatobá é da família do Victor e fica na Rodovia MT-199, km 17, na zona rural de Vila Bela, ao pé da Serra Ricardo Franco. O quarto de casal com café da manhã custa R$ 250 a noite, e o almoço caseiro, R$ 45 por pessoa.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "A Serra Ricardo Franco e o Parque Estadual são a mesma coisa?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "A gente fala muito do Cânion do Jatobá, mas ele é só um dos lugares da Serra Ricardo Franco. É na serra que ficam as cachoeiras, as piscinas naturais e as trilhas dos passeios do Victor, do passeio leve com criança à trilha mais difícil de Vila Bela.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "A serra e o Parque",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "A serra é o lugar. O Parque Estadual Serra Ricardo Franco é a área protegida que leva o nome dela, criada por decreto estadual em 1997. Por isso os dois nomes aparecem, e também Serra de Ricardo Franco, com “de”.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Com o Victor: a Cachoeira do Jatobá, com passagem pela Cachoeira dos Macacos; a Cascata dos Namorados e a Cascatinha; a Cachoeira da Poaia; as cachoeiras do Funil e da Samambaia; a Cachoeira Teresa de Benguela e a Cachoeira do Encanto; e a Cachoeira do Capivari. Tem ainda o banho no Cânion do Jatobá, com paradas no Poço Azul e no Poço das Noivas.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Cânion, cachoeiras e trilhas com guia local em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "DO CÂNION",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "De R$ 120 a R$ 250 por pessoa, conforme o passeio. É o valor do guiamento. Em quatro passeios há também R$ 20 de entrada no atrativo. O valor de cada um está na lista de passeios desta página.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "De novembro ao começo de junho saem todos os passeios.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "De novembro ao começo de junho, quando saem todos os passeios. Depois, na seca, até outubro, seguem o passeio de barco no Rio Guaporé e a Cachoeira do Capivari com a Trilha do Cipó.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Dá nome ao Parque Estadual Serra Ricardo Franco, criado por decreto estadual em 1997.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Dá para ir com criança?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Dá, nos passeios leves: no Cânion do Jatobá até bebê de colo vai, e a Cascata dos Namorados e a Cachoeira do Capivari também são para ir com criança. No barco do Rio Guaporé, criança vai a partir de 5 anos. A Cachoeira do Jatobá é só para adultos. Nos outros passeios e na Trilha do Cipó, pergunte ao Victor a idade mínima.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Em Vila Bela a natureza é pródiga",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Em Vila Bela da Santíssima Trindade, no oeste de Mato Grosso, perto da fronteira com a Bolívia. De Cuiabá, capital do estado, até Vila Bela são cerca de 520 km de carro. Para os passeios, você vai no seu carro até o ponto de encontro que o Victor combina pelo WhatsApp.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Em português, com o Victor. Quem vem de outro país costuma trazer tradutor. Se você vier sem tradutor, avise ao reservar: uma pessoa da nossa equipe fala inglês e, se combinado antes, pode ajudar na tradução. Os valores são em reais (R$).",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Estadual",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Fica em Vila Bela da Santíssima Trindade, no oeste de Mato Grosso, perto da fronteira com a Bolívia.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Franco",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "MUITO ALÉM",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "NOV A JUN",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Na seca, até outubro, seguem o passeio de barco no Rio Guaporé e a Cachoeira do Capivari com a Trilha do Cipó.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "No começo e no fim da temporada, pergunte ao Victor como está a água.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Não é só a gente que fala bem da serra. Estes trechos são sobre o lugar, não sobre os nossos passeios.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "O nome também aparece escrito como Serra de Ricardo Franco: é o mesmo lugar.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "O parque tem cerca de 158 mil hectares e reúne áreas de transição entre a Amazônia, o Cerrado e o Pantanal.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "O que fazer na Serra Ricardo",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "ONDE FICAM OS PASSEIOS",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Onde fica a Serra Ricardo Franco?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Onde ficar perto da Serra Ricardo Franco?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Os dados do parque (decreto, área e biomas) são do Inventário da Oferta Turística de Vila Bela da Santíssima Trindade (Sebrae, 2021), publicado no site da Prefeitura.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Os mais leves são a Cachoeira do Capivari (de novembro ao começo de junho o carro para de frente para a cachoeira), a Cascata dos Namorados (3,6 km, ida e volta, em trilha plana) e o Cânion do Jatobá (5 km, ida e volta, em trilha plana). O mais difícil é a Cachoeira do Jatobá: 12 km, com 500 m de subida com corda, só para adultos. A segunda trilha mais difícil é a da Cachoeira da Poaia, com 10 km.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Os nossos passeios são sempre com o Victor, guia local, em grupos fechados de até 12 pessoas. No Cânion do Jatobá, sem guia não dá para entrar. Sobre o cânion, a Prefeitura de Vila Bela informa: “É obrigatório um condutor local ou guia para acessar o atrativo natural.”",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Precisa de guia para visitar a Serra Ricardo Franco?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Quais cachoeiras dá para conhecer na Serra Ricardo Franco?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Qual a melhor época para visitar a Serra Ricardo Franco?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Qual é o passeio mais fácil? E o mais difícil?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Quando ir",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Quanto custa um passeio na Serra Ricardo Franco?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Serra Ricardo",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Sobre a serra",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "São sete passeios na serra, do banho no cânion à trilha mais difícil de Vila Bela, e um de barco no Rio Guaporé. Valores por pessoa, só o guiamento.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Trilhas, mirantes e uma rica fauna tornam o local ideal para o ecoturismo",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Vem de fora do Brasil? Em que idioma são os passeios?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Vila Bela é cortada pelo Rio Guaporé, de águas serenas e navegáveis, e cercada pelo Parque Estadual da Serra Ricardo Franco",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "na serra",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "no Rio Guaporé",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "o Cânion do Jatobá e a Cachoeira do Jatobá impressionam pela grandiosidade natural, enquanto a Cascata dos Namorados convida ao descanso",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "o Parque Estadual da Serra de Ricardo Franco, com suas incontáveis cachoeiras",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "serra-ricardo-franco.html"
+  ]
+ },
+ {
   "texto": "2 km",
   "tipos": [
    "texto"
@@ -6204,6 +6883,15 @@
   "onde": "mensagem pronta do WhatsApp (manter as quebras de linha \\n)"
  },
  {
+  "texto": "Onde fica a Cachoeira Teresa de Benguela?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
   "texto": "R$ 230 por pessoa, sem taxa de entrada.",
   "tipos": [
    "texto"
@@ -6259,7 +6947,7 @@
   "onde": "dados para o Google (JSON-LD)"
  },
  {
-  "texto": "Trilha até a cachoeira, com guia, em Vila Bela da Santíssima Trindade, Mato Grosso",
+  "texto": "Trilha até a cachoeira, com guia, na Serra Ricardo Franco, em Vila Bela da Santíssima Trindade, Mato Grosso",
   "tipos": [
    "texto"
   ],

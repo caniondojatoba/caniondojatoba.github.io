@@ -11,13 +11,13 @@
   "index.html": {
    "en": {
     "titulo": "Waterfall tours in Vila Bela, Mato Grosso | Cânion do Jatobá",
-    "descricao": "Waterfall hikes, a canyon swim and a Guaporé River sunset boat trip with Victor, a local guide in Vila Bela, Mato Grosso, Brazil. Book on WhatsApp.",
+    "descricao": "Waterfall hikes and a canyon swim in the Serra Ricardo Franco, plus a Guaporé River sunset boat trip, with local guide Victor in Vila Bela, Brazil.",
     "alt": "Illustration of Cânion do Jatobá with guide Victor: trails, waterfalls and the Guaporé River in Vila Bela, Brazil",
     "chapeu": "GUIDED TOURS · VILA BELA, BRAZIL"
    },
    "es": {
     "titulo": "Cascadas y paseos en Vila Bela, Brasil | Cânion do Jatobá",
-    "descricao": "Cascadas, cañón y paseo en barco por el río Guaporé con Victor, guía local en Vila Bela, Mato Grosso (Brasil). Posada y almuerzo. Reserva por WhatsApp.",
+    "descricao": "Cascadas y cañón en la Serra Ricardo Franco y paseo en barco por el río Guaporé con Victor, guía local en Vila Bela, Brasil. Posada y almuerzo.",
     "alt": "Ilustración del Cânion do Jatobá con el guía Victor: senderos, cascadas y el río Guaporé en Vila Bela, Brasil",
     "chapeu": "PASEOS GUIADOS · VILA BELA, BRASIL"
    }
@@ -157,7 +157,7 @@
   "pousada.html": {
    "en": {
     "titulo": "Pousada Cânion do Jatobá guesthouse, Vila Bela, Brazil",
-    "descricao": "Double room with breakfast for R$ 250 in rural Vila Bela, Mato Grosso. Private bathroom, A/C and Wi-Fi; kids 12 and under stay free. Book on WhatsApp.",
+    "descricao": "Guesthouse at the foot of the Serra Ricardo Franco, Vila Bela, Brazil: double room with breakfast, R$ 250. Private bath, A/C, Wi-Fi; kids under 13 free.",
     "preco": "R$ 250 double room, breakfast included",
     "chapeu": "GUESTHOUSE · VILA BELA, BRAZIL",
     "nome": "Pousada Cânion do Jatobá",
@@ -165,7 +165,7 @@
    },
    "es": {
     "titulo": "Pousada Cânion do Jatobá en Vila Bela, Brasil, con desayuno",
-    "descricao": "Habitación doble con desayuno por R$ 250 en la zona rural de Vila Bela, Mato Grosso. Baño, aire y Wi-Fi; niños hasta 12 años no pagan. Reserva por WhatsApp.",
+    "descricao": "Posada al pie de la Serra Ricardo Franco, en Vila Bela, Brasil: habitación doble con desayuno por R$ 250. Baño, aire y Wi-Fi; niños hasta 12 años no pagan.",
     "preco": "R$ 250 habitación doble, con desayuno",
     "chapeu": "POSADA · VILA BELA, BRASIL",
     "nome": "Pousada Cânion do Jatobá",
@@ -243,6 +243,24 @@
     "chapeu": "PREGUNTAS FRECUENTES",
     "nome": "Antes de ir",
     "alt": "Ilustración: preguntas frecuentes sobre los paseos con el guía Victor, en Vila Bela, Brasil"
+   }
+  },
+  "serra-ricardo-franco.html": {
+   "en": {
+    "titulo": "Serra Ricardo Franco, Brazil: waterfalls, canyon and hikes",
+    "descricao": "The Serra Ricardo Franco in Vila Bela, Brazil: Jatobá Canyon, waterfalls and hikes with local guide Victor. See the tours, when to go and how to get here.",
+    "preco": "Canyon, waterfalls and hikes with a local guide",
+    "chapeu": "WHERE THE TOURS GO · VILA BELA, BRAZIL",
+    "nome": "Serra Ricardo Franco",
+    "alt": "Illustration of the Serra Ricardo Franco in Vila Bela, Brazil: a rock wall with waterfalls, forest and a trail"
+   },
+   "es": {
+    "titulo": "Serra Ricardo Franco, Brasil: cascadas, cañón y senderos",
+    "descricao": "La Serra Ricardo Franco, en Vila Bela, Brasil: Cânion do Jatobá, cascadas y senderos con el guía local Victor. Mira los paseos, cuándo ir y cómo llegar.",
+    "preco": "Cañón, cascadas y senderos con guía local",
+    "chapeu": "DÓNDE SON LOS PASEOS · VILA BELA, BRASIL",
+    "nome": "Serra Ricardo Franco",
+    "alt": "Ilustración de la Serra Ricardo Franco, en Vila Bela, Brasil: un paredón de roca con cascadas, bosque y un sendero"
    }
   }
  }
