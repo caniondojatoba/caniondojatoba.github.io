@@ -103,22 +103,6 @@
   ]
  },
  {
-  "texto": "Agendar este passeio",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html"
-  ]
- },
- {
   "texto": "Antes de",
   "tipos": [
    "texto"
@@ -374,6 +358,38 @@
   ]
  },
  {
+  "texto": "Incluir este passeio no meu roteiro",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Incluído",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
   "texto": "Início",
   "tipos": [
    "texto"
@@ -432,6 +448,38 @@
    "canion-do-jatoba.html",
    "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "No seu roteiro:",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Não, finalizar",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
    "cachoeira-da-poaia.html",
    "funil-e-samambaia.html",
    "teresa-de-benguela.html"
@@ -546,6 +594,22 @@
   ]
  },
  {
+  "texto": "Quer inserir mais um passeio nesse roteiro?",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
   "texto": "R$ 20",
   "tipos": [
    "texto"
@@ -570,6 +634,38 @@
  },
  {
   "texto": "Seus remédios (o guia não pode dar medicamento)",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Sim, escolher outro",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
+  ]
+ },
+ {
+  "texto": "Tirar este passeio do meu roteiro",
   "tipos": [
    "texto"
   ],
@@ -1153,6 +1249,7 @@
    "index.html",
    "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
+   "cachoeira-da-poaia.html",
    "funil-e-samambaia.html"
   ],
   "onde": "input[data-nome]"
@@ -1165,7 +1262,19 @@
   ],
   "paginas": [
    "index.html",
-   "rio-guapore.html"
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html"
+  ],
+  "onde": "input[data-nome]"
+ },
+ {
+  "texto": "Cachoeira do Capivari + Trilha do Cipó",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-capivari.html"
   ],
   "onde": "input[data-nome]"
  },
@@ -1177,6 +1286,7 @@
   ],
   "paginas": [
    "index.html",
+   "cachoeira-do-jatoba.html",
    "cachoeira-da-poaia.html"
   ],
   "onde": "input[data-nome]"
@@ -1191,6 +1301,7 @@
    "index.html",
    "canion-do-jatoba.html",
    "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
    "cachoeira-da-poaia.html"
   ],
   "onde": "input[data-nome]"
@@ -1356,6 +1467,7 @@
   ],
   "paginas": [
    "index.html",
+   "canion-do-jatoba.html",
    "cachoeira-do-jatoba.html",
    "cascata-dos-namorados.html",
    "rio-guapore.html",
@@ -1545,6 +1657,7 @@
   "paginas": [
    "index.html",
    "cachoeira-do-jatoba.html",
+   "funil-e-samambaia.html",
    "teresa-de-benguela.html"
   ],
   "onde": "input[data-nome]"
@@ -2080,6 +2193,7 @@
   "paginas": [
    "index.html",
    "canion-do-jatoba.html",
+   "rio-guapore.html",
    "cachoeira-do-capivari.html"
   ],
   "onde": "input[data-nome]"
@@ -2236,7 +2350,8 @@
   ],
   "paginas": [
    "index.html",
-   "funil-e-samambaia.html"
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html"
   ],
   "onde": "input[data-nome]"
  },
@@ -2994,6 +3109,15 @@
   "onde": "dados para o Google (JSON-LD)"
  },
  {
+  "texto": "Com a Trilha do Cipó",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
   "texto": "Com a Trilha do Cipó:",
   "tipos": [
    "texto"
@@ -3132,6 +3256,15 @@
  },
  {
   "texto": "R$ 150 por pessoa mais R$ 20 de entrada. Com a Trilha do Cipó, R$ 250 mais R$ 20.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-capivari.html"
+  ]
+ },
+ {
+  "texto": "R$ 250 em vez de R$ 150",
   "tipos": [
    "texto"
   ],
@@ -4600,16 +4733,6 @@
   "paginas": [
    "index.html"
   ]
- },
- {
-  "texto": "Cachoeira do Capivari + Trilha do Cipó",
-  "tipos": [
-   "atributo"
-  ],
-  "paginas": [
-   "index.html"
-  ],
-  "onde": "input[data-nome]"
  },
  {
   "texto": "Capivari + Trilha do Cipó",
