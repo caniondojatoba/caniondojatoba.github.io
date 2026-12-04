@@ -12,6 +12,8 @@
 // Rode de novo sempre que mudar preço, título ou descrição de um passeio (edite a tabela PAGINAS abaixo;
 // as versões em inglês e espanhol ficam em ferramentas/traducoes/previas.json).
 // Idiomas: português na raiz, inglês em /en/ e espanhol em /es/ (geradas por ferramentas/i18n.py montar).
+// A página inicial abre com uma foto real, mas a prévia dela continua desenhada: o desenho fica em
+// ferramentas/previa-inicio.html ("desenhoDe" na tabela PAGINAS).
 
 const fs = require('fs');
 const path = require('path');
@@ -26,7 +28,7 @@ const ROSTO = 'data:image/svg+xml;base64,' + fs.readFileSync(path.join(RAIZ, 'il
 const embute = html => html.replace(/src="\/ilustracoes\/([a-z0-9-]+\.svg)"/g, (m, a) => 'src="data:image/svg+xml;base64,' + fs.readFileSync(path.join(RAIZ, 'ilustracoes', a)).toString('base64') + '"');
 
 const PAGINAS = [
-  { arquivo: 'index.html', cena: 'translateY(92px) scale(1.03)', chapeu: 'SERRA RICARDO FRANCO · VILA BELA-MT',
+  { arquivo: 'index.html', cena: 'translateY(92px) scale(1.03)', chapeu: 'SERRA RICARDO FRANCO · VILA BELA-MT', desenhoDe: 'ferramentas/previa-inicio.html',
     titulo: 'Cânion do Jatobá | Guia Victor na Serra Ricardo Franco, Vila Bela-MT',
     descricao: 'Cânion do Jatobá, cachoeiras e trilhas na Serra Ricardo Franco e barco no Rio Guaporé com o guia Victor, em Vila Bela-MT. 8 passeios a partir de R$ 120.',
     alt: 'Ilustração do Cânion do Jatobá com o guia Victor: trilhas, cachoeiras e Rio Guaporé em Vila Bela-MT' },
@@ -210,6 +212,11 @@ function atualizaHead(html, p, L, arquivo) {
         const partes = pedacos(html, arq);
         const h1Previa = L.lang === 'pt' ? base.h1 : (TR.paginas[base.arquivo][L.lang] || {}).h1; // título mais curto só na imagem; cada idioma tem o seu
         if (h1Previa) partes.h1 = h1Previa;
+        if (base.desenhoDe) { // a página abre com uma foto real, mas a prévia continua com o desenho guardado em ferramentas/, com o selo desta página
+          const SELO = /<div class="adesivo[^"]*">[\s\S]*?<\/div>/, selo = (partes.heroi.match(SELO) || [''])[0], desenho = ler(base.desenhoDe);
+          if (!selo || !SELO.test(desenho)) throw new Error('sem selo para a prévia de ' + arq);
+          partes.heroi = desenho.replace(SELO, () => selo);
+        }
         if (base.cenaDe) { // a prévia usa o desenho de outra página (a casa da pousada), com o selo desta
           const outra = pedacos(ler(L.pasta + base.cenaDe), L.pasta + base.cenaDe), SELO = /<div class="adesivo[^"]*">[\s\S]*?<\/div>/;
           partes.heroi = outra.heroi.replace(SELO, (partes.heroi.match(SELO) || [''])[0]);

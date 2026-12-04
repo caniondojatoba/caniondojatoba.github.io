@@ -1030,6 +1030,19 @@
   ]
  },
  {
+  "texto": "Desenho do Victor, guia local, acenando com o cajado na mão",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "como-chegar.html",
+   "pousada.html",
+   "como-reservar.html",
+   "antes-de-ir.html"
+  ],
+  "onde": "img[alt]"
+ },
+ {
   "texto": "POUSADA",
   "tipos": [
    "texto"
@@ -1037,6 +1050,22 @@
   "paginas": [
    "como-chegar.html",
    "pousada.html"
+  ]
+ },
+ {
+  "texto": "Ver os passeios",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "como-chegar.html",
+   "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
+   "serra-ricardo-franco.html",
+   "404.html"
   ]
  },
  {
@@ -1663,20 +1692,6 @@
   ]
  },
  {
-  "texto": "Desenho do Victor, guia local, acenando com o cajado na mão",
-  "tipos": [
-   "atributo"
-  ],
-  "paginas": [
-   "index.html",
-   "como-chegar.html",
-   "pousada.html",
-   "como-reservar.html",
-   "antes-de-ir.html"
-  ],
-  "onde": "img[alt]"
- },
- {
   "texto": "Difícil",
   "tipos": [
    "texto"
@@ -1712,6 +1727,16 @@
    "antes-de-ir.html",
    "serra-ricardo-franco.html",
    "404.html"
+  ]
+ },
+ {
+  "texto": "FOTO REAL",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html"
   ]
  },
  {
@@ -1802,6 +1827,17 @@
    "cachoeira-do-capivari.html",
    "serra-ricardo-franco.html"
   ]
+ },
+ {
+  "texto": "Fotografia da Cachoeira do Jatobá: queda d'água em paredão de pedra vermelha, com mata ao lado e poço verde embaixo",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html"
+  ],
+  "onde": "img[alt]"
  },
  {
   "texto": "Funil e Samambaia",
@@ -2688,23 +2724,6 @@
    "funil-e-samambaia.html",
    "teresa-de-benguela.html",
    "serra-ricardo-franco.html"
-  ]
- },
- {
-  "texto": "Ver os passeios",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html",
-   "como-chegar.html",
-   "pousada.html",
-   "quem-e-o-victor.html",
-   "natureza-viva.html",
-   "como-reservar.html",
-   "antes-de-ir.html",
-   "serra-ricardo-franco.html",
-   "404.html"
   ]
  },
  {
@@ -3674,6 +3693,15 @@
   "onde": "dados para o Google (JSON-LD)"
  },
  {
+  "texto": "Cachoeira do Jatobá, dezembro de 2026.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
   "texto": "Chegada de frente para a Cachoeira do Jatobá. A trilha contorna a cachoeira e o banho é no alto dela.",
   "tipos": [
    "texto"
@@ -3692,7 +3720,25 @@
   ]
  },
  {
+  "texto": "DEZ",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
   "texto": "Fica na Serra Ricardo Franco, em Vila Bela da Santíssima Trindade, no oeste de Mato Grosso. Com o Victor, você chega pela trilha: 6 km de ida, com 500 m de subida com corda, passando pela Cachoeira dos Macacos.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "cachoeira-do-jatoba.html"
+  ]
+ },
+ {
+  "texto": "Foto: Victor.",
   "tipos": [
    "texto"
   ],
@@ -4956,6 +5002,15 @@
  },
  {
   "texto": "Capivari + Trilha do Cipó",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html"
+  ]
+ },
+ {
+  "texto": "Começar a aventura",
   "tipos": [
    "texto"
   ],
