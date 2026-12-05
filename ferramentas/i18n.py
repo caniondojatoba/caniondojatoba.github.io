@@ -47,7 +47,8 @@ GOOGLE = '<meta name="google-site-verification" content="szkSrkwYu1fIdq66Hipv5yE
 PROTEGIDO = re.compile(r'(<script\b[^>]*>.*?</script>|<style\b[^>]*>.*?</style>|<svg\b[^>]*>.*?</svg>|<!--.*?-->)', re.S)
 TAG = re.compile(r'(<[^>]+>)')
 LETRA = re.compile(r'[A-Za-zÀ-ÿ]')
-WA = re.compile(r'(https://wa\.me/5565998115314\?text=)([^"]+)')
+# mensagens prontas do WhatsApp: as do Victor e a do Elton Carvalho, que criou o site (assinatura no rodapé e no menu)
+WA = re.compile(r'(https://wa\.me/(?:5565998115314|5591985372956)\?text=)([^"]+)')
 INTOCAVEL = re.compile(r'\s(translate="no"|lang="(?!pt)[^"]*")')  # não traduzir este elemento nem o que há dentro
 
 
@@ -243,6 +244,7 @@ def montar():
             novo = novo.replace('<html lang="pt-BR">', f'<html lang="{lang}">', 1)
             # telefone com o código do país para quem lê de fora do Brasil
             novo = novo.replace('>(65) 99811-5314<', '>+55 65 99811-5314<')
+            novo = novo.replace('>(91) 98537-2956<', '>+55 91 98537-2956<')  # o do Elton, na assinatura de quem fez o site
             # endereços próprios desta versão (canonical/og:url/JSON-LD); previas.js completa o resto do <head>
             url_pt = SITE + '/' + ('' if pg == 'index.html' else pg)
             url_lang = f'{SITE}/{lang}/' + ('' if pg == 'index.html' else pg)
