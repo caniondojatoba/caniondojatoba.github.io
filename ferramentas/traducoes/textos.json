@@ -1880,7 +1880,7 @@
   ]
  },
  {
-  "texto": "Fotografia da Cachoeira do Jatobá: queda d'água em paredão de pedra vermelha, com mata ao lado e poço verde embaixo",
+  "texto": "Fotografia da Cachoeira do Jatobá: a água cai em duas faixas brancas por um paredão de pedra vermelha, para dentro do cânion, com mata em volta",
   "tipos": [
    "atributo"
   ],
@@ -2860,6 +2860,16 @@
    "cachoeira-da-poaia.html",
    "teresa-de-benguela.html",
    "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "VICTOR",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "cachoeira-do-jatoba.html"
   ]
  },
  {
@@ -3872,7 +3882,7 @@
   "onde": "dados para o Google (JSON-LD)"
  },
  {
-  "texto": "Cachoeira do Jatobá, dezembro de 2026.",
+  "texto": "Cachoeira do Jatobá.",
   "tipos": [
    "texto"
   ],
@@ -3899,7 +3909,7 @@
   ]
  },
  {
-  "texto": "DEZ",
+  "texto": "FOTO",
   "tipos": [
    "texto"
   ],
@@ -5548,15 +5558,6 @@
  },
  {
   "texto": "Total para 2 adultos",
-  "tipos": [
-   "texto"
-  ],
-  "paginas": [
-   "index.html"
-  ]
- },
- {
-  "texto": "VICTOR",
   "tipos": [
    "texto"
   ],

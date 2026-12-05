@@ -40,8 +40,8 @@ LARGURAS = (480, 720, 900)
 # WebP ficou de fora de propósito: nesta foto ele pesava quase o mesmo que o JPEG.
 QUALIDADE = {'avif': 46, 'jpg': 66}
 FOTOS = [
-    # nome (sem extensão), quem tirou, quando (ano-mês), ajuste de luz e de cor (veja acima)
-    {'nome': 'cachoeira-do-jatoba', 'credito': 'Victor', 'quando': '2026-12', 'luz': 1.25, 'cor': 1.10},
+    # nome (sem extensão), quem tirou, quando (ano-mês; None = não confirmado), ajuste de luz e de cor (veja acima)
+    {'nome': 'cachoeira-do-jatoba', 'credito': 'Victor', 'quando': None, 'luz': 1.05, 'cor': 1.05},  # data não confirmada
 ]
 
 
