@@ -1089,32 +1089,6 @@
   ]
  },
  {
-  "texto": "(91) 98537-2956, WhatsApp do Elton Carvalho, para pedir orçamento de site",
-  "tipos": [
-   "atributo"
-  ],
-  "paginas": [
-   "index.html",
-   "canion-do-jatoba.html",
-   "cachoeira-do-jatoba.html",
-   "cascata-dos-namorados.html",
-   "rio-guapore.html",
-   "cachoeira-do-capivari.html",
-   "cachoeira-da-poaia.html",
-   "funil-e-samambaia.html",
-   "teresa-de-benguela.html",
-   "como-chegar.html",
-   "pousada.html",
-   "quem-e-o-victor.html",
-   "natureza-viva.html",
-   "como-reservar.html",
-   "antes-de-ir.html",
-   "serra-ricardo-franco.html",
-   "404.html"
-  ],
-  "onde": "a[aria-label]"
- },
- {
   "texto": "+ R$ 20 de entrada",
   "tipos": [
    "texto"
@@ -1756,6 +1730,32 @@
   ]
  },
  {
+  "texto": "Elton Carvalho, Via Future",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
+   "serra-ricardo-franco.html",
+   "404.html"
+  ],
+  "onde": "img[alt]"
+ },
+ {
   "texto": "Escolha seu passeio",
   "tipos": [
    "texto"
@@ -1919,6 +1919,31 @@
    "cachoeira-da-poaia.html",
    "teresa-de-benguela.html",
    "serra-ricardo-franco.html"
+  ]
+ },
+ {
+  "texto": "Gostou do site? Eu faço um assim para o seu negócio.",
+  "tipos": [
+   "texto"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
+   "serra-ricardo-franco.html",
+   "404.html"
   ]
  },
  {
@@ -2168,7 +2193,7 @@
   ]
  },
  {
-  "texto": "Olá, Elton! Vi o site que você fez para o Cânion do Jatobá e quero um orçamento para o meu.",
+  "texto": "Oi, Elton! Vi o site que você fez para o Cânion do Jatobá e quero um assim para o meu negócio.",
   "tipos": [
    "whatsapp"
   ],
@@ -2442,7 +2467,7 @@
   ]
  },
  {
-  "texto": "Quer um site assim para o seu negócio?",
+  "texto": "Quero um site",
   "tipos": [
    "texto"
   ],
@@ -2467,7 +2492,7 @@
   ]
  },
  {
-  "texto": "Quer um site?",
+  "texto": "Quero um site assim",
   "tipos": [
    "texto"
   ],
@@ -2492,7 +2517,33 @@
   ]
  },
  {
-  "texto": "Quer um site? (91) 98537-2956, WhatsApp do Elton Carvalho",
+  "texto": "Quero um site assim: (91) 98537-2956, WhatsApp do Elton Carvalho",
+  "tipos": [
+   "atributo"
+  ],
+  "paginas": [
+   "index.html",
+   "canion-do-jatoba.html",
+   "cachoeira-do-jatoba.html",
+   "cascata-dos-namorados.html",
+   "rio-guapore.html",
+   "cachoeira-do-capivari.html",
+   "cachoeira-da-poaia.html",
+   "funil-e-samambaia.html",
+   "teresa-de-benguela.html",
+   "como-chegar.html",
+   "pousada.html",
+   "quem-e-o-victor.html",
+   "natureza-viva.html",
+   "como-reservar.html",
+   "antes-de-ir.html",
+   "serra-ricardo-franco.html",
+   "404.html"
+  ],
+  "onde": "a[aria-label]"
+ },
+ {
+  "texto": "Quero um site: (91) 98537-2956, WhatsApp do Elton Carvalho",
   "tipos": [
    "atributo"
   ],
